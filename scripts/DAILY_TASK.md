@@ -1,6 +1,6 @@
 # 每日選片流程（排程任務每天清晨執行）
 
-目標：替四個級別各選 **一部** 新的中文故事影片，寫好 3 個問題，更新 `daily.json`，推送到 GitHub。網頁會自動顯示新影片。
+目標：替四個級別各選 **一部** 新的中文故事影片，依 PIRLS 閱讀理解四層次寫好 **5 個問題**（附拼音與英文翻譯），更新 `daily.json`，推送到 GitHub。網頁會自動顯示新影片。
 
 ## 0. 準備
 
@@ -49,26 +49,49 @@
   "topic": "主題・重點（例：寓言・誠實）",
   "dur": "約 6 分鐘（不知道就不要寫這個欄位）",
   "why": "一句話說明為什麼適合這個年級，給家長看",
-  "quiz": [ 3 題，見下 ]
+  "quiz": [ 5 題，見下 ]
 }
 ```
 
-### 三個問題（quiz）
+### 五個問題（quiz）：依 PIRLS 閱讀理解四層次
 
-- **剛好 3 題**，用孩子聽得懂的語氣，題目要短。幼兒園題目更簡單（是誰、在哪裡、什麼東西）。
-- 前 1–2 題是 **fact 題**（有答案），最後至少 1 題是 **open 題**（說自己的想法或經驗）。
-- **fact 題只問能從標題、說明或該經典故事本身確定的內容**。不確定影片怎麼演，就改出 open 題。不要編造影片細節。
-- fact 題格式：
-  ```json
-  {"type":"fact","q":"烏鴉把什麼東西放進瓶子裡？","keywords":["石頭","小石頭","石子"],
-   "answer":"烏鴉把小石頭一顆一顆放進瓶子裡，水就變高了。","hint":"地上撿得到的，硬硬的東西。"}
-  ```
-  `keywords`：孩子答案裡只要出現其中一個就算對。多放同義詞、口語說法、繁簡兩種寫法；不要放「的」「是」這類太常見的字。
-- open 題格式：
-  ```json
-  {"type":"open","q":"你遇到困難時會怎麼想辦法？","sample":"我的球卡在樹上，我用竹竿把它弄下來。","praise":"你也是會動腦的小聰明！"}
-  ```
+每部影片 **剛好 5 題**，由淺到深排列，四個層次都要有：
+
+| 題號 | PIRLS 層次 | `level` | 題型 | 怎麼問 |
+|---|---|---|---|---|
+| 1 | 直接提取（Focus on and retrieve explicitly stated information） | `retrieve` | fact | 故事裡明明白白說出來的事：誰、在哪裡、做了什麼、發生什麼事 |
+| 2 | 直接提取 | `retrieve` | fact | 另一個明確的細節（不要和第 1 題重複） |
+| 3 | 直接推論（Make straightforward inferences） | `infer` | fact | 故事沒直接說、但能從情節推出來的：為什麼、因果關係、角色的感受或動機 |
+| 4 | 詮釋整合（Interpret and integrate ideas and information） | `interpret` | fact 或 open | 綜合整個故事：主旨、道理、角色的轉變、成語的意思與用法 |
+| 5 | 比較評估（Examine and evaluate content, language and textual elements） | `evaluate` | **open** | 評價角色的做法、表達自己的看法、連結自己的生活經驗、評論用詞或寫法 |
+
+出題原則：
+- 用孩子聽得懂的語氣，題目要短。幼兒園用最簡單的詞（是誰、在哪裡、什麼東西、為什麼）；中學可以問用詞、出處、作者用意。
+- **只對能從標題、說明或該經典故事本身確定的內容出 fact 題**。不確定影片怎麼演的細節，就改問故事主旨或改成 open 題。不要編造影片細節。
 - 全部使用**繁體中文**。
+
+每一題都要有：
+- `q`：題目（中文）
+- `q_py`：題目的**漢語拼音**，帶聲調符號、小寫，**每個漢字一個音節、用空格分開**，標點和引號不用寫。要用**臺灣讀音**並注意破音字與輕聲，例如：誰 shéi、和（連接詞）hé、獅子 shī zi、我們 wǒ men、什麼 shén me、一位 yí wèi、一下 yí xià、不上 bú shàng、長大 zhǎng dà、角色 jiǎo sè。音節數量必須和漢字數量一樣（驗證程式會檢查）。
+- `q_en`：題目的英文翻譯，給看不懂中文題目的學生參考，要自然、簡單。
+- `level`：`retrieve`／`infer`／`interpret`／`evaluate`
+
+fact 題格式：
+```json
+{"type":"fact","level":"retrieve","q":"獅子被網子困住時，是誰救了牠？",
+ "q_py":"shī zi bèi wǎng zi kùn zhù shí shì shéi jiù le tā",
+ "q_en":"When the lion was caught in the net, who saved it?",
+ "keywords":["老鼠","小老鼠"],"answer":"是小老鼠救了獅子。","hint":"就是那隻小小的動物！"}
+```
+`keywords`：孩子答案裡只要出現其中一個就算對。多放同義詞、口語說法、繁簡兩種寫法；不要放「的」「是」這類太常見的字。
+
+open 題格式：
+```json
+{"type":"open","level":"evaluate","q":"你覺得小蝙蝠的做法聰明嗎？為什麼？",
+ "q_py":"nǐ jué de xiǎo biān fú de zuò fǎ cōng míng ma wèi shén me",
+ "q_en":"Do you think what the little bat did was smart? Why?",
+ "sample":"不聰明，因為說謊會失去別人的信任，最後沒有朋友。","praise":"你有自己的看法，很好！"}
+```
 
 ## 5. 寫入檔案
 

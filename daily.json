@@ -13,33 +13,64 @@
      "quiz": [
       {
        "type": "fact",
+       "level": "retrieve",
        "q": "故事裡有哪兩種動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two animals are in the story?",
        "keywords": [
         "獅子",
         "老鼠",
-        "狮子",
-        "小老鼠"
+        "狮子"
        ],
-       "answer": "故事裡有一隻大獅子和一隻小老鼠。",
-       "hint": "一個很大會吼叫，一個很小會吱吱叫。"
+       "answer": "故事裡有一隻獅子和一隻小老鼠。",
+       "hint": "一隻很大，一隻很小喔！"
       },
       {
        "type": "fact",
+       "level": "retrieve",
        "q": "獅子被網子困住時，是誰救了牠？",
+       "q_py": "shī zi bèi wǎng zi kùn zhù shí shì shéi jiù le tā",
+       "q_en": "When the lion was caught in the net, who saved it?",
        "keywords": [
         "老鼠",
-        "小老鼠",
-        "老鼠救",
-        "鼠"
+        "小老鼠"
        ],
-       "answer": "是小老鼠用牙齒把網子咬斷，救了獅子。",
-       "hint": "就是那隻小小的、獅子以前放走的動物。"
+       "answer": "是小老鼠救了獅子。",
+       "hint": "就是那隻小小的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "獅子一開始為什麼覺得小老鼠幫不了牠？",
+       "q_py": "shī zi yì kāi shǐ wèi shén me jué de xiǎo lǎo shǔ bāng bù liǎo tā",
+       "q_en": "At first, why did the lion think the little mouse could not help it?",
+       "keywords": [
+        "小",
+        "太小",
+        "很小",
+        "力氣",
+        "沒力"
+       ],
+       "answer": "因為小老鼠長得很小，獅子覺得牠沒有力氣幫忙。",
+       "hint": "比一比獅子和老鼠，誰比較大？"
       },
       {
        "type": "open",
-       "q": "你有沒有幫助過別人？你做了什麼？",
-       "sample": "我幫媽媽把碗拿到廚房。",
-       "praise": "你也是會幫忙的好孩子！"
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "小小的人也能幫上大忙，不要看不起別人。",
+       "praise": "你說出了故事的道理，好棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你喜歡故事裡的哪一個角色？為什麼？",
+       "q_py": "nǐ xǐ huān gù shì lǐ de nǎ yí ge jiǎo sè wèi shén me",
+       "q_en": "Which character in the story do you like? Why?",
+       "sample": "我喜歡小老鼠，因為牠很勇敢，還會幫助朋友。",
+       "praise": "你的理由說得很清楚！"
       }
      ]
     },
@@ -52,37 +83,76 @@
      "quiz": [
       {
        "type": "fact",
+       "level": "retrieve",
        "q": "這個故事的主角是什麼動物？",
+       "q_py": "zhè ge gù shì de zhǔ jiǎo shì shén me dòng wù",
+       "q_en": "What animal is the main character of this story?",
        "keywords": [
-        "蝙蝠",
-        "小蝙蝠",
         "蝙蝠"
        ],
        "answer": "主角是一隻小蝙蝠。",
-       "hint": "有翅膀，喜歡晚上出來飛，白天倒掛著睡覺。"
+       "hint": "牠白天睡覺，晚上才出來飛。"
       },
       {
        "type": "fact",
-       "q": "小蝙蝠最後為什麼孤孤單單、沒有朋友？",
+       "level": "retrieve",
+       "q": "小蝙蝠一下說自己是鳥，一下又說自己是什麼？",
+       "q_py": "xiǎo biān fú yí xià shuō zì jǐ shì niǎo yí xià yòu shuō zì jǐ shì shén me",
+       "q_en": "The little bat sometimes said it was a bird. What else did it say it was?",
        "keywords": [
-        "騙",
-        "說謊",
-        "不誠實",
-        "兩邊",
-        "牆頭草",
-        "一下",
-        "都不要",
-        "都不理",
-        "不相信"
+        "野獸",
+        "走獸",
+        "獸",
+        "老鼠",
+        "野兽"
        ],
-       "answer": "因為小蝙蝠一下說自己是鳥、一下說自己是野獸，兩邊都騙，最後大家都不相信牠、不跟牠做朋友。",
-       "hint": "牠對鳥和野獸說的話都不一樣。"
+       "answer": "牠一下又說自己是野獸，因為牠有牙齒、身上有毛。",
+       "hint": "牠說自己和獅子、老虎是同一邊的。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "小蝙蝠為什麼一下說東、一下說西？",
+       "q_py": "xiǎo biān fú wèi shén me yí xià shuō dōng yí xià shuō xī",
+       "q_en": "Why did the little bat keep changing what it said?",
+       "keywords": [
+        "贏",
+        "勝",
+        "厲害",
+        "強",
+        "好處",
+        "安全",
+        "保護自己"
+       ],
+       "answer": "因為牠想站在會贏的那一邊，保護自己。",
+       "hint": "想一想，牠想站在哪一邊？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "小蝙蝠最後為什麼孤孤單單、沒有朋友？",
+       "q_py": "xiǎo biān fú zuì hòu wèi shén me gū gū dān dān méi yǒu péng yǒu",
+       "q_en": "In the end, why was the little bat all alone with no friends?",
+       "keywords": [
+        "不誠實",
+        "說謊",
+        "騙",
+        "不相信",
+        "不信任",
+        "不喜歡",
+        "兩邊"
+       ],
+       "answer": "因為牠不誠實，鳥和野獸都不相信牠，也不要和牠做朋友。",
+       "hint": "大家發現牠說的話是真的嗎？"
       },
       {
        "type": "open",
-       "q": "如果你是小蝙蝠，你會怎麼做，才能交到真正的朋友？",
-       "sample": "我會說真話，不會看誰厲害就跟誰在一起。",
-       "praise": "你懂得用真心交朋友，真棒！"
+       "level": "evaluate",
+       "q": "你覺得小蝙蝠的做法聰明嗎？為什麼？",
+       "q_py": "nǐ jué de xiǎo biān fú de zuò fǎ cōng míng ma wèi shén me",
+       "q_en": "Do you think what the little bat did was smart? Why?",
+       "sample": "不聰明，因為說謊會失去別人的信任，最後沒有朋友。",
+       "praise": "你有自己的看法，很好！"
       }
      ]
     },
@@ -95,40 +165,83 @@
      "quiz": [
       {
        "type": "fact",
+       "level": "retrieve",
        "q": "「望塵莫及」的「塵」是指什麼？",
+       "q_py": "wàng chén mò jí de chén shì zhǐ shén me",
+       "q_en": "In the idiom 望塵莫及, what does 塵 refer to?",
        "keywords": [
         "灰塵",
         "塵土",
-        "沙塵",
-        "灰",
+        "沙土",
+        "煙塵",
         "土",
-        "尘"
+        "灰"
        ],
-       "answer": "「塵」是指人或馬車跑過去時揚起的灰塵、塵土。",
-       "hint": "跑得很快的時候，地上會飛起來的東西。"
+       "answer": "「塵」是車馬跑過時揚起的灰塵。",
+       "hint": "車子或馬跑得很快時，地上會飛起什麼？"
       },
       {
        "type": "fact",
-       "q": "「望塵莫及」是什麼意思？",
+       "level": "retrieve",
+       "q": "「望塵莫及」的「莫及」是什麼意思？",
+       "q_py": "wàng chén mò jí de mò jí shì shén me yì si",
+       "q_en": "In 望塵莫及, what does 莫及 mean?",
        "keywords": [
         "追不上",
         "趕不上",
+        "來不及",
         "比不上",
         "跟不上",
-        "落後",
-        "差很遠",
-        "差得遠",
-        "赶不上",
-        "追不到"
+        "不及"
        ],
-       "answer": "意思是只能看到前面揚起的灰塵，卻怎麼也追不上，比喻遠遠落後、比不上別人。",
-       "hint": "只看得到別人跑走留下的灰塵……"
+       "answer": "「莫及」就是追不上、趕不上。",
+       "hint": "「莫」是「不」的意思。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼只看得到前面的灰塵，就表示追不上？",
+       "q_py": "wèi shén me zhǐ kàn de dào qián miàn de huī chén jiù biǎo shì zhuī bú shàng",
+       "q_en": "Why does seeing only the dust ahead mean you cannot catch up?",
+       "keywords": [
+        "太遠",
+        "很遠",
+        "太快",
+        "很快",
+        "跑遠",
+        "跑得快",
+        "看不到"
+       ],
+       "answer": "因為前面的人跑得太快、太遠了，只剩下揚起的灰塵。",
+       "hint": "如果人還在身邊，你看到的會是灰塵嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「望塵莫及」現在多用來形容什麼？",
+       "q_py": "wàng chén mò jí xiàn zài duō yòng lái xíng róng shén me",
+       "q_en": "What is 望塵莫及 mostly used to describe today?",
+       "keywords": [
+        "比不上",
+        "差很多",
+        "遠遠",
+        "落後",
+        "趕不上",
+        "追不上",
+        "差距",
+        "差太多"
+       ],
+       "answer": "形容遠遠落後、差距很大，怎麼追也追不上。",
+       "hint": "想想看，它在說兩個人之間差多少？"
       },
       {
        "type": "open",
+       "level": "evaluate",
        "q": "有沒有哪個人的本領讓你覺得「望塵莫及」？你想怎麼努力追上他？",
-       "sample": "我同學跑步很快，我覺得望塵莫及，我想每天練習跑步。",
-       "praise": "肯努力追上別人，你一定會越來越厲害！"
+       "q_py": "yǒu méi yǒu nǎ ge rén de běn lǐng ràng nǐ jué de wàng chén mò jí nǐ xiǎng zěn me nǔ lì zhuī shàng tā",
+       "q_en": "Is there someone whose skill makes you feel 望塵莫及? How will you work to catch up?",
+       "sample": "我的同學跑步很快，讓我望塵莫及。我想每天早上練習跑步。",
+       "praise": "你會用成語說自己的經驗了！"
       }
      ]
     },
@@ -141,39 +254,81 @@
      "quiz": [
       {
        "type": "fact",
-       "q": "「河東獅吼」這個成語，和宋代哪一位大文學家寫的詩有關？",
+       "level": "retrieve",
+       "q": "「河東獅吼」和宋代哪一位大文學家寫的詩有關？",
+       "q_py": "hé dōng shī hǒu hé sòng dài nǎ yí wèi dà wén xué jiā xiě de shī yǒu guān",
+       "q_en": "Which great Song-dynasty writer's poem is the idiom 河東獅吼 connected to?",
        "keywords": [
         "蘇東坡",
         "蘇軾",
-        "苏东坡",
+        "东坡",
         "苏轼",
+        "苏东坡",
         "東坡"
        ],
-       "answer": "和蘇東坡（蘇軾）有關，他寫詩開玩笑，說朋友陳季常聽到「河東獅子吼」就嚇得拐杖掉了。",
-       "hint": "他也很愛吃，有一道菜叫「東坡肉」。"
+       "answer": "和蘇東坡（蘇軾）寫的詩有關。",
+       "hint": "他也寫過〈水調歌頭〉，號「東坡居士」。"
       },
       {
        "type": "fact",
-       "q": "「河東獅吼」原本用來形容什麼樣的人？",
+       "level": "retrieve",
+       "q": "蘇東坡的詩是在開哪一位朋友的玩笑？",
+       "q_py": "sū dōng pō de shī shì zài kāi nǎ yí wèi péng yǒu de wán xiào",
+       "q_en": "In his poem, which friend was Su Dongpo joking about?",
        "keywords": [
-        "妻子",
+        "陳季常",
+        "陳慥",
+        "季常",
+        "陈季常",
+        "陈慥"
+       ],
+       "answer": "蘇東坡開的是好朋友陳季常（陳慥）的玩笑。",
+       "hint": "這位朋友姓陳。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "詩裡的「獅子吼」其實是在說誰的聲音？",
+       "q_py": "shī lǐ de shī zi hǒu qí shí shì zài shuō shéi de shēng yīn",
+       "q_en": "In the poem, whose voice does “the lion’s roar” really refer to?",
+       "keywords": [
         "太太",
+        "妻子",
         "老婆",
         "夫人",
+        "柳氏",
+        "柳"
+       ],
+       "answer": "說的是陳季常的太太柳氏大聲罵人的聲音。",
+       "hint": "想一想，陳季常在家裡最怕誰？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「河東獅吼」現在用來形容什麼樣的人？",
+       "q_py": "hé dōng shī hǒu xiàn zài yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person is 河東獅吼 used to describe today?",
+       "keywords": [
         "兇",
         "凶",
-        "生氣",
-        "大聲",
-        "厲害"
+        "悍",
+        "罵",
+        "太太",
+        "妻子",
+        "老婆",
+        "怕"
        ],
-       "answer": "原本用來形容很兇、很會大聲發脾氣的妻子，後來也拿來開玩笑說怕太太的人。",
-       "hint": "陳季常最怕家裡的哪個人？"
+       "answer": "形容兇悍、愛大聲罵人的妻子，也用來說怕太太的丈夫。",
+       "hint": "想一想詩裡那個大聲的人是誰。"
       },
       {
        "type": "open",
+       "level": "evaluate",
        "q": "你覺得用「河東獅吼」形容別人時，要注意什麼？為什麼？",
-       "sample": "只能在熟的朋友之間開玩笑用，因為這個詞有點取笑人的意思，用錯了會讓人不高興。",
-       "praise": "你懂得注意說話的分寸，很成熟！"
+       "q_py": "nǐ jué de yòng hé dōng shī hǒu xíng róng bié rén shí yào zhù yì shén me wèi shén me",
+       "q_en": "When using 河東獅吼 to describe someone, what should you be careful about? Why?",
+       "sample": "要注意場合和對方的感受，因為這個成語帶有取笑的意思，用錯會讓人不舒服。",
+       "praise": "你考慮到別人的感受，很成熟！"
       }
      ]
     }

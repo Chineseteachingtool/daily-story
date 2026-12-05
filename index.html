@@ -101,6 +101,19 @@
   .qnum{font-size:13px;color:var(--muted);margin-top:8px}
   .qline{display:flex;gap:10px;align-items:flex-start}
   .qtext{font-family:"LXGW WenKai TC",serif;font-size:24px;margin:4px 0 12px;flex:1;line-height:1.45}
+  .qtext ruby{ruby-align:center;margin:0 1px}
+  .qtext rt{font-family:"Noto Sans TC",system-ui,sans-serif;font-size:.5em;color:var(--lv);font-weight:500;letter-spacing:0;line-height:1.2}
+  .qtext.nopy rt{display:none}
+  .qtext.haspy{line-height:2.2;margin-top:10px}
+  .qtools[hidden]{display:none!important}
+  .qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+  .qhead .qnum{margin-top:0}
+  .qtools{display:flex;gap:6px;align-items:center;flex:none}
+  .qtools .iconbtn{width:34px;height:34px;font-size:17px}
+  .qtool{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;font:inherit;font-size:12.5px;cursor:pointer;color:var(--ink);white-space:nowrap}
+  .qtool.on{background:var(--lv);border-color:var(--lv);color:#fff;font-weight:700}
+  .qen{margin:-4px 0 12px;padding:8px 12px;background:#fff;border-left:4px solid var(--lv);border-radius:0 10px 10px 0;font-size:16px;color:var(--ink)}
+  .qen small{color:var(--muted);font-size:12px;margin-left:6px}
   .iconbtn{border:0;background:#fff;border-radius:50%;width:40px;height:40px;font-size:20px;cursor:pointer;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.12)}
   .chat{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
   .bubble{max-width:85%;padding:9px 14px;border-radius:16px;font-size:16px;line-height:1.5}
@@ -189,11 +202,19 @@
       </div>
       <div class="quiz" id="quiz" hidden>
         <div class="quiz-head">
-          <h3>Great watching! Now answer 3 questions</h3>
+          <h3 id="quizTitle">Great watching! Now answer the questions</h3>
           <div class="stars" id="stars"></div>
         </div>
-        <div class="qnum" id="qNum"></div>
-        <div class="qline"><p class="qtext" id="qText"></p><button class="iconbtn" id="sayBtn" title="Read again">🔊</button></div>
+        <div class="qhead">
+          <div class="qnum" id="qNum"></div>
+          <div class="qtools">
+            <button class="iconbtn" id="sayBtn" title="Read again">🔊</button>
+            <button class="qtool on" id="pyBtn" title="Show or hide pinyin">Pinyin</button>
+            <button class="qtool" id="enBtn" title="Show the question in English">English</button>
+          </div>
+        </div>
+        <p class="qtext" id="qText"></p>
+        <p class="qen" id="qEn" hidden></p>
         <div class="chat" id="chat"></div>
         <form class="answer" id="answerForm" autocomplete="off">
           <button type="button" class="mic" id="micBtn" title="Tap and speak your answer">🎤</button>
@@ -218,7 +239,7 @@
     </aside>
   </div>
 
-  <details class="card">
+  <details class="card" id="criteria" hidden style="display:none">
     <summary>Grading criteria</summary>
     <table>
       <thead><tr><th>Level</th><th>Speech rate (characters/min)</th><th>Topics and length</th></tr></thead>
@@ -530,7 +551,7 @@ $("#fsBtn").onclick = () => {
   else if (box.requestFullscreen) box.requestFullscreen().catch(() => {});
 };
 
-/* ===== 看完影片的三個問題 =====
+/* ===== 看完影片的問答（每天 5 題，依 PIRLS 四層次） =====
    fact 題：答案包含任一 keyword 就算對；答錯先給提示，第二次再告訴答案。
    open 題：沒有標準答案，孩子說了什麼都給予回應與鼓勵，再分享參考想法。 */
 let Q = {list:[], i:0, tries:0, score:0, answered:false};
@@ -601,24 +622,81 @@ function openQuiz(){
   const list = viewing.quiz || [];
   const box = $("#quiz"); box.hidden = false;
   if (!list.length){
-    $("#qNum").textContent = ""; $("#qText").textContent = "No questions for this video yet.";
+    $("#qNum").textContent = ""; $("#qText").textContent = "No questions for this video yet."; $(".qtools").hidden = true; $("#qEn").hidden = true;
     $("#answerForm").hidden = true; return;
   }
   Q = {list, i:0, tries:0, score:0, answered:false};
-  $("#answerForm").hidden = false;
+  $("#answerForm").hidden = false; $(".qtools").hidden = false;
+  $("#quizTitle").textContent = `Great watching! Now answer ${list.length} questions`;
   showQuestion();
   box.scrollIntoView({behavior:"smooth", block:"start"});
 }
 function renderStars(){
   $("#stars").textContent = Q.list.map((_, k) => k < Q.score ? "⭐" : "☆").join("");
 }
+/* 題目上方的拼音：優先用每日資料裡寫好的 q_py（逐字對應、臺灣讀音）；
+   舊題目沒有 q_py 時，才用 pinyin-pro 自動產生（可能有少數破音字不準） */
+const HAN_RE = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
+const PIRLS_LABEL = {retrieve:"Retrieve", infer:"Infer", interpret:"Interpret & integrate", evaluate:"Evaluate"};
+let pinyinLib = null;
+function loadPinyinLib(){
+  if (pinyinLib) return pinyinLib;
+  pinyinLib = new Promise((ok, fail) => {
+    const s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/pinyin-pro@3.29.5/dist/index.js";
+    s.onload = () => window.pinyinPro ? ok(window.pinyinPro) : fail();
+    s.onerror = fail;
+    document.head.appendChild(s);
+  });
+  return pinyinLib;
+}
+function rubyHTML(text, syllables){
+  let k = 0;
+  return Array.from(text).map(ch => {
+    if (HAN_RE.test(ch) && syllables && k < syllables.length) return `<ruby>${esc(ch)}<rt>${esc(syllables[k++])}</rt></ruby>`;
+    return esc(ch);
+  }).join("");
+}
+function renderQuestionText(q){
+  const box = $("#qText");
+  if (q.q_py){ box.innerHTML = rubyHTML(q.q, q.q_py.trim().split(/\s+/)); box.classList.add("haspy"); return; }
+  box.textContent = q.q; box.classList.remove("haspy");
+  const mine = q;
+  loadPinyinLib().then(lib => {
+    if (Q.list[Q.i] !== mine) return;
+    const arr = lib.pinyin(q.q, {type:"array"});
+    const chars = Array.from(q.q);
+    const syl = chars.map((c, i) => HAN_RE.test(c) ? arr[i] : null).filter(Boolean);
+    box.innerHTML = rubyHTML(q.q, syl); box.classList.add("haspy");
+  }).catch(() => {});
+}
+let showPinyin = store.get("pinyin", true);
+function applyPinyin(){
+  $("#qText").classList.toggle("nopy", !showPinyin);
+  $("#pyBtn").classList.toggle("on", showPinyin);
+}
+$("#pyBtn").onclick = () => { showPinyin = !showPinyin; store.set("pinyin", showPinyin); applyPinyin(); };
+/* 英文翻譯：預設隱藏，看不懂才點；舊題目沒有 q_en 時用翻譯服務 */
+$("#enBtn").onclick = () => {
+  const box = $("#qEn"), q = Q.list[Q.i];
+  if (!q) return;
+  if (!box.hidden){ box.hidden = true; $("#enBtn").classList.remove("on"); return; }
+  box.hidden = false; $("#enBtn").classList.add("on");
+  if (q.q_en){ box.textContent = q.q_en; return; }
+  box.innerHTML = "Translating…";
+  getTranslator().then(t => withTimeout(t.translate(q.q), 6000))
+    .then(en => { if (Q.list[Q.i] === q) box.innerHTML = `${esc(en)}<small>(machine translation)</small>`; })
+    .catch(() => { if (Q.list[Q.i] === q) box.textContent = "Sorry, the translation is not available right now."; });
+};
+
 function showQuestion(){
   closeMicWindow("answer");
   const q = Q.list[Q.i];
   Q.tries = 0; Q.answered = false;
   $("#chat").innerHTML = "";
-  $("#qNum").textContent = `Question ${Q.i + 1} of ${Q.list.length}`;
-  $("#qText").textContent = q.q;
+  $("#qNum").textContent = `Question ${Q.i + 1} of ${Q.list.length}` + (PIRLS_LABEL[q.level] ? ` · ${PIRLS_LABEL[q.level]}` : "");
+  renderQuestionText(q); applyPinyin();
+  $("#qEn").hidden = true; $("#enBtn").classList.remove("on");
   $("#answerInput").value = ""; $("#answerInput").disabled = false;
   $("#nextBtn").hidden = true;
   renderStars();
@@ -668,7 +746,7 @@ function respond(answer){
 function finishQuiz(){
   const n = Q.list.length, s = Q.score;
   $("#qNum").textContent = ""; $("#answerForm").hidden = true; $("#nextBtn").hidden = true;
-  $("#qText").textContent = "";
+  $("#qText").textContent = ""; $("#qEn").hidden = true; $(".qtools").hidden = true;
   const msg = s === n ? "全部答對，你是故事小達人！" : s >= n - 1 ? "表現很棒，繼續加油！" : "謝謝你認真回答，明天再來聽新故事吧！";
   $("#chat").innerHTML = `<div class="done-card"><div class="big">${"⭐".repeat(s)}${"☆".repeat(n - s)}</div><p><b>${msg}</b></p>
     <button class="btn ghost small" id="againBtn">↻ Try again</button></div>`;
@@ -679,7 +757,7 @@ function finishQuiz(){
 }
 $("#answerForm").addEventListener("submit", e => { e.preventDefault(); respond($("#answerInput").value); });
 $("#nextBtn").onclick = () => { if (Q.i < Q.list.length - 1){ Q.i++; showQuestion(); } else finishQuiz(); };
-$("#sayBtn").onclick = () => speak($("#qText").textContent, true);
+$("#sayBtn").onclick = () => { const q = Q.list[Q.i]; speak(q ? q.q : $("#qText").textContent, true); };
 if ("speechSynthesis" in window){ loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
 $("#voiceSel").onchange = () => { store.set("voice", $("#voiceSel").value); speak("小朋友好，我們一起來回答問題吧！", true); };
 $("#voiceTry").onclick = () => speak("小朋友好，我們一起來回答問題吧！", true);

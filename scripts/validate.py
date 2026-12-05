@@ -4,6 +4,9 @@ Usage: python3 scripts/validate.py
 import json, re, sys, datetime
 
 LEVELS = ["k", "p1", "p2", "m"]
+PIRLS_FROM = "2026-12-05"   # 從這天起：每部影片 5 題，依 PIRLS 四層次，附拼音與英文
+PIRLS = {"retrieve": "直接提取", "infer": "直接推論", "interpret": "詮釋整合", "evaluate": "比較評估"}
+HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 problems = []
 
 def bad(msg):
@@ -51,8 +54,19 @@ for d in days:
                 bad(f"{where}：同一天重複使用影片 {v.get('id')}")
             seen_today.add(v.get("id"))
         quiz = v.get("quiz", [])
-        if len(quiz) != 3:
-            bad(f"{where}：quiz 必須剛好 3 題（目前 {len(quiz)}）")
+        strict = d.get("date", "") >= PIRLS_FROM
+        if strict and len(quiz) != 5:
+            bad(f"{where}：quiz 必須剛好 5 題（目前 {len(quiz)}）")
+        if not strict and len(quiz) not in (3, 5):
+            bad(f"{where}：quiz 必須是 3 或 5 題（目前 {len(quiz)}）")
+        if strict:
+            levels = [q.get("level") for q in quiz]
+            for lvname in PIRLS:
+                if lvname not in levels:
+                    bad(f"{where}：缺少 PIRLS 層次 {lvname}（{PIRLS[lvname]}）")
+            order = [list(PIRLS).index(x) for x in levels if x in PIRLS]
+            if order != sorted(order):
+                bad(f"{where}：題目要由淺到深排列（提取→推論→詮釋→評估）")
         for i, q in enumerate(quiz, 1):
             if q.get("type") not in ("fact", "open"):
                 bad(f"{where} 第{i}題：type 必須是 fact 或 open")
@@ -66,6 +80,19 @@ for d in days:
                         bad(f"{where} 第{i}題：fact 題缺少 {key}")
             if q.get("type") == "open" and not str(q.get("sample", "")).strip():
                 bad(f"{where} 第{i}題：open 題缺少 sample")
+            if strict:
+                if q.get("level") not in PIRLS:
+                    bad(f"{where} 第{i}題：level 必須是 {', '.join(PIRLS)}")
+                if q.get("level") == "evaluate" and q.get("type") != "open":
+                    bad(f"{where} 第{i}題：evaluate（比較評估）題必須是 open 題")
+                if not str(q.get("q_en", "")).strip():
+                    bad(f"{where} 第{i}題：缺少英文翻譯 q_en")
+                han = HAN.findall(q.get("q", ""))
+                syl = str(q.get("q_py", "")).split()
+                if len(han) != len(syl):
+                    bad(f"{where} 第{i}題：拼音數量（{len(syl)}）和漢字數量（{len(han)}）不一致：{q.get('q')}")
+                elif any(not re.fullmatch(r"[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+", s) for s in syl):
+                    bad(f"{where} 第{i}題：拼音格式錯誤（要用小寫、帶聲調符號，例如 shī zi）")
 
 if problems:
     print("發現問題：")
