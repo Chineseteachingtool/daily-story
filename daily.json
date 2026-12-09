@@ -1,6 +1,339 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "picks": {
+    "k": {
+     "id": "DxRZOFje2oE",
+     "title": "佳佳老師說故事 EP204《桃太郎》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・勇敢與合作",
+     "why": "經典民間故事，情節簡單又有冒險感，讓小朋友體會勇敢和朋友互相幫忙的力量。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "桃太郎是從什麼東西裡面跑出來的？",
+       "q_py": "táo tài láng shì cóng shén me dōng xi lǐ miàn pǎo chū lái de",
+       "q_en": "What did Momotaro come out of?",
+       "keywords": [
+        "桃子",
+        "桃"
+       ],
+       "answer": "桃太郎是從一顆大桃子裡面跑出來的。",
+       "hint": "看看他的名字裡有什麼水果！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "桃太郎帶了哪些動物朋友一起去？",
+       "q_py": "táo tài láng dài le nǎ xiē dòng wù péng yǒu yì qǐ qù",
+       "q_en": "Which animal friends went with Momotaro?",
+       "keywords": [
+        "狗",
+        "小狗",
+        "猴",
+        "猴子",
+        "雞",
+        "雉雞",
+        "野雞",
+        "鳥"
+       ],
+       "answer": "他帶了小狗、猴子和雉雞一起去。",
+       "hint": "有一隻會汪汪叫的動物喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼小動物願意跟著桃太郎一起去？",
+       "q_py": "wèi shén me xiǎo dòng wù yuàn yì gēn zhe táo tài láng yì qǐ qù",
+       "q_en": "Why were the little animals willing to go with Momotaro?",
+       "keywords": [
+        "糰子",
+        "丸子",
+        "團子",
+        "点心",
+        "點心",
+        "吃的",
+        "食物",
+        "分享",
+        "分給"
+       ],
+       "answer": "因為桃太郎把好吃的糰子分給牠們，牠們也想幫忙。",
+       "hint": "桃太郎給了牠們什麼好吃的東西？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "桃太郎和動物朋友們為什麼能成功？",
+       "q_py": "táo tài láng hé dòng wù péng yǒu men wèi shén me néng chéng gōng",
+       "q_en": "Why were Momotaro and his animal friends able to succeed?",
+       "sample": "因為大家很勇敢，又一起合作、互相幫忙。",
+       "praise": "你想得很仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是桃太郎，你會找誰當你的好幫手？為什麼？",
+       "q_py": "rú guǒ nǐ shì táo tài láng nǐ huì zhǎo shéi dāng nǐ de hǎo bāng shǒu wèi shén me",
+       "q_en": "If you were Momotaro, who would you choose as your helper? Why?",
+       "sample": "我會找我的好朋友，因為他很勇敢，也很會幫助別人。",
+       "praise": "好棒的想法！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "vsJJliOIsTI",
+     "title": "東雨寓言故事 EP8《誠實的樵夫》",
+     "channel": "東雨文化",
+     "topic": "寓言・誠實",
+     "why": "經典的金斧頭銀斧頭故事，情節對比清楚，適合低年級討論誠實與貪心。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "樵夫的什麼東西掉進了水裡？",
+       "q_py": "qiáo fū de shén me dōng xi diào jìn le shuǐ lǐ",
+       "q_en": "What did the woodcutter drop into the water?",
+       "keywords": [
+        "斧頭",
+        "斧",
+        "斧子",
+        "斧头"
+       ],
+       "answer": "樵夫的斧頭掉進了水裡。",
+       "hint": "是他砍柴時用的工具！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "樵夫的工作是做什麼？",
+       "q_py": "qiáo fū de gōng zuò shì zuò shén me",
+       "q_en": "What was the woodcutter's job?",
+       "keywords": [
+        "砍柴",
+        "砍樹",
+        "砍树",
+        "柴",
+        "木頭"
+       ],
+       "answer": "樵夫的工作是上山砍柴。",
+       "hint": "他每天拿著斧頭上山做什麼呢？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼樵夫可以得到金斧頭和銀斧頭？",
+       "q_py": "wèi shén me qiáo fū kě yǐ dé dào jīn fǔ tóu hé yín fǔ tóu",
+       "q_en": "Why did the woodcutter get the gold axe and the silver axe?",
+       "keywords": [
+        "誠實",
+        "诚实",
+        "說實話",
+        "说实话",
+        "不說謊",
+        "不说谎",
+        "老實",
+        "老实",
+        "不貪心"
+       ],
+       "answer": "因為他很誠實，說金斧頭和銀斧頭都不是他的。",
+       "hint": "他有沒有說謊呢？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "做人要誠實，不可以貪心；誠實的人會得到好報。",
+       "praise": "說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你撿到一個不是你的東西，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ jiǎn dào yí ge bú shì nǐ de dōng xi nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you found something that wasn't yours, what would you do? Why?",
+       "sample": "我會交給老師或還給主人，因為不是自己的東西不能拿。",
+       "praise": "你是誠實的好孩子！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "o9shi0SD1oI",
+     "title": "寶吉祥成語故事 第三輯《葉公好龍》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・表裡如一",
+     "why": "短小有趣的成語典故，讓中高年級認識「葉公好龍」的意思，學會分辨真心喜歡和表面喜歡。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "葉公最喜歡什麼？",
+       "q_py": "yè gōng zuì xǐ huān shén me",
+       "q_en": "What did Lord Ye like most?",
+       "keywords": [
+        "龍",
+        "龙"
+       ],
+       "answer": "葉公最喜歡龍。",
+       "hint": "看看成語裡的最後一個字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "真的龍來了以後，葉公怎麼樣了？",
+       "q_py": "zhēn de lóng lái le yǐ hòu yè gōng zěn me yàng le",
+       "q_en": "What happened to Lord Ye after the real dragon came?",
+       "keywords": [
+        "嚇",
+        "吓",
+        "跑",
+        "逃",
+        "怕",
+        "昏"
+       ],
+       "answer": "葉公嚇壞了，趕快逃走。",
+       "hint": "他是開心，還是害怕呢？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼真龍會來找葉公？",
+       "q_py": "wèi shén me zhēn lóng huì lái zhǎo yè gōng",
+       "q_en": "Why did the real dragon come to visit Lord Ye?",
+       "keywords": [
+        "喜歡",
+        "喜欢",
+        "聽說",
+        "听说",
+        "愛龍",
+        "爱龙",
+        "好龍",
+        "知道"
+       ],
+       "answer": "因為真龍聽說葉公非常喜歡龍，想來看看他。",
+       "hint": "真龍聽說了葉公的什麼事？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「葉公好龍」這個成語是用來形容什麼樣的人？",
+       "q_py": "yè gōng hào lóng zhè ge chéng yǔ shì yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person does the idiom 葉公好龍 describe?",
+       "keywords": [
+        "假裝",
+        "假装",
+        "表面",
+        "嘴巴",
+        "口頭",
+        "口头",
+        "不是真",
+        "假"
+       ],
+       "answer": "形容嘴巴上說喜歡，其實並不是真心喜歡的人。",
+       "hint": "葉公是真的喜歡龍嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有說自己喜歡一件事，但真的遇到時卻害怕的經驗？說說看。",
+       "q_py": "nǐ yǒu méi yǒu shuō zì jǐ xǐ huān yí jiàn shì dàn zhēn de yù dào shí què hài pà de jīng yàn shuō shuō kàn",
+       "q_en": "Have you ever said you liked something, but felt scared when you really faced it? Tell us about it.",
+       "sample": "我說喜歡游泳，可是第一次到深水區時很害怕；後來我慢慢練習，就不怕了。",
+       "praise": "謝謝你誠實分享！"
+      }
+     ]
+    },
+    "m": {
+     "id": "_r3gglHGsVM",
+     "title": "寶吉祥成語故事 第二輯《完璧歸趙》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・《史記》・智勇雙全",
+     "why": "出自《史記・廉頗藺相如列傳》的經典典故，適合中學生認識戰國歷史，並討論藺相如的智慧與勇氣。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "秦王說要用什麼來換趙國的和氏璧？",
+       "q_py": "qín wáng shuō yào yòng shén me lái huàn zhào guó de hé shì bì",
+       "q_en": "What did the King of Qin offer in exchange for Zhao's He Shi jade?",
+       "keywords": [
+        "十五座城",
+        "十五城",
+        "城池",
+        "城"
+       ],
+       "answer": "秦王說要用十五座城來交換。",
+       "hint": "是一個很大的數字，和土地有關。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "趙王派誰帶著和氏璧去秦國？",
+       "q_py": "zhào wáng pài shéi dài zhe hé shì bì qù qín guó",
+       "q_en": "Whom did the King of Zhao send to Qin with the jade?",
+       "keywords": [
+        "藺相如",
+        "蔺相如",
+        "相如"
+       ],
+       "answer": "趙王派藺相如帶著和氏璧去秦國。",
+       "hint": "他就是這個故事的主角。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "藺相如為什麼要假裝說和氏璧上有瑕疵？",
+       "q_py": "lìn xiàng rú wèi shén me yào jiǎ zhuāng shuō hé shì bì shàng yǒu xiá cī",
+       "q_en": "Why did Lin Xiangru pretend there was a flaw in the jade?",
+       "keywords": [
+        "拿回",
+        "取回",
+        "要回",
+        "騙回",
+        "没有誠意",
+        "沒有誠意",
+        "不想給城",
+        "不给城",
+        "不給城"
+       ],
+       "answer": "因為他看出秦王沒有誠意交出城池，想藉機把璧拿回來。",
+       "hint": "想一想：秦王真的打算給城嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「完璧歸趙」現在用來比喻什麼？",
+       "q_py": "wán bì guī zhào xiàn zài yòng lái bǐ yù shén me",
+       "q_en": "What does the idiom 完璧歸趙 mean today?",
+       "keywords": [
+        "歸還",
+        "归还",
+        "還給",
+        "还给",
+        "完整",
+        "完好",
+        "原物"
+       ],
+       "answer": "比喻把原來的東西完好無缺地歸還給主人。",
+       "hint": "「完」是完整，「歸」是送回去。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得藺相如是一個怎樣的人？請從故事中舉例說明。",
+       "q_py": "nǐ jué de lìn xiàng rú shì yí ge zěn yàng de rén qǐng cóng gù shì zhōng jǔ lì shuō míng",
+       "q_en": "What kind of person do you think Lin Xiangru was? Give an example from the story.",
+       "sample": "他智勇雙全：看出秦王沒誠意就用計拿回璧，還敢以撞柱子威脅秦王，最後讓璧平安回到趙國。",
+       "praise": "你的分析很有條理！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-09",
    "picks": {
@@ -3001,178 +3334,6 @@
        "q": "你在學習或練習某件事時，有沒有因為太急而失敗的經驗？後來你怎麼調整？",
        "sample": "我想很快學會彈一首曲子，結果一直彈錯，後來每天慢慢練一小段就會了。",
        "praise": "懂得一步一步來，才是真正的進步！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "picks": {
-    "k": {
-     "id": "CQwYloz5S0s",
-     "title": "佳佳老師說故事 EP176《紅鼻子的馴鹿》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・接納自己的不一樣",
-     "why": "佳佳老師溫柔講述耶誕節前的經典故事，讓幼兒明白每個人的不一樣都可能是特別的長處。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的馴鹿，鼻子是什麼顏色？",
-       "keywords": [
-        "紅",
-        "红",
-        "紅色",
-        "红色"
-       ],
-       "answer": "小馴鹿的鼻子是紅色的，還會發亮喔！",
-       "hint": "故事名字裡就有答案。"
-      },
-      {
-       "type": "fact",
-       "q": "故事裡的馴鹿，是幫誰拉雪橇？",
-       "keywords": [
-        "聖誕老公公",
-        "圣诞老公公",
-        "聖誕老人",
-        "圣诞老人",
-        "耶誕老公公",
-        "耶誕老人",
-        "聖誕",
-        "圣诞",
-        "耶誕"
-       ],
-       "answer": "馴鹿幫聖誕老公公拉雪橇，送禮物給小朋友。",
-       "hint": "他穿紅衣服、有白鬍子，會送禮物。"
-      },
-      {
-       "type": "open",
-       "q": "你有什麼地方和別人不一樣？你喜歡它嗎？",
-       "sample": "我的頭髮捲捲的，我覺得很可愛。",
-       "praise": "你的不一樣，就是你的特別！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "8A_NDO7Ms48",
-     "title": "伊索寓言《烏鴉與狐狸》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・不被好聽話騙",
-     "why": "經典伊索寓言動畫，情節簡短好懂，幫助低年級孩子學會分辨甜言蜜語、不愛慕虛榮。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "烏鴉嘴裡叼著什麼東西？",
-       "keywords": [
-        "肉",
-        "一塊肉",
-        "乳酪",
-        "奶酪",
-        "起司",
-        "芝士",
-        "食物"
-       ],
-       "answer": "烏鴉嘴裡叼著一塊好吃的食物，狐狸很想要。",
-       "hint": "是可以吃的東西喔。"
-      },
-      {
-       "type": "fact",
-       "q": "狐狸說了好聽的話，請烏鴉做什麼？",
-       "keywords": [
-        "唱歌",
-        "唱",
-        "歌"
-       ],
-       "answer": "狐狸請烏鴉唱歌，烏鴉一張嘴，食物就掉下去被狐狸拿走了。",
-       "hint": "要張開嘴巴才能做的事。"
-      },
-      {
-       "type": "open",
-       "q": "如果有人一直說好聽的話，想要你的東西，你會怎麼做？",
-       "sample": "我會先想一想，他是不是真的喜歡我，還是只想要我的點心。",
-       "praise": "你會動腦想清楚，不會被騙！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "mk4qMASvDTU",
-     "title": "《給孩子的神話－山海經》第5集《精衛填海》",
-     "channel": "森林圖書館童書",
-     "topic": "神話・堅持不懈",
-     "why": "以繪本動畫講述《山海經》著名神話，適合高年級認識中國古代神話與「精衛填海」的精神。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "精衛原本是誰的女兒？",
-       "keywords": [
-        "炎帝",
-        "神農"
-       ],
-       "answer": "精衛原本是炎帝的小女兒，名叫女娃。",
-       "hint": "一位古代的帝王，名字裡有「火」的感覺。"
-      },
-      {
-       "type": "fact",
-       "q": "精衛變成小鳥後，每天銜什麼丟進大海？",
-       "keywords": [
-        "石頭",
-        "石子",
-        "石",
-        "樹枝",
-        "树枝",
-        "木頭",
-        "木头",
-        "木枝"
-       ],
-       "answer": "她每天從山上銜來小石子和樹枝，丟進東海，想把大海填平。",
-       "hint": "山上撿得到的小東西。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得精衛這樣做，是傻還是勇敢？為什麼？",
-       "sample": "我覺得是勇敢，因為她知道很難，還是不放棄。",
-       "praise": "你說出了自己的看法和理由，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "eclNljXeBEI",
-     "title": "成語任務 10｜自相矛盾",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・言行一致",
-     "why": "以動畫講解出自《韓非子》的成語典故，適合中學生理解邏輯矛盾，並練習在論述中運用。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的楚國人在市場上賣哪兩樣東西？",
-       "keywords": [
-        "矛",
-        "盾",
-        "矛和盾",
-        "盾牌"
-       ],
-       "answer": "他同時賣矛和盾，誇矛什麼都刺得穿，又誇盾什麼都刺不穿。",
-       "hint": "成語本身的後兩個字。"
-      },
-      {
-       "type": "fact",
-       "q": "有人問了他一句什麼話，讓他答不出來？",
-       "keywords": [
-        "你的矛刺你的盾",
-        "以子之矛",
-        "刺你的盾",
-        "矛刺盾",
-        "刺盾",
-        "攻子之盾"
-       ],
-       "answer": "有人問：「用你的矛去刺你的盾，會怎麼樣？」他就答不出來了。",
-       "hint": "把他誇的兩樣東西放在一起試試看。"
-      },
-      {
-       "type": "open",
-       "q": "請舉一個生活中「自相矛盾」的說法或做法，並說說為什麼矛盾。",
-       "sample": "有人說要減少用塑膠，卻每天買瓶裝水，說的和做的不一致。",
-       "praise": "你能找出前後不一致的地方，思考很敏銳！"
       }
      ]
     }
