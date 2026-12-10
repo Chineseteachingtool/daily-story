@@ -1,6 +1,312 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "picks": {
+    "k": {
+     "id": "il_BZ4yybqk",
+     "title": "東雨寓言故事 EP12《黑羊與白羊》",
+     "channel": "東雨文化",
+     "topic": "寓言・禮讓",
+     "why": "情節短又好懂，兩隻羊在窄橋上互不相讓的畫面，很適合讓小朋友學會禮讓和排隊。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡有哪兩隻動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhī dòng wù",
+       "q_en": "Which two animals are in the story?",
+       "keywords": [
+        "羊",
+        "黑羊",
+        "白羊",
+        "山羊"
+       ],
+       "answer": "有一隻黑羊和一隻白羊。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "黑羊和白羊在哪裡遇到了？",
+       "q_py": "hēi yáng hé bái yáng zài nǎ lǐ yù dào le",
+       "q_en": "Where did the black goat and the white goat meet?",
+       "keywords": [
+        "橋",
+        "獨木橋",
+        "小橋",
+        "河"
+       ],
+       "answer": "牠們在一座窄窄的小橋上遇到了。",
+       "hint": "那個地方下面有河水喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼兩隻羊最後都掉到水裡？",
+       "q_py": "wèi shén me liǎng zhī yáng zuì hòu dōu diào dào shuǐ lǐ",
+       "q_en": "Why did both goats fall into the water in the end?",
+       "keywords": [
+        "不讓",
+        "不肯讓",
+        "誰也不讓",
+        "互不相讓",
+        "擠",
+        "撞",
+        "頂",
+        "吵架",
+        "打架"
+       ],
+       "answer": "因為牠們誰也不肯讓誰，在橋上互相頂來頂去，就一起掉下去了。",
+       "hint": "牠們有沒有讓對方先走？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "要懂得禮讓，大家互相讓一讓，才不會兩個人都吃虧。",
+       "praise": "你想得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你和朋友都想先溜滑梯，你會怎麼做？",
+       "q_py": "rú guǒ nǐ hé péng yǒu dōu xiǎng xiān liū huá tī nǐ huì zěn me zuò",
+       "q_en": "If you and your friend both want to go down the slide first, what would you do?",
+       "sample": "我會讓朋友先溜，或是我們排隊輪流玩。",
+       "praise": "你真是會禮讓的好孩子！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "5QP0x44csws",
+     "title": "東雨寓言故事 EP6《自大的蚊子》",
+     "channel": "東雨文化",
+     "topic": "寓言・謙虛",
+     "why": "經典伊索寓言，小蚊子打贏獅子卻得意忘形，讓低年級孩子明白「謙虛」的重要。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蚊子向哪一種大動物挑戰？",
+       "q_py": "wén zi xiàng nǎ yì zhǒng dà dòng wù tiǎo zhàn",
+       "q_en": "Which big animal did the mosquito challenge?",
+       "keywords": [
+        "獅子",
+        "狮子"
+       ],
+       "answer": "蚊子向獅子挑戰。",
+       "hint": "牠是森林之王喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蚊子贏了以後，被什麼東西抓住了？",
+       "q_py": "wén zi yíng le yǐ hòu bèi shén me dōng xi zhuā zhù le",
+       "q_en": "After the mosquito won, what caught it?",
+       "keywords": [
+        "蜘蛛",
+        "蜘蛛網",
+        "蛛網",
+        "網"
+       ],
+       "answer": "蚊子被蜘蛛網黏住，被蜘蛛抓住了。",
+       "hint": "是一張黏黏的網！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "蚊子為什麼沒有注意到前面的危險？",
+       "q_py": "wén zi wèi shén me méi yǒu zhù yì dào qián miàn de wéi xiǎn",
+       "q_en": "Why didn't the mosquito notice the danger ahead?",
+       "keywords": [
+        "驕傲",
+        "得意",
+        "自大",
+        "炫耀",
+        "太高興",
+        "了不起"
+       ],
+       "answer": "因為牠打贏獅子後太得意、太驕傲，只顧著炫耀。",
+       "hint": "想想故事名字裡形容蚊子的詞。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "故事的名字為什麼叫「自大的蚊子」？",
+       "q_py": "gù shì de míng zi wèi shén me jiào zì dà de wén zi",
+       "q_en": "Why is the story called \"The Arrogant Mosquito\"?",
+       "sample": "因為蚊子覺得自己最厲害，看不起別人，結果反而被蜘蛛抓住，告訴我們要謙虛。",
+       "praise": "你把整個故事連起來想了，很棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得做好一件事以後，應該怎麼做才好？為什麼？",
+       "q_py": "nǐ jué de zuò hǎo yí jiàn shì yǐ hòu yīng gāi zěn me zuò cái hǎo wèi shén me",
+       "q_en": "After you do something well, what do you think is the best thing to do? Why?",
+       "sample": "可以開心，但不要驕傲，要繼續小心、繼續努力，才不會像蚊子一樣出事。",
+       "praise": "你有自己的想法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "u_49VoOD8Lo",
+     "title": "「看動畫．學歷史」第九集：孫中山（普通話）",
+     "channel": "香港教育大學中文動畫系列",
+     "topic": "歷史人物・孫中山",
+     "why": "大學製作的普通話歷史動畫，用故事認識孫中山與推翻帝制的歷史，適合高年級建立歷史概念。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孫中山年輕的時候學的是什麼？",
+       "q_py": "sūn zhōng shān nián qīng de shí hòu xué de shì shén me",
+       "q_en": "What did Sun Yat-sen study when he was young?",
+       "keywords": [
+        "醫",
+        "醫學",
+        "醫生",
+        "行醫",
+        "医"
+       ],
+       "answer": "孫中山學的是醫學，當過醫生。",
+       "hint": "他本來是幫人看病的。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孫中山帶領大家推翻了哪一個朝代？",
+       "q_py": "sūn zhōng shān dài lǐng dà jiā tuī fān le nǎ yí ge cháo dài",
+       "q_en": "Which dynasty did Sun Yat-sen lead people to overthrow?",
+       "keywords": [
+        "清",
+        "清朝",
+        "滿清"
+       ],
+       "answer": "他帶領革命推翻了清朝。",
+       "hint": "這是中國最後一個朝代。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孫中山為什麼放下醫生的工作，去做革命？",
+       "q_py": "sūn zhōng shān wèi shén me fàng xià yī shēng de gōng zuò qù zuò gé mìng",
+       "q_en": "Why did Sun Yat-sen give up being a doctor to start a revolution?",
+       "keywords": [
+        "救國",
+        "國家",
+        "人民",
+        "百姓",
+        "落後",
+        "腐敗",
+        "改變",
+        "救中國"
+       ],
+       "answer": "因為他覺得國家很落後、人民很苦，醫生只能救少數人，革命才能救國家。",
+       "hint": "他想救的不只是病人，還有什麼？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "從孫中山的故事裡，你看到他有哪些特質？",
+       "q_py": "cóng sūn zhōng shān de gù shì lǐ nǐ kàn dào tā yǒu nǎ xiē tè zhí",
+       "q_en": "From Sun Yat-sen's story, what qualities do you see in him?",
+       "sample": "他很有理想、愛國，失敗很多次也不放棄，非常堅持。",
+       "praise": "你整理得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "孫中山失敗了很多次還繼續努力，你覺得值得嗎？為什麼？",
+       "q_py": "sūn zhōng shān shī bài le hěn duō cì hái jì xù nǔ lì nǐ jué de zhí dé ma wèi shén me",
+       "q_en": "Sun Yat-sen failed many times but kept trying. Do you think it was worth it? Why?",
+       "sample": "值得，因為只要目標是對的，堅持下去就有機會成功，像我練習樂器也一樣。",
+       "praise": "你有自己的看法，很好！"
+      }
+     ]
+    },
+    "m": {
+     "id": "iuqCSeAXvos",
+     "title": "成語任務 19｜井底之蛙",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語・眼界與謙虛",
+     "why": "從《莊子・秋水》的故事認識「井底之蛙」，引導中學生反思眼界與自滿。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "井底之蛙這個成語故事裡，青蛙住在什麼地方？",
+       "q_py": "jǐng dǐ zhī wā zhè ge chéng yǔ gù shì lǐ qīng wā zhù zài shén me dì fāng",
+       "q_en": "In the story behind this idiom, where does the frog live?",
+       "keywords": [
+        "井",
+        "井底",
+        "廢井",
+        "水井",
+        "枯井"
+       ],
+       "answer": "青蛙住在一口井的井底。",
+       "hint": "答案就在成語裡。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個成語出自哪一本古書？",
+       "q_py": "zhè ge chéng yǔ chū zì nǎ yì běn gǔ shū",
+       "q_en": "Which ancient book does this idiom come from?",
+       "keywords": [
+        "莊子",
+        "庄子",
+        "秋水"
+       ],
+       "answer": "出自《莊子・秋水》。",
+       "hint": "作者是道家的代表人物之一。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "青蛙為什麼覺得自己住的地方是最好的？",
+       "q_py": "qīng wā wèi shén me jué de zì jǐ zhù de dì fāng shì zuì hǎo de",
+       "q_en": "Why did the frog think its home was the best place?",
+       "keywords": [
+        "沒見過",
+        "沒看過",
+        "看不到",
+        "只看到",
+        "見識",
+        "眼界",
+        "天空",
+        "外面"
+       ],
+       "answer": "因為牠一直待在井裡，只看得到井口那一小片天，沒見過外面的世界。",
+       "hint": "牠從井底往上看，能看到多大的天空？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「井底之蛙」現在用來形容什麼樣的人？請造一個句子。",
+       "q_py": "jǐng dǐ zhī wā xiàn zài yòng lái xíng róng shén me yàng de rén qǐng zào yí ge jù zi",
+       "q_en": "What kind of person does \"a frog at the bottom of a well\" describe today? Make a sentence with it.",
+       "sample": "形容見識狹窄又自以為是的人。例句：只讀課本不看世界，很容易變成井底之蛙。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "在網路時代，人還會變成井底之蛙嗎？請說說你的看法。",
+       "q_py": "zài wǎng lù shí dài rén hái huì biàn chéng jǐng dǐ zhī wā ma qǐng shuō shuō nǐ de kàn fǎ",
+       "q_en": "In the internet age, can people still become \"frogs in a well\"? Share your opinion.",
+       "sample": "會。如果只看自己喜歡的內容、只聽同樣的意見，眼界還是會變窄，所以要主動接觸不同的觀點。",
+       "praise": "你的觀點很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-10",
    "picks": {
@@ -3165,175 +3471,6 @@
        "q": "你有沒有曾經過度擔心一件事，結果發現根本沒什麼？你後來怎麼調整心情？",
        "sample": "考試前我很怕忘光，一直睡不著，後來發現好好準備就不用擔心，我學會先做好能做的事。",
        "praise": "能分辨該擔心和不必擔心的事，你很成熟！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "picks": {
-    "k": {
-     "id": "Ru8-J4KmYNw",
-     "title": "佳佳老師說故事 EP177《小狗感冒了》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・生病與照顧自己",
-     "why": "佳佳老師溫柔講述小狗感冒的故事，天氣變冷時，幫幼兒認識生病的感覺和照顧身體的好習慣。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡是誰感冒了？",
-       "keywords": [
-        "小狗",
-        "狗",
-        "狗狗"
-       ],
-       "answer": "是小狗感冒了，牠覺得不舒服。",
-       "hint": "故事名字裡就有答案，牠會汪汪叫。"
-      },
-      {
-       "type": "fact",
-       "q": "小狗怎麼了？",
-       "keywords": [
-        "感冒",
-        "生病",
-        "不舒服",
-        "咳嗽",
-        "發燒",
-        "发烧"
-       ],
-       "answer": "小狗感冒了，身體不舒服。",
-       "hint": "天氣冷、沒穿暖，就容易這樣。"
-      },
-      {
-       "type": "open",
-       "q": "你感冒的時候，誰照顧你？你會怎麼讓自己快快好起來？",
-       "sample": "媽媽照顧我，我會多喝水、早點睡覺。",
-       "praise": "你很會照顧自己的身體！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "_EnVCFW5cic",
-     "title": "伊索寓言《蘆葦與橄欖樹》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・謙虛柔軟",
-     "why": "經典伊索寓言動畫，用大風中的蘆葦和橄欖樹，讓低年級孩子明白懂得彎腰、不逞強的道理。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的兩種植物，一個是蘆葦，另一個是什麼樹？",
-       "keywords": [
-        "橄欖",
-        "橄榄",
-        "橄欖樹",
-        "橄榄树"
-       ],
-       "answer": "另一個是高高壯壯的橄欖樹。",
-       "hint": "故事名字裡就有答案。"
-      },
-      {
-       "type": "fact",
-       "q": "大風吹來的時候，蘆葦怎麼做？",
-       "keywords": [
-        "彎",
-        "弯",
-        "彎腰",
-        "弯腰",
-        "低頭",
-        "低头",
-        "順著風",
-        "顺着风"
-       ],
-       "answer": "蘆葦順著風彎下腰，風停了又站起來，所以沒有被吹斷。",
-       "hint": "它的身體軟軟的，會怎麼動？"
-      },
-      {
-       "type": "open",
-       "q": "有時候讓一步、不硬碰硬，會比較好。你有過這樣的經驗嗎？",
-       "sample": "我和弟弟搶玩具，我先讓他玩，後來我們一起玩得很開心。",
-       "praise": "懂得讓一步，你真有智慧！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "Kw0ZGOn5Z-s",
-     "title": "中華五千年歷史故事動畫｜后羿射日（嫦娥奔月）",
-     "channel": "林揚泰",
-     "topic": "神話・為民除害",
-     "why": "以動畫講述中國著名神話后羿射日與嫦娥奔月，適合高年級認識古代神話與中秋傳說的由來。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "后羿用弓箭射下了什麼？",
-       "keywords": [
-        "太陽",
-        "太阳",
-        "日"
-       ],
-       "answer": "天上出現十個太陽，大地又熱又乾，后羿射下了九個太陽。",
-       "hint": "天空中又大又熱、會發光的東西。"
-      },
-      {
-       "type": "fact",
-       "q": "嫦娥最後飛到了哪裡？",
-       "keywords": [
-        "月亮",
-        "月宮",
-        "月宫",
-        "月球",
-        "月"
-       ],
-       "answer": "嫦娥飛到了月亮上的月宮。",
-       "hint": "中秋節晚上，大家抬頭看的東西。"
-      },
-      {
-       "type": "open",
-       "q": "如果你像后羿一樣有本領，你想幫大家解決什麼問題？",
-       "sample": "我想讓沒有水喝的地方都有乾淨的水。",
-       "praise": "你有一顆願意幫助別人的心！"
-      }
-     ]
-    },
-    "m": {
-     "id": "dwSqucLdZPs",
-     "title": "成語任務 20｜揠苗助長",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・欲速則不達",
-     "why": "出自《孟子》的經典成語動畫，引導中學生思考學習與成長不能急於求成、要按部就班。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "農夫為了讓禾苗長快一點，做了什麼事？",
-       "keywords": [
-        "拔",
-        "拔高",
-        "往上拔",
-        "拉",
-        "揠"
-       ],
-       "answer": "農夫把禾苗一棵一棵往上拔高，以為這樣就長得快。",
-       "hint": "成語裡的「揠」就是這個動作。"
-      },
-      {
-       "type": "fact",
-       "q": "農夫這樣做以後，禾苗最後怎麼了？",
-       "keywords": [
-        "枯",
-        "枯死",
-        "死",
-        "枯萎",
-        "乾掉",
-        "干掉"
-       ],
-       "answer": "禾苗的根被拔鬆了，第二天全都枯死了。",
-       "hint": "根離開了土，植物會怎麼樣？"
-      },
-      {
-       "type": "open",
-       "q": "你在學習或練習某件事時，有沒有因為太急而失敗的經驗？後來你怎麼調整？",
-       "sample": "我想很快學會彈一首曲子，結果一直彈錯，後來每天慢慢練一小段就會了。",
-       "praise": "懂得一步一步來，才是真正的進步！"
       }
      ]
     }
