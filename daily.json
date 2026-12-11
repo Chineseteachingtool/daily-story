@@ -1,6 +1,320 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "picks": {
+    "k": {
+     "id": "alCihGDal7A",
+     "title": "佳佳老師說故事 EP221《兩個朋友與熊》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・真正的朋友",
+     "why": "佳佳老師用溫柔的語氣講經典伊索寓言，情節簡單，適合幼兒認識「什麼是好朋友」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "兩個朋友在森林裡遇到了什麼動物？",
+       "q_py": "liǎng ge péng yǒu zài sēn lín lǐ yù dào le shén me dòng wù",
+       "q_en": "What animal did the two friends meet in the forest?",
+       "keywords": [
+        "熊",
+        "大熊",
+        "狗熊",
+        "黑熊"
+       ],
+       "answer": "他們遇到了一隻大熊。",
+       "hint": "答案就在故事的名字裡！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "熊來了，其中一個朋友馬上爬到哪裡去？",
+       "q_py": "xióng lái le qí zhōng yí ge péng yǒu mǎ shàng pá dào nǎ lǐ qù",
+       "q_en": "When the bear came, where did one friend quickly climb to?",
+       "keywords": [
+        "樹",
+        "樹上",
+        "大樹",
+        "树"
+       ],
+       "answer": "他馬上爬到樹上躲起來。",
+       "hint": "是一個高高的地方喔。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "另一個朋友為什麼躺在地上裝死？",
+       "q_py": "lìng yí ge péng yǒu wèi shén me tǎng zài dì shàng zhuāng sǐ",
+       "q_en": "Why did the other friend lie on the ground and pretend to be dead?",
+       "keywords": [
+        "以為",
+        "不會吃",
+        "不吃",
+        "不咬",
+        "傷害",
+        "保護",
+        "騙"
+       ],
+       "answer": "他想讓熊以為他死了，熊就不會傷害他。",
+       "hint": "他爬不上樹，只好想別的辦法保護自己。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們，什麼樣的人才是真正的好朋友？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me yàng de rén cái shì zhēn zhèng de hǎo péng yǒu",
+       "q_en": "What does this story teach us about who a true friend is?",
+       "sample": "遇到危險時不會丟下你、會幫助你的人，才是真正的好朋友。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你的朋友遇到危險，你會怎麼做？",
+       "q_py": "rú guǒ nǐ de péng yǒu yù dào wéi xiǎn nǐ huì zěn me zuò",
+       "q_en": "If your friend were in danger, what would you do?",
+       "sample": "我會大聲叫大人來幫忙，不會自己跑掉。",
+       "praise": "你是一個很棒的朋友！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "tpRPQlfq3wg",
+     "title": "佳佳老師說故事 EP212《守財奴》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・金錢的意義",
+     "why": "經典伊索寓言，故事短、道理清楚，適合低年級討論錢該怎麼用才有意義。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "守財奴把他的金子藏在哪裡？",
+       "q_py": "shǒu cái nú bǎ tā de jīn zi cáng zài nǎ lǐ",
+       "q_en": "Where did the miser hide his gold?",
+       "keywords": [
+        "地下",
+        "土裡",
+        "埋",
+        "洞",
+        "院子",
+        "花園",
+        "樹下",
+        "地底"
+       ],
+       "answer": "他把金子埋在地下。",
+       "hint": "他挖了一個洞……"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "後來金子怎麼了？",
+       "q_py": "hòu lái jīn zi zěn me le",
+       "q_en": "What happened to the gold later?",
+       "keywords": [
+        "偷",
+        "不見",
+        "拿走",
+        "沒了",
+        "被挖走"
+       ],
+       "answer": "金子被別人偷走了。",
+       "hint": "有人趁他不在的時候……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "金子不見了，守財奴的心情怎麼樣？",
+       "q_py": "jīn zi bú jiàn le shǒu cái nú de xīn qíng zěn me yàng",
+       "q_en": "How did the miser feel when the gold was gone?",
+       "keywords": [
+        "難過",
+        "傷心",
+        "哭",
+        "生氣",
+        "著急",
+        "痛苦",
+        "心痛",
+        "伤心"
+       ],
+       "answer": "他非常傷心、難過，還大哭起來。",
+       "hint": "想一想，你最寶貝的東西不見了會怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們，錢應該怎麼用才有意義？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men qián yīng gāi zěn me yòng cái yǒu yì yì",
+       "q_en": "What does this story tell us about how money should be used to be meaningful?",
+       "sample": "錢要拿來用在需要的地方，只藏起來不用，就跟石頭一樣沒有用。",
+       "praise": "你想得很仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你有一筆零用錢，你會存起來還是用掉？為什麼？",
+       "q_py": "rú guǒ nǐ yǒu yì bǐ líng yòng qián nǐ huì cún qǐ lái hái shì yòng diào wèi shén me",
+       "q_en": "If you had some pocket money, would you save it or spend it? Why?",
+       "sample": "我會存一部分，留一部分買需要的文具，這樣錢才有用處。",
+       "praise": "你很會規劃喔！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "ei3jNCcy9Ck",
+     "title": "聽聽成語故事 04【對牛彈琴】",
+     "channel": "momokids 親子台",
+     "topic": "成語・說話看對象",
+     "why": "親子台哥哥用故事講成語由來，幫中高年級理解「對牛彈琴」的意思與用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "音樂家第一次彈高雅的曲子時，牛在做什麼？",
+       "q_py": "yīn yuè jiā dì yī cì tán gāo yǎ de qǔ zi shí niú zài zuò shén me",
+       "q_en": "When the musician first played an elegant tune, what was the ox doing?",
+       "keywords": [
+        "吃草",
+        "低頭",
+        "不理",
+        "沒反應",
+        "不理睬",
+        "吃東西"
+       ],
+       "answer": "牛只顧著低頭吃草，一點反應也沒有。",
+       "hint": "牛最喜歡做的事是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "古代那位對牛彈琴的音樂家叫什麼名字？",
+       "q_py": "gǔ dài nà wèi duì niú tán qín de yīn yuè jiā jiào shén me míng zi",
+       "q_en": "What was the name of the ancient musician who played music to an ox?",
+       "keywords": [
+        "公明儀",
+        "公明仪",
+        "公明"
+       ],
+       "answer": "他叫公明儀。",
+       "hint": "他姓「公明」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "牛為什麼聽不懂高雅的琴聲？",
+       "q_py": "niú wèi shén me tīng bù dǒng gāo yǎ de qín shēng",
+       "q_en": "Why couldn't the ox understand the elegant music?",
+       "keywords": [
+        "動物",
+        "不懂音樂",
+        "不明白",
+        "不了解",
+        "只會吃",
+        "听不懂",
+        "牛是牛"
+       ],
+       "answer": "因為牛是動物，不懂人類的音樂，只對吃草或熟悉的聲音有反應。",
+       "hint": "牛和人一樣懂音樂嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「對牛彈琴」現在用來比喻什麼？請造一個句子。",
+       "q_py": "duì niú tán qín xiàn zài yòng lái bǐ yù shén me qǐng zào yí ge jù zi",
+       "q_en": "What does \"playing the lute to an ox\" mean today? Make a sentence with it.",
+       "sample": "比喻說話不看對象，對不懂的人講深奧的道理。例句：跟小嬰兒講數學題，簡直是對牛彈琴。",
+       "praise": "你的句子很生動！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "有人說，牛聽不懂不是牛的錯，是彈琴的人沒選對方法。你同意嗎？",
+       "q_py": "yǒu rén shuō niú tīng bù dǒng bú shì niú de cuò shì tán qín de rén méi xuǎn duì fāng fǎ nǐ tóng yì ma",
+       "q_en": "Some say it's not the ox's fault it couldn't understand — the musician chose the wrong way. Do you agree?",
+       "sample": "同意。說話或教別人時，要用對方聽得懂的方式，就像後來他彈出蚊子、小牛的聲音，牛就有反應了。",
+       "praise": "你能從不同角度思考，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "YLkMeV_VrtQ",
+     "title": "寶吉祥成語故事 第一輯《刻舟求劍》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・變通",
+     "why": "出自《呂氏春秋・察今》的經典寓言，引導中學生思考「時勢在變，方法也要跟著變」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "刻舟求劍的主角是哪一國人？",
+       "q_py": "kè zhōu qiú jiàn de zhǔ jiǎo shì nǎ yì guó rén",
+       "q_en": "Which state was the main character of this idiom story from?",
+       "keywords": [
+        "楚",
+        "楚國",
+        "楚国"
+       ],
+       "answer": "他是楚國人。",
+       "hint": "戰國時代南方的大國。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "他的劍掉進水裡後，他在船上做了什麼？",
+       "q_py": "tā de jiàn diào jìn shuǐ lǐ hòu tā zài chuán shàng zuò le shén me",
+       "q_en": "After his sword fell into the water, what did he do on the boat?",
+       "keywords": [
+        "刻",
+        "記號",
+        "刻記號",
+        "做記號",
+        "刻字",
+        "刻痕"
+       ],
+       "answer": "他在船邊劍掉下去的地方刻了一個記號。",
+       "hint": "答案就藏在成語的第一個字裡。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "他照著記號下水，為什麼找不到劍？",
+       "q_py": "tā zhào zhe jì hào xià shuǐ wèi shén me zhǎo bú dào jiàn",
+       "q_en": "He went into the water at the mark — why couldn't he find the sword?",
+       "keywords": [
+        "船",
+        "移動",
+        "走了",
+        "開走",
+        "位置",
+        "劍不會動",
+        "船在動",
+        "船动"
+       ],
+       "answer": "因為船一直往前走，劍卻沉在原來的地方，記號已經不在劍的位置上了。",
+       "hint": "船和劍，哪一個在動？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「刻舟求劍」出自《呂氏春秋》，用來比喻什麼樣的做法？請造一個句子。",
+       "q_py": "kè zhōu qiú jiàn chū zì lǚ shì chūn qiū yòng lái bǐ yù shén me yàng de zuò fǎ qǐng zào yí ge jù zi",
+       "q_en": "This idiom comes from the Lüshi Chunqiu. What kind of behavior does it describe? Make a sentence with it.",
+       "sample": "比喻拘泥固執、不懂得隨情況變通。例句：考試題型已經改了，還只背舊答案，就是刻舟求劍。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "科技一直在變，學習方法也該改變嗎？請用這個成語說說你的看法。",
+       "q_py": "kē jì yì zhí zài biàn xué xí fāng fǎ yě gāi gǎi biàn ma qǐng yòng zhè ge chéng yǔ shuō shuō nǐ de kàn fǎ",
+       "q_en": "Technology keeps changing — should learning methods change too? Use this idiom to share your view.",
+       "sample": "應該改變。如果世界在變，我們還死守舊方法，就像刻舟求劍；但好的基本功也要保留，要有判斷地調整。",
+       "praise": "你的觀點很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-11",
    "picks": {
@@ -3287,190 +3601,6 @@
        "q": "在學習上，你有沒有從一個例子想通其他題目的經驗？分享一下。",
        "sample": "數學老師教了一題雞兔同籠的解法，我用同樣方法解出了其他類似的應用題。",
        "praise": "你已經懂得舉一反三，學習會越來越輕鬆！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "picks": {
-    "k": {
-     "id": "zjkKWyqJmcU",
-     "title": "佳佳老師說故事 EP215《放羊的孩子》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・誠實不說謊",
-     "why": "佳佳老師溫柔講述經典故事「放羊的孩子」，用簡單的情節讓幼兒明白說謊會讓別人不再相信自己。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡的孩子在照顧什麼動物？",
-       "keywords": [
-        "羊",
-        "小羊",
-        "綿羊",
-        "绵羊",
-        "羊咩咩"
-       ],
-       "answer": "孩子在山上照顧一群羊。",
-       "hint": "故事名字裡就有答案，牠會咩咩叫。"
-      },
-      {
-       "type": "fact",
-       "q": "孩子大聲喊什麼來騙大家？",
-       "keywords": [
-        "狼來了",
-        "狼来了",
-        "狼",
-        "大野狼"
-       ],
-       "answer": "孩子大喊「狼來了！」，騙大家跑上山。",
-       "hint": "一種很兇、會吃羊的動物。"
-      },
-      {
-       "type": "open",
-       "q": "如果你不小心說錯話或說了謊，你會怎麼做？",
-       "sample": "我會跟媽媽說對不起，然後說實話。",
-       "praise": "勇敢說實話，你是誠實的好孩子！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "zkZCaglxBbc",
-     "title": "伊索寓言《貪心的狗》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・不貪心",
-     "why": "經典伊索寓言動畫，透過小狗看見水中倒影而失去食物的故事，讓低年級孩子懂得知足、不貪心。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "小狗過橋時，往水裡看見了什麼？",
-       "keywords": [
-        "影子",
-        "倒影",
-        "另一隻狗",
-        "另一只狗",
-        "自己",
-        "狗"
-       ],
-       "answer": "小狗看見水裡自己的倒影，以為是另一隻狗也咬著食物。",
-       "hint": "照鏡子的時候也會看到它。"
-      },
-      {
-       "type": "fact",
-       "q": "小狗張開嘴想搶別人的食物，結果怎麼了？",
-       "keywords": [
-        "掉",
-        "掉進水",
-        "掉到水裡",
-        "掉下去",
-        "沒了",
-        "没了",
-        "不見",
-        "不见"
-       ],
-       "answer": "小狗一張嘴，自己嘴裡的食物就掉進水裡，什麼都沒有了。",
-       "hint": "嘴巴打開時，咬著的東西會怎樣？"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有想要很多東西的時候？你覺得怎樣才不會像小狗一樣？",
-       "sample": "我想要很多糖果，但我知道吃一顆就夠了，要珍惜手上的。",
-       "praise": "懂得知足，你真聰明！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "4rAj8qoj6PI",
-     "title": "中華五千年歷史故事動畫｜倉頡造字",
-     "channel": "林揚泰",
-     "topic": "傳說・文字的由來",
-     "why": "以動畫講述倉頡造字的古代傳說，適合高年級認識漢字的起源，體會文字對人類文明的重要。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "傳說中，倉頡創造了什麼？",
-       "keywords": [
-        "字",
-        "文字",
-        "漢字",
-        "汉字",
-        "造字"
-       ],
-       "answer": "傳說倉頡創造了文字，讓人們可以把事情記下來。",
-       "hint": "你現在讀的、寫的就是它。"
-      },
-      {
-       "type": "fact",
-       "q": "傳說倉頡是看了什麼得到造字的靈感？",
-       "keywords": [
-        "腳印",
-        "脚印",
-        "足跡",
-        "足迹",
-        "爪印",
-        "鳥獸",
-        "鸟兽",
-        "鳥",
-        "鸟"
-       ],
-       "answer": "傳說倉頡看到地上鳥獸留下的腳印各不相同，想到可以用不同的符號代表不同的東西。",
-       "hint": "小動物走過泥地會留下什麼？"
-      },
-      {
-       "type": "open",
-       "q": "如果世界上沒有文字，你的生活會有什麼不方便？",
-       "sample": "我不能看故事書，也不能寫卡片給朋友。",
-       "praise": "你很會想像，也懂得文字的珍貴！"
-      }
-     ]
-    },
-    "m": {
-     "id": "NMcI1BfSUTM",
-     "title": "成語任務 13｜杞人憂天",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・不必要的憂慮",
-     "why": "出自《列子》的經典成語動畫，引導中學生思考面對壓力與擔心時，如何分辨合理的顧慮與多餘的憂慮。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "杞國的那個人整天在擔心什麼？",
-       "keywords": [
-        "天塌",
-        "天會塌",
-        "天会塌",
-        "天掉下來",
-        "天掉下来",
-        "天崩",
-        "地陷",
-        "塌"
-       ],
-       "answer": "他整天擔心天會塌下來、地會陷下去，擔心得吃不下也睡不著。",
-       "hint": "抬頭看看上面，他怕那個東西掉下來。"
-      },
-      {
-       "type": "fact",
-       "q": "「杞人憂天」現在用來比喻什麼樣的情況？",
-       "keywords": [
-        "多餘",
-        "多余",
-        "不必要",
-        "沒必要",
-        "没必要",
-        "瞎操心",
-        "庸人自擾",
-        "庸人自扰",
-        "白擔心",
-        "白担心"
-       ],
-       "answer": "比喻不必要、多餘的擔心和憂慮。",
-       "hint": "擔心一件幾乎不會發生的事，是不是有點多餘？"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有曾經過度擔心一件事，結果發現根本沒什麼？你後來怎麼調整心情？",
-       "sample": "考試前我很怕忘光，一直睡不著，後來發現好好準備就不用擔心，我學會先做好能做的事。",
-       "praise": "能分辨該擔心和不必擔心的事，你很成熟！"
       }
      ]
     }
