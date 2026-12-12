@@ -1,6 +1,339 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "days": [
+  {
+   "date": "2026-12-13",
+   "picks": {
+    "k": {
+     "id": "WAk7KooEEK0",
+     "title": "佳佳老師說故事 EP225《三隻小豬》",
+     "channel": "佳佳老師說故事",
+     "topic": "經典童話・認真不偷懶",
+     "why": "佳佳老師用溫柔的語氣講大家熟悉的《三隻小豬》，情節重複、好記，適合幼兒學習做事要認真。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "三隻小豬的大哥用什麼蓋房子？",
+       "q_py": "sān zhī xiǎo zhū de dà gē yòng shén me gài fáng zi",
+       "q_en": "What did the oldest of the three little pigs use to build his house?",
+       "keywords": [
+        "稻草",
+        "草",
+        "茅草",
+        "乾草"
+       ],
+       "answer": "豬大哥用稻草蓋房子。",
+       "hint": "是一種很輕、很軟的東西喔。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "是誰把小豬的房子吹倒了？",
+       "q_py": "shì shéi bǎ xiǎo zhū de fáng zi chuī dǎo le",
+       "q_en": "Who blew down the little pigs' houses?",
+       "keywords": [
+        "狼",
+        "大野狼",
+        "野狼",
+        "大灰狼"
+       ],
+       "answer": "是大野狼把房子吹倒了。",
+       "hint": "是一隻很兇的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼大野狼吹不倒磚頭蓋的房子？",
+       "q_py": "wèi shén me dà yě láng chuī bù dǎo zhuān tóu gài de fáng zi",
+       "q_en": "Why couldn't the big bad wolf blow down the brick house?",
+       "keywords": [
+        "堅固",
+        "牢固",
+        "結實",
+        "很硬",
+        "硬",
+        "穩",
+        "重",
+        "坚固",
+        "结实"
+       ],
+       "answer": "因為磚頭房子很堅固、很結實，怎麼吹都不會倒。",
+       "hint": "想一想，磚頭摸起來是什麼感覺？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們，做事情的時候要怎麼樣？",
+       "q_py": "zhè ge gù shì gào sù wǒ men zuò shì qíng de shí hòu yào zěn me yàng",
+       "q_en": "What does this story teach us about how we should do things?",
+       "sample": "做事情要認真、不偷懶，把事情做好，遇到困難才不害怕。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你最喜歡哪一隻小豬？為什麼？",
+       "q_py": "nǐ zuì xǐ huān nǎ yì zhī xiǎo zhū wèi shén me",
+       "q_en": "Which little pig do you like best? Why?",
+       "sample": "我最喜歡豬小弟，因為他很認真蓋房子，還保護了哥哥們。",
+       "praise": "你有自己的想法，很棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "CjHjTE7NkOQ",
+     "title": "聽聽成語故事 34【揠苗助長】",
+     "channel": "momokids 親子台",
+     "topic": "成語・欲速則不達",
+     "why": "MOMO 歡樂谷的哥哥用生動的方式講成語由來，故事短、道理清楚，適合低年級認識第一批成語。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的農夫種了什麼？",
+       "q_py": "gù shì lǐ de nóng fū zhòng le shén me",
+       "q_en": "What did the farmer in the story grow?",
+       "keywords": [
+        "禾苗",
+        "秧苗",
+        "稻子",
+        "稻",
+        "苗",
+        "莊稼",
+        "庄稼"
+       ],
+       "answer": "農夫種了禾苗（稻子）。",
+       "hint": "答案就藏在成語的第二個字裡！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "農夫用什麼方法讓禾苗長高？",
+       "q_py": "nóng fū yòng shén me fāng fǎ ràng hé miáo zhǎng gāo",
+       "q_en": "What did the farmer do to make the rice seedlings taller?",
+       "keywords": [
+        "拔",
+        "往上拔",
+        "拉",
+        "拔高",
+        "拉高"
+       ],
+       "answer": "他把禾苗一棵一棵往上拔高。",
+       "hint": "他用手做了一件事……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "農夫為什麼要把禾苗往上拔？",
+       "q_py": "nóng fū wèi shén me yào bǎ hé miáo wǎng shàng bá",
+       "q_en": "Why did the farmer pull the seedlings upward?",
+       "keywords": [
+        "太慢",
+        "長得慢",
+        "很慢",
+        "心急",
+        "著急",
+        "急",
+        "快一點",
+        "快點",
+        "长得慢",
+        "着急"
+       ],
+       "answer": "因為他覺得禾苗長得太慢，心裡很著急，想讓它們快點長大。",
+       "hint": "他對禾苗長大的速度滿意嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「揠苗助長」這個成語是什麼意思？",
+       "q_py": "yà miáo zhù zhǎng zhè ge chéng yǔ shì shén me yì si",
+       "q_en": "What does the idiom \"pulling up seedlings to help them grow\" mean?",
+       "sample": "比喻做事太心急，不按照事情本來的道理，結果反而把事情弄壞了。",
+       "praise": "你說得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是農夫，你會怎麼讓禾苗長得更好？",
+       "q_py": "rú guǒ nǐ shì nóng fū nǐ huì zěn me ràng hé miáo zhǎng de gèng hǎo",
+       "q_en": "If you were the farmer, how would you help the seedlings grow better?",
+       "sample": "我會每天幫禾苗澆水、除草、施肥，耐心等它們慢慢長大。",
+       "praise": "好有耐心的想法！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "WcJV1btyDe4",
+     "title": "寶吉祥成語故事 第二輯《破釜沉舟》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・項羽與決心",
+     "why": "用動畫講項羽在巨鹿之戰下定決心的歷史故事，讓中高年級認識成語出處與楚漢時代的人物。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「破釜沉舟」的故事主角是誰？",
+       "q_py": "pò fǔ chén zhōu de gù shì zhǔ jiǎo shì shéi",
+       "q_en": "Who is the main character of the story \"break the pots and sink the boats\"?",
+       "keywords": [
+        "項羽",
+        "项羽",
+        "楚霸王",
+        "西楚霸王"
+       ],
+       "answer": "主角是楚國的將軍項羽。",
+       "hint": "他後來被稱為「西楚霸王」。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "項羽帶兵渡過河以後，把船怎麼樣了？",
+       "q_py": "xiàng yǔ dài bīng dù guò hé yǐ hòu bǎ chuán zěn me yàng le",
+       "q_en": "After Xiang Yu led his army across the river, what did he do to the boats?",
+       "keywords": [
+        "沉",
+        "鑿沉",
+        "弄沉",
+        "沉掉",
+        "沉到",
+        "鑿破",
+        "凿沉"
+       ],
+       "answer": "他下令把船全部鑿沉。",
+       "hint": "答案就在成語的後兩個字裡。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "項羽為什麼要打破鍋子、弄沉船隻？",
+       "q_py": "xiàng yǔ wèi shén me yào dǎ pò guō zi nòng chén chuán zhī",
+       "q_en": "Why did Xiang Yu break the cooking pots and sink the boats?",
+       "keywords": [
+        "退路",
+        "沒有退路",
+        "不能回頭",
+        "決心",
+        "决心",
+        "拚命",
+        "拼命",
+        "只能前進",
+        "往前",
+        "不能後退"
+       ],
+       "answer": "他要讓士兵知道已經沒有退路，只能拚命往前打，一定要打贏。",
+       "hint": "沒有船、沒有鍋子，士兵還能回家嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "後來我們用「破釜沉舟」比喻什麼？",
+       "q_py": "hòu lái wǒ men yòng pò fǔ chén zhōu bǐ yù shén me",
+       "q_en": "What do we use \"break the pots and sink the boats\" to describe today?",
+       "keywords": [
+        "決心",
+        "决心",
+        "下定決心",
+        "不顧一切",
+        "不顾一切",
+        "全力以赴",
+        "拚到底",
+        "沒有退路"
+       ],
+       "answer": "比喻下定決心、不顧一切，非要把事情做成功不可。",
+       "hint": "想想項羽那時的心情。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得項羽的做法太冒險嗎？為什麼？",
+       "q_py": "nǐ jué de xiàng yǔ de zuò fǎ tài mào xiǎn ma wèi shén me",
+       "q_en": "Do you think what Xiang Yu did was too risky? Why?",
+       "sample": "有一點冒險，萬一打輸就沒辦法撤退；但這樣能讓士兵團結一心、拚盡全力，所以最後打贏了。",
+       "praise": "你能從兩方面思考，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "c71SmZAoh0Y",
+     "title": "成語任務 05｜孺子可教",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・張良與黃石公",
+     "why": "取材自《史記・留侯世家》張良拾履的故事，適合中學生討論謙虛、耐心與成語的古今用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老人故意把什麼東西掉到橋下？",
+       "q_py": "lǎo rén gù yì bǎ shén me dōng xi diào dào qiáo xià",
+       "q_en": "What did the old man drop under the bridge on purpose?",
+       "keywords": [
+        "鞋",
+        "鞋子",
+        "草鞋",
+        "履"
+       ],
+       "answer": "老人故意把鞋子掉到橋下。",
+       "hint": "是穿在腳上的東西。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老人最後送給張良一本什麼書？",
+       "q_py": "lǎo rén zuì hòu sòng gěi zhāng liáng yì běn shén me shū",
+       "q_en": "What book did the old man finally give Zhang Liang?",
+       "keywords": [
+        "兵法",
+        "太公兵法",
+        "兵書",
+        "兵书"
+       ],
+       "answer": "他送給張良一本《太公兵法》。",
+       "hint": "是一本教人怎麼帶兵打仗的書。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "老人為什麼故意讓張良撿鞋、一再約他早上見面？",
+       "q_py": "lǎo rén wèi shén me gù yì ràng zhāng liáng jiǎn xié yí zài yuē tā zǎo shàng jiàn miàn",
+       "q_en": "Why did the old man deliberately make Zhang Liang pick up his shoe and keep asking him to meet early in the morning?",
+       "keywords": [
+        "考驗",
+        "考验",
+        "測試",
+        "試探",
+        "耐心",
+        "誠意",
+        "诚意",
+        "謙虛",
+        "值不值得",
+        "品格"
+       ],
+       "answer": "老人在考驗張良有沒有耐心、夠不夠謙虛誠懇，值不值得把兵法傳給他。",
+       "hint": "老人是在看張良的哪些品格？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「孺子可教」這句話是什麼意思？",
+       "q_py": "rú zǐ kě jiào zhè jù huà shì shén me yì si",
+       "q_en": "What does the phrase \"this young man can be taught\" mean?",
+       "sample": "稱讚年輕人有潛力、肯虛心學習，值得好好栽培教導。出自《史記・留侯世家》。",
+       "praise": "你理解得很透徹！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是張良，遇到這樣無禮的老人，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ shì zhāng liáng yù dào zhè yàng wú lǐ de lǎo rén nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you were Zhang Liang and met such a rude old man, what would you do? Why?",
+       "sample": "我可能一開始會不高興，但會像張良一樣忍耐、尊重長輩，因為有時候別人是在考驗我們的態度。",
+       "praise": "你的想法很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-12",
    "picks": {
@@ -3440,167 +3773,6 @@
        "q": "你在什麼時候或和誰在一起時，會覺得「如魚得水」？為什麼？",
        "sample": "我在籃球隊和隊友一起練球時覺得如魚得水，因為大家很有默契，也互相鼓勵。",
        "praise": "能找到讓自己發揮的地方，真的很棒！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "picks": {
-    "k": {
-     "id": "sA_LSuydAig",
-     "title": "佳佳老師說故事 EP192《我最討厭下雨了》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・天氣與心情",
-     "why": "佳佳老師用溫柔的語氣講下雨天的繪本，陪幼兒認識天氣，也學著把不開心的心情轉換成好心情。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡最討厭的是什麼天氣？",
-       "keywords": [
-        "下雨",
-        "雨",
-        "雨天",
-        "下雨天"
-       ],
-       "answer": "故事裡最討厭的是下雨天。",
-       "hint": "天上會掉下水滴，要撐雨傘的天氣。"
-      },
-      {
-       "type": "fact",
-       "q": "下雨天出門，我們可以帶什麼東西才不會淋濕？",
-       "keywords": [
-        "雨傘",
-        "傘",
-        "伞",
-        "雨伞",
-        "雨衣",
-        "雨鞋"
-       ],
-       "answer": "可以帶雨傘、穿雨衣和雨鞋，就不會淋濕了。",
-       "hint": "撐開來可以擋住雨水的東西。"
-      },
-      {
-       "type": "open",
-       "q": "下雨天的時候，你喜歡在家裡做什麼？",
-       "sample": "下雨天我喜歡在家裡畫畫，還會看窗戶上的小雨滴。",
-       "praise": "你好會讓下雨天變得好好玩！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "nGKAk8oQFJc",
-     "title": "伊索寓言《狐狸的晚餐》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・待人要真誠",
-     "why": "經典伊索寓言動畫，情節簡單有趣，讓低年級孩子明白捉弄別人、對人不真誠，最後也會被同樣對待。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事名字裡，請客吃晚餐的是什麼動物？",
-       "keywords": [
-        "狐狸",
-        "狐"
-       ],
-       "answer": "請客吃晚餐的是狐狸。",
-       "hint": "看看故事的名字：《○○的晚餐》。"
-      },
-      {
-       "type": "open",
-       "q": "如果有人請你吃飯，卻故意讓你吃不到，你會有什麼感覺？",
-       "sample": "我會覺得很難過，也覺得他不尊重我。",
-       "praise": "你很懂得體會別人的感受！"
-      },
-      {
-       "type": "open",
-       "q": "你邀請朋友到家裡玩的時候，會怎麼好好招待他？",
-       "sample": "我會拿出我最喜歡的玩具跟他一起玩，還會請他吃點心。",
-       "praise": "你是一個真心對朋友好的小主人！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "H4aDcK-eZDI",
-     "title": "中華五千年歷史故事動畫｜炎黃戰蚩尤",
-     "channel": "林揚泰",
-     "topic": "上古傳說・炎黃子孫的由來",
-     "why": "用動畫講述炎帝、黃帝聯手對抗蚩尤的上古傳說，幫助高年級孩子認識「炎黃子孫」說法的由來。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡，炎帝和黃帝一起對抗的是誰？",
-       "keywords": [
-        "蚩尤",
-        "蚩"
-       ],
-       "answer": "炎帝和黃帝聯手對抗的是蚩尤。",
-       "hint": "看看影片標題，名字的第一個字是「蚩」。"
-      },
-      {
-       "type": "fact",
-       "q": "我們常說中國人是「什麼子孫」？",
-       "keywords": [
-        "炎黃",
-        "炎黄",
-        "炎黃子孫",
-        "炎黄子孙"
-       ],
-       "answer": "我們常說中國人是「炎黃子孫」，就是炎帝和黃帝的後代。",
-       "hint": "把故事裡兩位首領名字的第一個字放在一起。"
-      },
-      {
-       "type": "open",
-       "q": "炎帝和黃帝合作才打敗強大的對手。你有沒有跟別人合作完成一件難事的經驗？",
-       "sample": "班上大掃除時，我們分工合作，有人掃地有人擦窗，很快就做完了。",
-       "praise": "懂得團結合作，你真了不起！"
-      }
-     ]
-    },
-    "m": {
-     "id": "643J3uCnaP8",
-     "title": "成語任務 21｜舉一反三",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・觸類旁通的學習方法",
-     "why": "出自《論語》孔子談教學的成語動畫，引導中學生反思自己的學習方法，學會從一個例子推想到更多道理。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「舉一反三」這個成語出自哪一位古代老師說過的話？",
-       "keywords": [
-        "孔子",
-        "孔夫子",
-        "論語",
-        "论语",
-        "仲尼"
-       ],
-       "answer": "出自孔子，記載在《論語・述而》：「舉一隅不以三隅反，則不復也。」",
-       "hint": "他是被尊為「至聖先師」的人。"
-      },
-      {
-       "type": "fact",
-       "q": "「舉一反三」現在用來比喻什麼？",
-       "keywords": [
-        "推知",
-        "類推",
-        "类推",
-        "觸類旁通",
-        "触类旁通",
-        "學一知多",
-        "推想",
-        "推論",
-        "推论",
-        "聯想",
-        "联想"
-       ],
-       "answer": "比喻從一件事類推而知道其他相關的事，善於觸類旁通。",
-       "hint": "學會一個例子，就能想到其他相似的情況。"
-      },
-      {
-       "type": "open",
-       "q": "在學習上，你有沒有從一個例子想通其他題目的經驗？分享一下。",
-       "sample": "數學老師教了一題雞兔同籠的解法，我用同樣方法解出了其他類似的應用題。",
-       "praise": "你已經懂得舉一反三，學習會越來越輕鬆！"
       }
      ]
     }
