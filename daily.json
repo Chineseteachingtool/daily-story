@@ -1,6 +1,333 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "picks": {
+    "k": {
+     "id": "IymFpzAEmKc",
+     "title": "佳佳老師說故事 EP34《慢烏龜與跳跳兔》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・認識自己與別人的不同",
+     "why": "佳佳老師溫柔說故事，角色是孩子熟悉的烏龜和兔子，用詞簡單，適合幼兒聆聽並比較「快」與「慢」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡有哪兩種動物？",
+       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two kinds of animals are in the story?",
+       "keywords": [
+        "烏龜",
+        "乌龟",
+        "兔子",
+        "兔",
+        "小兔"
+       ],
+       "answer": "有烏龜和兔子。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的烏龜走得快還是慢？",
+       "q_py": "gù shì lǐ de wū guī zǒu de kuài hái shì màn",
+       "q_en": "Does the turtle in the story walk fast or slow?",
+       "keywords": [
+        "慢",
+        "很慢",
+        "慢慢"
+       ],
+       "answer": "烏龜走得很慢。",
+       "hint": "牠叫做「什麼」烏龜？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "兔子為什麼叫做「跳跳兔」？",
+       "q_py": "tù zi wèi shén me jiào zuò tiào tiào tù",
+       "q_en": "Why is the rabbit called \"Hoppy Rabbit\"?",
+       "keywords": [
+        "跳",
+        "蹦",
+        "很會跳",
+        "愛跳"
+       ],
+       "answer": "因為牠很會跳，喜歡跳來跳去。",
+       "hint": "兔子走路的時候會怎麼動？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "慢烏龜和跳跳兔有什麼不一樣？",
+       "q_py": "màn wū guī hé tiào tiào tù yǒu shén me bù yí yàng",
+       "q_en": "How are Slow Turtle and Hoppy Rabbit different?",
+       "sample": "烏龜走路慢慢的，兔子跳得很快；牠們各有各的樣子。",
+       "praise": "你觀察得很仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你比較像慢烏龜還是跳跳兔？為什麼？",
+       "q_py": "nǐ bǐ jiào xiàng màn wū guī hái shì tiào tiào tù wèi shén me",
+       "q_en": "Are you more like Slow Turtle or Hoppy Rabbit? Why?",
+       "sample": "我比較像慢烏龜，因為我做事慢慢的，可是很認真。",
+       "praise": "你很了解自己，好棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "enPcHDVR9wU",
+     "title": "佳佳老師說故事 EP209《獅子與三隻牛》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・團結",
+     "why": "經典伊索寓言，情節簡單清楚，適合低年級孩子理解「團結力量大、不要被挑撥」的道理。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的獅子想要吃掉什麼動物？",
+       "q_py": "gù shì lǐ de shī zi xiǎng yào chī diào shén me dòng wù",
+       "q_en": "What animals did the lion in the story want to eat?",
+       "keywords": [
+        "牛",
+        "三隻牛"
+       ],
+       "answer": "獅子想吃掉三隻牛。",
+       "hint": "看看故事的名字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "三隻牛一開始是分開還是待在一起？",
+       "q_py": "sān zhī niú yì kāi shǐ shì fēn kāi hái shì dāi zài yì qǐ",
+       "q_en": "At the beginning, were the three bulls apart or together?",
+       "keywords": [
+        "一起",
+        "在一起",
+        "待在一起",
+        "不分開"
+       ],
+       "answer": "三隻牛一開始總是待在一起。",
+       "hint": "牠們是好朋友喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "獅子為什麼要讓三隻牛吵架、分開？",
+       "q_py": "shī zi wèi shén me yào ràng sān zhī niú chǎo jià fēn kāi",
+       "q_en": "Why did the lion want the three bulls to quarrel and split up?",
+       "keywords": [
+        "一隻一隻",
+        "單獨",
+        "打不過",
+        "分開",
+        "吃掉",
+        "一个一个",
+        "一個一個",
+        "落單"
+       ],
+       "answer": "因為三隻牛在一起時獅子打不過牠們，分開後才能一隻一隻吃掉。",
+       "hint": "牛在一起的時候，獅子能打贏嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "keywords": [
+        "團結",
+        "团结",
+        "合作",
+        "在一起",
+        "不要吵架",
+        "互相相信",
+        "信任"
+       ],
+       "answer": "團結力量大，朋友之間要互相信任，不要被別人挑撥。",
+       "hint": "想想三隻牛在一起時和分開後有什麼不同。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是其中一隻牛，聽到別人說朋友的壞話，你會怎麼做？",
+       "q_py": "rú guǒ nǐ shì qí zhōng yì zhī niú tīng dào bié rén shuō péng yǒu de huài huà nǐ huì zěn me zuò",
+       "q_en": "If you were one of the bulls and heard someone say bad things about your friends, what would you do?",
+       "sample": "我會先去問朋友，不會馬上相信，因為我們要互相信任。",
+       "praise": "你很懂得珍惜朋友！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "8VAlEraBalY",
+     "title": "寶吉祥成語故事 第四輯《牛刀小試》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・孔子與子游",
+     "why": "成語出自《論語》孔子到武城看學生子游的故事，適合高年級認識成語由來與孔子師生的互動。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孔子到武城去看哪一位學生？",
+       "q_py": "kǒng zǐ dào wǔ chéng qù kàn nǎ yí wèi xué shēng",
+       "q_en": "Which student did Confucius go to Wucheng to see?",
+       "keywords": [
+        "子游",
+        "言偃"
+       ],
+       "answer": "孔子去看學生子游，他在武城當官。",
+       "hint": "他的名字裡有一個「游」字。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孔子在武城聽到了什麼聲音？",
+       "q_py": "kǒng zǐ zài wǔ chéng tīng dào le shén me shēng yīn",
+       "q_en": "What sounds did Confucius hear in Wucheng?",
+       "keywords": [
+        "彈琴",
+        "唱歌",
+        "弦歌",
+        "琴",
+        "歌",
+        "音樂"
+       ],
+       "answer": "他聽到彈琴唱歌的聲音。",
+       "hint": "是一種很好聽的聲音。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "孔子聽到琴聲歌聲後為什麼笑了？",
+       "q_py": "kǒng zǐ tīng dào qín shēng gē shēng hòu wèi shén me xiào le",
+       "q_en": "Why did Confucius smile after hearing the music and singing?",
+       "keywords": [
+        "小地方",
+        "小城",
+        "大材小用",
+        "牛刀",
+        "殺雞",
+        "高興",
+        "開心",
+        "开心"
+       ],
+       "answer": "因為武城只是個小地方，子游卻用禮樂來治理，孔子覺得好像「殺雞用牛刀」，也很高興。",
+       "hint": "武城是大城市還是小地方？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「牛刀小試」現在是什麼意思？",
+       "q_py": "niú dāo xiǎo shì xiàn zài shì shén me yì si",
+       "q_en": "What does the idiom \"a small trial of the ox-cleaver\" mean today?",
+       "keywords": [
+        "本領",
+        "本事",
+        "能力",
+        "才能",
+        "小事",
+        "稍微",
+        "大材小用"
+       ],
+       "answer": "比喻有大本領的人，先在小事情上稍微展現一下能力。",
+       "hint": "「牛刀」代表很大的本領喔。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有「牛刀小試」的經驗？說說看。",
+       "q_py": "nǐ yǒu méi yǒu niú dāo xiǎo shì de jīng yàn shuō shuō kàn",
+       "q_en": "Have you ever had a \"small trial of the ox-cleaver\" experience? Tell us about it.",
+       "sample": "我很會畫畫，有一次只是幫班上畫海報，大家都說畫得很好。",
+       "praise": "你很會把成語用在生活裡！"
+      }
+     ]
+    },
+    "m": {
+     "id": "mksQeN8qI9A",
+     "title": "成語任務 03｜世外桃源",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・陶淵明〈桃花源記〉",
+     "why": "取材自陶淵明〈桃花源記〉，適合中學生認識古文名篇、作者的理想世界與成語的引申用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "發現桃花源的人是做什麼工作的？",
+       "q_py": "fā xiàn táo huā yuán de rén shì zuò shén me gōng zuò de",
+       "q_en": "What was the job of the person who discovered the Peach Blossom Land?",
+       "keywords": [
+        "漁夫",
+        "渔夫",
+        "漁人",
+        "渔人",
+        "打魚",
+        "捕魚",
+        "捕鱼",
+        "打鱼"
+       ],
+       "answer": "他是武陵的一位漁夫。",
+       "hint": "他每天划船到溪裡工作。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "桃花源裡的人說，他們的祖先是為了躲避哪個朝代的戰亂才搬來的？",
+       "q_py": "táo huā yuán lǐ de rén shuō tā men de zǔ xiān shì wèi le duǒ bì nǎ ge cháo dài de zhàn luàn cái bān lái de",
+       "q_en": "The people of Peach Blossom Land said their ancestors moved there to escape the wars of which dynasty?",
+       "keywords": [
+        "秦",
+        "秦朝",
+        "秦代"
+       ],
+       "answer": "他們的祖先是為了躲避秦朝的戰亂。",
+       "hint": "是統一六國的那個朝代。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "漁夫離開後再帶人去找，為什麼再也找不到桃花源？",
+       "q_py": "yú fū lí kāi hòu zài dài rén qù zhǎo wèi shén me zài yě zhǎo bú dào táo huā yuán",
+       "q_en": "After the fisherman left and came back with others, why could they never find the Peach Blossom Land again?",
+       "keywords": [
+        "打擾",
+        "打扰",
+        "不想被",
+        "說出去",
+        "告訴",
+        "不存在",
+        "理想",
+        "想像",
+        "隱藏",
+        "秘密",
+        "不願"
+       ],
+       "answer": "桃花源的人請他不要說出去，他們不想被外界打擾；這也暗示桃花源是作者心中難以找到的理想世界。",
+       "hint": "桃花源的人臨別時拜託了漁夫什麼事？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「世外桃源」現在用來比喻什麼？請造一個句子。",
+       "q_py": "shì wài táo yuán xiàn zài yòng lái bǐ yù shén me qǐng zào yí ge jù zi",
+       "q_en": "What is \"a land of peach blossoms beyond the world\" used to describe today? Please make a sentence with it.",
+       "sample": "比喻環境優美、安寧，不受外界打擾的地方。例：這座山中小村安靜美麗，簡直是世外桃源。",
+       "praise": "你的句子用得很恰當！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得陶淵明寫〈桃花源記〉想表達什麼？你心中的世外桃源是什麼樣子？",
+       "q_py": "nǐ jué de táo yuān míng xiě táo huā yuán jì xiǎng biǎo dá shén me nǐ xīn zhōng de shì wài táo yuán shì shén me yàng zi",
+       "q_en": "What do you think Tao Yuanming wanted to express in \"The Peach Blossom Spring\"? What does your own ideal paradise look like?",
+       "sample": "他生活在亂世，想表達對和平、純樸生活的嚮往。我心中的世外桃源是沒有競爭壓力、大家互相幫助的地方。",
+       "praise": "你的想法很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-14",
    "picks": {
@@ -3755,178 +4082,6 @@
        "q": "說一件讓你覺得「揚眉吐氣」的經驗，並用這個成語造一個句子。",
        "sample": "我數學一直不好，這次努力複習考了九十分，終於揚眉吐氣了。",
        "praise": "你把成語用得恰到好處，很棒！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "picks": {
-    "k": {
-     "id": "d2qN3QZ8DBs",
-     "title": "佳佳老師說故事 EP191《最棒的媽媽》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・親情與感恩",
-     "why": "佳佳老師用溫柔、慢慢的語氣講關於媽媽的繪本，內容貼近幼兒生活，適合一起聊聊家人的愛、學會說謝謝。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事的名字裡，誰是最棒的？",
-       "keywords": [
-        "媽媽",
-        "妈妈",
-        "母親",
-        "母亲",
-        "媽咪"
-       ],
-       "answer": "故事的名字是《最棒的媽媽》，說的是媽媽。",
-       "hint": "每天照顧你、抱抱你的那個人。"
-      },
-      {
-       "type": "open",
-       "q": "你的媽媽（或家人）為你做過什麼事，讓你覺得很溫暖？",
-       "sample": "我生病的時候，媽媽整晚陪著我，還煮粥給我吃。",
-       "praise": "你記得家人的好，真是貼心的孩子！"
-      },
-      {
-       "type": "open",
-       "q": "你想對媽媽說一句什麼話？",
-       "sample": "媽媽，謝謝你每天照顧我，我愛你！",
-       "praise": "這句話媽媽聽了一定好開心！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "FhRMCFSADO0",
-     "title": "伊索寓言《臭美的烏鴉》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・做真實的自己",
-     "why": "經典伊索寓言動畫，角色鮮明、句子簡單，讓低年級孩子明白不用羨慕別人，做真實的自己最好。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡很「臭美」的是什麼動物？",
-       "keywords": [
-        "烏鴉",
-        "乌鸦",
-        "鴉",
-        "鸦"
-       ],
-       "answer": "是一隻愛漂亮的烏鴉。",
-       "hint": "看看故事的名字，全身黑黑的鳥。"
-      },
-      {
-       "type": "fact",
-       "q": "「臭美」是什麼意思？",
-       "keywords": [
-        "愛漂亮",
-        "爱漂亮",
-        "愛美",
-        "爱美",
-        "漂亮",
-        "好看",
-        "炫耀",
-        "愛現"
-       ],
-       "answer": "「臭美」是說太愛漂亮、喜歡在別人面前炫耀自己好看。",
-       "hint": "一直照鏡子、想讓大家說自己很美。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得自己身上有什麼優點，是不用跟別人比的？",
-       "sample": "我很會畫畫，也很會幫忙照顧弟弟，我喜歡這樣的自己。",
-       "praise": "你懂得欣賞自己，真棒！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "1vd380wy0J8",
-     "title": "中華五千年歷史故事動畫｜夸父追日",
-     "channel": "林揚泰",
-     "topic": "神話・堅持與勇氣",
-     "why": "用動畫講中國古代神話夸父追日，讓中高年級孩子認識經典神話，也想想堅持目標與量力而為的道理。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "夸父一直在追什麼？",
-       "keywords": [
-        "太陽",
-        "太阳",
-        "日",
-        "日頭"
-       ],
-       "answer": "夸父一直在追太陽。",
-       "hint": "看看故事名字的最後一個字，它每天從東邊升起。"
-      },
-      {
-       "type": "fact",
-       "q": "夸父追得又熱又渴，他跑去喝了哪裡的水？",
-       "keywords": [
-        "黃河",
-        "黄河",
-        "渭水",
-        "渭河",
-        "河",
-        "大澤",
-        "大泽"
-       ],
-       "answer": "傳說他喝乾了黃河和渭水，還想去北方的大澤喝水。",
-       "hint": "中國很有名、很長的一條河，名字裡有一個顏色。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得夸父是勇敢還是太衝動？為什麼？",
-       "sample": "我覺得他很勇敢，因為他不怕辛苦一直追；但他也應該先想好怎麼準備。",
-       "praise": "你會從不同角度想事情，很有思考力！"
-      }
-     ]
-    },
-    "m": {
-     "id": "uCnNoVAewF8",
-     "title": "成語任務 26｜覆水難收",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・珍惜與慎重",
-     "why": "透過「覆水難收」的典故，讓中學生理解有些事做了就無法挽回，學會說話做事前三思、珍惜身邊的人。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「覆水難收」的「覆水」是指什麼？",
-       "keywords": [
-        "潑出去的水",
-        "泼出去的水",
-        "倒出去的水",
-        "倒掉的水",
-        "潑出",
-        "倒出",
-        "灑出",
-        "洒出"
-       ],
-       "answer": "「覆水」是倒在地上、潑出去的水。",
-       "hint": "「覆」有翻倒的意思。"
-      },
-      {
-       "type": "fact",
-       "q": "「覆水難收」比喻什麼樣的情況？",
-       "keywords": [
-        "無法挽回",
-        "无法挽回",
-        "不能挽回",
-        "難以挽回",
-        "回不去",
-        "不能改變",
-        "無法改變",
-        "定局",
-        "收不回"
-       ],
-       "answer": "比喻事情已經成為定局，無法挽回；也比喻感情或關係破裂後難以復合。",
-       "hint": "潑出去的水能再裝回盆子裡嗎？"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有說過或做過一件事，後來很想收回？你從中學到什麼？",
-       "sample": "我曾經生氣時對朋友說了很重的話，後來雖然道歉，但我學到開口前要先冷靜。",
-       "praise": "能反省自己的經驗，就是成長！"
       }
      ]
     }
