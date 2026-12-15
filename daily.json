@@ -1,6 +1,338 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "days": [
+  {
+   "date": "2026-12-16",
+   "picks": {
+    "k": {
+     "id": "Xs-wkm2nmv8",
+     "title": "佳佳老師說故事 EP120《北風與太陽》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・溫柔的力量",
+     "why": "經典的北風與太陽比賽故事，情節簡單、對比清楚，佳佳老師語速柔和，適合幼兒理解「溫柔比用力更有用」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "北風和太陽想讓路上的人脫下什麼？",
+       "q_py": "běi fēng hé tài yáng xiǎng ràng lù shàng de rén tuō xià shén me",
+       "q_en": "What did the North Wind and the Sun want the man on the road to take off?",
+       "keywords": [
+        "外套",
+        "大衣",
+        "衣服",
+        "斗篷",
+        "袍子"
+       ],
+       "answer": "想讓他脫下外套。",
+       "hint": "是穿在身上、保暖的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "北風用力吹的時候，那個人怎麼了？",
+       "q_py": "běi fēng yòng lì chuī de shí hòu nà ge rén zěn me le",
+       "q_en": "What did the man do when the North Wind blew hard?",
+       "keywords": [
+        "緊",
+        "抓緊",
+        "拉緊",
+        "包緊",
+        "裹緊",
+        "更緊",
+        "冷"
+       ],
+       "answer": "他覺得好冷，把外套抓得更緊了。",
+       "hint": "風很大、很冷的時候，你會怎麼拉衣服？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "太陽出來以後，那個人為什麼脫下外套？",
+       "q_py": "tài yáng chū lái yǐ hòu nà ge rén wèi shén me tuō xià wài tào",
+       "q_en": "After the Sun came out, why did the man take off his coat?",
+       "keywords": [
+        "熱",
+        "暖",
+        "溫暖",
+        "好熱",
+        "太熱",
+        "暖和"
+       ],
+       "answer": "因為太陽照得暖暖的，他覺得很熱。",
+       "hint": "太陽照在身上是什麼感覺？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "溫柔、友善的方法，比用力氣更有用。",
+       "praise": "你想得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你想請朋友幫忙時，會像北風還是像太陽？為什麼？",
+       "q_py": "nǐ xiǎng qǐng péng yǒu bāng máng shí huì xiàng běi fēng hái shì xiàng tài yáng wèi shén me",
+       "q_en": "When you want a friend to help you, are you like the Wind or the Sun? Why?",
+       "sample": "我會像太陽，好好地說「請」，朋友就會開心地幫我。",
+       "praise": "你是一個溫暖的好朋友！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "gWTyE0CCkes",
+     "title": "寶吉祥成語故事 第一輯《杯弓蛇影》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・不要疑神疑鬼",
+     "why": "成語故事有趣好懂：客人把酒杯裡弓的影子看成蛇而生病，適合低年級認識成語並學會不要自己嚇自己。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "客人在酒杯裡好像看到了什麼？",
+       "q_py": "kè rén zài jiǔ bēi lǐ hǎo xiàng kàn dào le shén me",
+       "q_en": "What did the guest seem to see in his wine cup?",
+       "keywords": [
+        "蛇",
+        "小蛇",
+        "一條蛇"
+       ],
+       "answer": "他好像看到杯子裡有一條蛇。",
+       "hint": "成語的第三個字就是答案！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "杯子裡的「蛇」其實是什麼？",
+       "q_py": "bēi zi lǐ de shé qí shí shì shén me",
+       "q_en": "What was the \"snake\" in the cup really?",
+       "keywords": [
+        "弓",
+        "影子",
+        "倒影",
+        "弓的影子"
+       ],
+       "answer": "其實是牆上掛的弓映在酒裡的影子。",
+       "hint": "牆上掛著一樣東西，成語的第二個字！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼客人知道真相後，病就好了？",
+       "q_py": "wèi shén me kè rén zhī dào zhēn xiàng hòu bìng jiù hǎo le",
+       "q_en": "Why did the guest get better after he learned the truth?",
+       "keywords": [
+        "不怕",
+        "不害怕",
+        "放心",
+        "安心",
+        "不擔心",
+        "沒有蛇"
+       ],
+       "answer": "因為他知道沒有蛇，就不再害怕、擔心了。",
+       "hint": "他的病是因為心裡很怎麼樣？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「杯弓蛇影」這個成語是用來形容什麼樣的人？",
+       "q_py": "bēi gōng shé yǐng zhè ge chéng yǔ shì yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person does the idiom \"bei gong she ying\" describe?",
+       "keywords": [
+        "疑神疑鬼",
+        "多疑",
+        "自己嚇自己",
+        "亂想",
+        "懷疑",
+        "胡思亂想",
+        "害怕"
+       ],
+       "answer": "形容疑神疑鬼、自己嚇自己的人。",
+       "hint": "想一想客人是被真的蛇嚇到的嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有自己嚇自己的經驗？後來怎麼發現沒事的？",
+       "q_py": "nǐ yǒu méi yǒu zì jǐ xià zì jǐ de jīng yàn hòu lái zěn me fā xiàn méi shì de",
+       "q_en": "Have you ever scared yourself for no reason? How did you find out everything was fine?",
+       "sample": "有一次晚上我以為窗外有怪物，打開燈才發現是樹的影子。",
+       "praise": "謝謝你分享自己的經驗！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "teAkbyMm2SE",
+     "title": "「看動畫．學歷史」第一集：孔子（普通話）",
+     "channel": "香港教育大學中文動畫系列",
+     "topic": "歷史人物・孔子與教育",
+     "why": "香港教育大學製作的普通話歷史動畫，介紹「至聖先師」孔子，適合高年級認識重要歷史人物與「有教無類」的精神。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孔子是哪一個國家的人？",
+       "q_py": "kǒng zǐ shì nǎ yí ge guó jiā de rén",
+       "q_en": "Which state was Confucius from?",
+       "keywords": [
+        "魯",
+        "魯國",
+        "鲁国"
+       ],
+       "answer": "孔子是春秋時代魯國人。",
+       "hint": "春秋時代的一個國家，只有一個字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孔子最有名的身分是什麼？",
+       "q_py": "kǒng zǐ zuì yǒu míng de shēn fèn shì shén me",
+       "q_en": "What is Confucius most famous for being?",
+       "keywords": [
+        "老師",
+        "老师",
+        "教育家",
+        "教書",
+        "先師",
+        "思想家"
+       ],
+       "answer": "孔子是偉大的老師和教育家。",
+       "hint": "他收了很多學生喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼孔子被稱為「至聖先師」？",
+       "q_py": "wèi shén me kǒng zǐ bèi chēng wéi zhì shèng xiān shī",
+       "q_en": "Why is Confucius called the \"Greatest Sage and First Teacher\"?",
+       "keywords": [
+        "學生",
+        "教育",
+        "教書",
+        "弟子",
+        "老師",
+        "教了很多"
+       ],
+       "answer": "因為他教了很多學生，對後來的教育影響非常大。",
+       "hint": "「師」這個字和什麼工作有關？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "孔子說「有教無類」，意思是什麼？",
+       "q_py": "kǒng zǐ shuō yǒu jiào wú lèi yì si shì shén me",
+       "q_en": "Confucius said \"you jiao wu lei.\" What does it mean?",
+       "keywords": [
+        "不管",
+        "每個人",
+        "所有人",
+        "不分",
+        "任何人",
+        "都可以",
+        "都能"
+       ],
+       "answer": "不管是什麼身分的人，都可以來讀書、受教育。",
+       "hint": "想一想：誰可以當孔子的學生？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得孔子的哪一個想法到現在還很有用？為什麼？",
+       "q_py": "nǐ jué de kǒng zǐ de nǎ yí ge xiǎng fǎ dào xiàn zài hái hěn yǒu yòng wèi shén me",
+       "q_en": "Which of Confucius's ideas do you think is still useful today? Why?",
+       "sample": "「有教無類」到現在還很重要，因為每個孩子都應該有上學的機會。",
+       "praise": "你把古人的想法連結到今天，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "w2RxH0TVqQo",
+     "title": "寶吉祥成語故事 第三輯《抱薪救火》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語出處・戰國歷史與比喻",
+     "why": "成語出自戰國時魏國割地事秦的史事，能引導中學生理解比喻手法，並思考解決問題時「治標」與「治本」的差別。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡，是哪一個國家不斷攻打魏國？",
+       "q_py": "gù shì lǐ shì nǎ yí ge guó jiā bú duàn gōng dǎ wèi guó",
+       "q_en": "In the story, which state kept attacking the State of Wei?",
+       "keywords": [
+        "秦",
+        "秦國",
+        "秦国"
+       ],
+       "answer": "是秦國。",
+       "hint": "戰國七雄裡最強、後來統一天下的國家。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "魏國用什麼東西去向秦國求和？",
+       "q_py": "wèi guó yòng shén me dōng xi qù xiàng qín guó qiú hé",
+       "q_en": "What did Wei give to Qin to ask for peace?",
+       "keywords": [
+        "土地",
+        "地",
+        "割地",
+        "城",
+        "城池"
+       ],
+       "answer": "魏國割讓土地給秦國求和。",
+       "hint": "國家最重要的東西之一，可以「割」出去。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼割地不能讓秦國停止進攻？",
+       "q_py": "wèi shén me gē dì bù néng ràng qín guó tíng zhǐ jìn gōng",
+       "q_en": "Why couldn't giving away land stop Qin from attacking?",
+       "keywords": [
+        "貪",
+        "貪心",
+        "更多",
+        "不滿足",
+        "野心",
+        "越來越強",
+        "還要"
+       ],
+       "answer": "因為秦國很貪心，得到土地後會更強大，還想要更多。",
+       "hint": "秦國拿到土地以後，會滿足嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "成語裡的「薪」和「火」各比喻什麼？",
+       "q_py": "chéng yǔ lǐ de xīn hé huǒ gè bǐ yù shén me",
+       "q_en": "In the idiom, what do the \"firewood\" and the \"fire\" each stand for?",
+       "keywords": [
+        "土地",
+        "秦",
+        "侵略",
+        "野心",
+        "貪心",
+        "進攻"
+       ],
+       "answer": "「薪」比喻魏國的土地，「火」比喻秦國的侵略野心。",
+       "hint": "柴丟進火裡，火會變大還是變小？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你認為「抱薪救火」這個比喻用得好嗎？請舉一個生活中的例子。",
+       "q_py": "nǐ rèn wéi bào xīn jiù huǒ zhè ge bǐ yù yòng de hǎo ma qǐng jǔ yí ge shēng huó zhōng de lì zi",
+       "q_en": "Do you think the \"carrying firewood to put out a fire\" metaphor works well? Give an example from daily life.",
+       "sample": "用得很好，形象又清楚。例如用罵人來解決吵架，只會讓衝突更大。",
+       "praise": "你的例子很貼切，分析得有條理！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-15",
    "picks": {
@@ -3902,186 +4234,6 @@
        "q": "《莊子》原本說，魚和鳥看到人們眼中的美女卻躲開了。你覺得「美」有統一的標準嗎？",
        "sample": "我覺得沒有，每個人、每種動物覺得美的東西都不一樣。",
        "praise": "你會換個角度思考，很有見解！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "picks": {
-    "k": {
-     "id": "N_pyA-1QCgk",
-     "title": "佳佳老師說故事 EP196《猴子撈月》",
-     "channel": "佳佳老師說故事",
-     "topic": "民間故事・仔細觀察",
-     "why": "佳佳老師用溫柔的語氣講經典的猴子撈月，畫面有趣、句子簡短，讓幼兒知道遇到事情要先看清楚、想一想。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡想去撈月亮的是什麼動物？",
-       "keywords": [
-        "猴子",
-        "猴",
-        "小猴子",
-        "猴子們"
-       ],
-       "answer": "是一群猴子。",
-       "hint": "很會爬樹、愛吃香蕉的動物。"
-      },
-      {
-       "type": "fact",
-       "q": "猴子在井裡看到了什麼？",
-       "keywords": [
-        "月亮",
-        "月",
-        "月光"
-       ],
-       "answer": "猴子在井裡看到月亮的影子，以為月亮掉進井裡了。",
-       "hint": "晚上掛在天空，圓圓亮亮的。"
-      },
-      {
-       "type": "open",
-       "q": "如果你是小猴子，看到井裡有月亮，你會怎麼做？",
-       "sample": "我會先抬頭看看天空，月亮是不是還在上面。",
-       "praise": "你會先觀察再動手，好聰明！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "9DDNdtTLpX0",
-     "title": "東雨寓言故事 EP14《龜兔賽跑》",
-     "channel": "東雨文化",
-     "topic": "寓言・耐心與堅持",
-     "why": "人人都知道的伊索寓言，用繪本方式清楚講述，適合低年級孩子體會「慢慢來、不放棄」也能成功。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "龜兔賽跑最後是誰贏了？",
-       "keywords": [
-        "烏龜",
-        "乌龟",
-        "龜",
-        "龟"
-       ],
-       "answer": "慢慢爬、一直不停的烏龜贏了。",
-       "hint": "背著殼、走得很慢的那一個。"
-      },
-      {
-       "type": "fact",
-       "q": "兔子跑得那麼快，為什麼會輸？",
-       "keywords": [
-        "睡覺",
-        "睡觉",
-        "睡著",
-        "睡着",
-        "睡",
-        "休息",
-        "驕傲",
-        "骄傲",
-        "偷懶",
-        "偷懒"
-       ],
-       "answer": "兔子太驕傲了，覺得一定會贏，就在路邊睡覺，結果烏龜先到了終點。",
-       "hint": "兔子半路做了一件事，眼睛閉起來……"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有一件事，是慢慢練習、不放棄才學會的？",
-       "sample": "我學騎腳踏車摔了好幾次，每天練一點，後來就會騎了。",
-       "praise": "你跟烏龜一樣有毅力，真了不起！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "5fAgSKmzNJA",
-     "title": "聽聽成語故事 02【愚公移山】",
-     "channel": "momokids 親子台",
-     "topic": "成語典故・堅持不懈",
-     "why": "親子台姐姐用生動的方式講述愚公移山的由來，讓中高年級孩子認識成語典故，學習面對大困難也要有恆心。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "愚公想要做什麼大工程？",
-       "keywords": [
-        "移山",
-        "搬山",
-        "挖山",
-        "把山移走",
-        "把山搬走",
-        "移走",
-        "搬走"
-       ],
-       "answer": "愚公家門前有兩座大山擋路，他決定帶著家人把山挖平、搬走。",
-       "hint": "看看成語的名字，後面兩個字。"
-      },
-      {
-       "type": "fact",
-       "q": "有人笑愚公太老了搬不完，愚公怎麼回答？",
-       "keywords": [
-        "子孫",
-        "子子孫孫",
-        "兒子",
-        "孫子",
-        "後代",
-        "后代",
-        "一代一代",
-        "兒孫"
-       ],
-       "answer": "愚公說：我死了還有兒子，兒子又有孫子，子子孫孫沒有窮盡，山卻不會再長高，總有一天能挖平。",
-       "hint": "他想到了自己的家人，一代接一代。"
-      },
-      {
-       "type": "open",
-       "q": "你覺得愚公的做法聰明嗎？如果是你，會怎麼解決大山擋路的問題？",
-       "sample": "我覺得他很有毅力，不過我可能會先找大家一起想辦法，例如開一條隧道。",
-       "praise": "你能同時看到毅力和方法，想得很周到！"
-      }
-     ]
-    },
-    "m": {
-     "id": "op2nMsgFTy8",
-     "title": "成語任務 07｜揚眉吐氣",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・心情與志氣",
-     "why": "「成語任務」系列以動畫帶出成語的出處與用法，適合中學生理解「揚眉吐氣」的意思並練習在寫作中運用。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「揚眉吐氣」的「揚眉」，是把什麼抬起來？",
-       "keywords": [
-        "眉毛",
-        "眉",
-        "眉头",
-        "眉頭"
-       ],
-       "answer": "「揚眉」是揚起眉毛，「吐氣」是把憋在心裡的氣吐出來。",
-       "hint": "長在眼睛上面的。"
-      },
-      {
-       "type": "fact",
-       "q": "「揚眉吐氣」形容人怎樣的心情？",
-       "keywords": [
-        "高興",
-        "高兴",
-        "開心",
-        "开心",
-        "痛快",
-        "舒暢",
-        "舒畅",
-        "得意",
-        "快樂",
-        "快乐",
-        "爽快"
-       ],
-       "answer": "形容長期受壓抑的人終於擺脫困境，心情舒暢、痛快得意的樣子。",
-       "hint": "之前被看不起，現在終於成功了，心裡覺得……"
-      },
-      {
-       "type": "open",
-       "q": "說一件讓你覺得「揚眉吐氣」的經驗，並用這個成語造一個句子。",
-       "sample": "我數學一直不好，這次努力複習考了九十分，終於揚眉吐氣了。",
-       "praise": "你把成語用得恰到好處，很棒！"
       }
      ]
     }
