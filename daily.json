@@ -1,6 +1,327 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "picks": {
+    "k": {
+     "id": "MirjLBXfzMg",
+     "title": "佳佳老師說故事 EP224《狡猾的狐狸與紅母雞》",
+     "channel": "佳佳老師說故事",
+     "topic": "童話・冷靜與保護自己",
+     "why": "經典的狐狸與紅母雞故事，角色少、情節清楚，佳佳老師語氣柔和，適合幼兒學習遇到危險要冷靜、小心壞人。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡想抓紅母雞的是誰？",
+       "q_py": "gù shì lǐ xiǎng zhuā hóng mǔ jī de shì shéi",
+       "q_en": "In the story, who wanted to catch the Little Red Hen?",
+       "keywords": [
+        "狐狸",
+        "狐"
+       ],
+       "answer": "是狡猾的狐狸。",
+       "hint": "牠的尾巴毛茸茸的，很狡猾喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "紅母雞最後有沒有被狐狸吃掉？",
+       "q_py": "hóng mǔ jī zuì hòu yǒu méi yǒu bèi hú li chī diào",
+       "q_en": "In the end, was the Little Red Hen eaten by the fox?",
+       "keywords": [
+        "沒有",
+        "沒",
+        "逃",
+        "跑掉",
+        "没有",
+        "回家"
+       ],
+       "answer": "沒有，紅母雞最後平安逃走了。",
+       "hint": "想一想，故事最後紅母雞在哪裡？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "故事為什麼說狐狸很狡猾？",
+       "q_py": "gù shì wèi shén me shuō hú li hěn jiǎo huá",
+       "q_en": "Why does the story say the fox is sly?",
+       "keywords": [
+        "騙",
+        "壞主意",
+        "詭計",
+        "偷偷",
+        "想辦法",
+        "計",
+        "骗",
+        "吃"
+       ],
+       "answer": "因為狐狸一直想壞主意、用計謀騙紅母雞，想把牠抓回家吃掉。",
+       "hint": "狐狸是用力氣，還是用壞主意？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "sample": "遇到危險不要慌，要冷靜想辦法；也要小心想騙人的壞人。",
+       "praise": "你想得很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果有陌生人想帶你走，你會怎麼做？",
+       "q_py": "rú guǒ yǒu mò shēng rén xiǎng dài nǐ zǒu nǐ huì zěn me zuò",
+       "q_en": "If a stranger wanted to take you away, what would you do?",
+       "sample": "我不會跟他走，我會大聲喊，趕快去找爸爸媽媽或老師。",
+       "praise": "你很會保護自己，真棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "kEE4jDKN7iw",
+     "title": "佳佳老師說故事 EP183《農夫與蛇》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・分辨善惡",
+     "why": "經典伊索寓言，情節短而轉折清楚，適合低年級討論「好心幫忙」與「分辨好壞」之間的道理。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "冬天的時候，農夫在路邊看到了什麼？",
+       "q_py": "dōng tiān de shí hòu nóng fū zài lù biān kàn dào le shén me",
+       "q_en": "In winter, what did the farmer see by the road?",
+       "keywords": [
+        "蛇"
+       ],
+       "answer": "他看到一條快要凍僵的蛇。",
+       "hint": "牠沒有腳，身體長長的。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "農夫用什麼方法救那條蛇？",
+       "q_py": "nóng fū yòng shén me fāng fǎ jiù nà tiáo shé",
+       "q_en": "How did the farmer save the snake?",
+       "keywords": [
+        "懷裡",
+        "怀里",
+        "胸口",
+        "胸前",
+        "抱",
+        "衣服",
+        "溫暖",
+        "暖"
+       ],
+       "answer": "他把蛇放進懷裡，用自己的身體讓牠暖起來。",
+       "hint": "蛇很冷，農夫想讓牠變暖和……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "蛇醒來後為什麼會咬農夫？",
+       "q_py": "shé xǐng lái hòu wèi shén me huì yǎo nóng fū",
+       "q_en": "Why did the snake bite the farmer after it woke up?",
+       "keywords": [
+        "本性",
+        "天性",
+        "壞",
+        "不知道感恩",
+        "不感恩",
+        "忘恩",
+        "不懂",
+        "害怕"
+       ],
+       "answer": "因為蛇的本性就是會咬人，牠不懂得感恩。",
+       "hint": "想一想，蛇本來是什麼樣的動物？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "農夫最後明白了什麼道理？",
+       "q_py": "nóng fū zuì hòu míng bái le shén me dào lǐ",
+       "q_en": "What lesson did the farmer learn in the end?",
+       "sample": "對壞人不能心軟，幫助別人之前要先分辨好壞。",
+       "praise": "你把故事的道理說出來了，很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得農夫救蛇的做法對嗎？為什麼？",
+       "q_py": "nǐ jué de nóng fū jiù shé de zuò fǎ duì ma wèi shén me",
+       "q_en": "Do you think the farmer was right to save the snake? Why?",
+       "sample": "他很善良，可是不夠小心。可以幫忙，但要先想想會不會有危險。",
+       "praise": "你有自己的想法，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "HdfpAQLhSQQ",
+     "title": "聽聽成語故事 38【一毛不拔】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・慷慨與小氣",
+     "why": "親子台哥哥用故事講成語由來，幫中高年級理解「一毛不拔」的意思，並討論節儉和小氣的分別。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「一毛不拔」裡的「毛」是指什麼？",
+       "q_py": "yì máo bù bá lǐ de máo shì zhǐ shén me",
+       "q_en": "In the idiom 一毛不拔, what does 毛 refer to?",
+       "keywords": [
+        "毛髮",
+        "頭髮",
+        "汗毛",
+        "身上的毛",
+        "一根毛",
+        "毛发",
+        "头发",
+        "毛"
+       ],
+       "answer": "是身上的一根毛髮。",
+       "hint": "摸摸你的手臂，上面有什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「一毛不拔」用來形容怎樣的人？",
+       "q_py": "yì máo bù bá yòng lái xíng róng zěn yàng de rén",
+       "q_en": "What kind of person is described as 一毛不拔?",
+       "keywords": [
+        "小氣",
+        "吝嗇",
+        "小气",
+        "吝啬",
+        "不肯",
+        "捨不得",
+        "舍不得",
+        "自私"
+       ],
+       "answer": "形容非常小氣、自私，一點也不肯付出的人。",
+       "hint": "這種人連一點點東西都捨不得給別人。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "連一根毛都不肯拔，為什麼表示這個人很小氣？",
+       "q_py": "lián yì gēn máo dōu bù kěn bá wèi shén me biǎo shì zhè ge rén hěn xiǎo qì",
+       "q_en": "If someone won't even pull out one hair, why does it show they are stingy?",
+       "keywords": [
+        "很少",
+        "一點點",
+        "不痛",
+        "很小",
+        "沒損失",
+        "容易",
+        "小小",
+        "一点点"
+       ],
+       "answer": "因為拔一根毛很容易、一點損失也沒有，連這麼小的付出都不願意，就表示他非常小氣。",
+       "hint": "拔一根毛，會很痛、會損失很多嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "請用「一毛不拔」說一個句子。",
+       "q_py": "qǐng yòng yì máo bù bá shuō yí ge jù zi",
+       "q_en": "Please make a sentence using 一毛不拔.",
+       "sample": "他一毛不拔，連一枝筆都不肯借給同學。",
+       "praise": "你會用成語造句，真厲害！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得「節儉」和「一毛不拔」有什麼不一樣？",
+       "q_py": "nǐ jué de jié jiǎn hé yì máo bù bá yǒu shén me bù yí yàng",
+       "q_en": "How do you think being thrifty is different from being stingy (一毛不拔)?",
+       "sample": "節儉是不浪費，該用的時候還是會用、也願意幫助別人；一毛不拔是什麼都不肯付出。",
+       "praise": "你分辨得很清楚！"
+      }
+     ]
+    },
+    "m": {
+     "id": "70xwR2CUvO8",
+     "title": "成語任務 22｜雞鳴狗盜",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・孟嘗君與門客",
+     "why": "取材自《史記・孟嘗君列傳》孟嘗君逃出秦國的故事，適合中學生討論人才的價值與成語古今意義的變化。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "孟嘗君被困在哪一個國家？",
+       "q_py": "mèng cháng jūn bèi kùn zài nǎ yí ge guó jiā",
+       "q_en": "Which state was Lord Mengchang trapped in?",
+       "keywords": [
+        "秦國",
+        "秦",
+        "秦国"
+       ],
+       "answer": "他被困在秦國。",
+       "hint": "戰國七雄裡最強、最西邊的那一國。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "門客偷出了什麼寶物，送給秦王的寵妃？",
+       "q_py": "mén kè tōu chū le shén me bǎo wù sòng gěi qín wáng de chǒng fēi",
+       "q_en": "What treasure did a retainer steal and give to the King of Qin's favorite concubine?",
+       "keywords": [
+        "狐白裘",
+        "白狐裘",
+        "狐裘",
+        "皮衣",
+        "皮裘",
+        "裘",
+        "狐皮"
+       ],
+       "answer": "他偷出一件珍貴的狐白裘（白狐皮大衣）。",
+       "hint": "是一件用白狐狸皮做的衣服。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "門客為什麼要學雞叫？",
+       "q_py": "mén kè wèi shén me yào xué jī jiào",
+       "q_en": "Why did a retainer imitate a rooster's crow?",
+       "keywords": [
+        "開門",
+        "城門",
+        "函谷關",
+        "天亮",
+        "出關",
+        "逃",
+        "开门",
+        "关门",
+        "關門"
+       ],
+       "answer": "因為函谷關要等雞叫天亮才開城門，學雞叫能讓守關的人提早開門，孟嘗君才能逃出秦國。",
+       "hint": "想一想：城門通常什麼時候才打開？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「雞鳴狗盜」原本和現在的意思有什麼不同？",
+       "q_py": "jī míng gǒu dào yuán běn hé xiàn zài de yì si yǒu shén me bù tóng",
+       "q_en": "How is the original meaning of 雞鳴狗盜 different from how it is used today?",
+       "sample": "原本是說學雞叫、偷東西這些小本領，在關鍵時刻也能救人；現在多用來比喻卑微的技能或偷偷摸摸、不正當的行為。",
+       "praise": "你能比較古今用法，很有見地！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得孟嘗君收留有各種本領的門客，是聰明的做法嗎？為什麼？",
+       "q_py": "nǐ jué de mèng cháng jūn shōu liú yǒu gè zhǒng běn lǐng de mén kè shì cōng míng de zuò fǎ ma wèi shén me",
+       "q_en": "Do you think it was wise of Lord Mengchang to take in retainers with all kinds of skills? Why?",
+       "sample": "是聰明的，因為每個人都有長處，不能因為本領小就看不起人；不過也要注意用人的品德。",
+       "praise": "你的評論有理有據，很好！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-16",
    "picks": {
@@ -4056,184 +4377,6 @@
        "q": "你有沒有失敗過後又重新努力、最後做成的經驗？說說看。",
        "sample": "我第一次參加演講比賽沒得獎，後來每天練習，第二年拿到第二名。",
        "praise": "不怕失敗、重新出發，你就是自己的「東山再起」！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "picks": {
-    "k": {
-     "id": "dcaSMz9cpxM",
-     "title": "佳佳老師說故事 EP239《神筆馬良》",
-     "channel": "佳佳老師說故事",
-     "topic": "民間故事・善良助人",
-     "why": "佳佳老師用溫柔的語氣講經典的神筆馬良，畫面生動、句子簡單，讓幼兒知道有本領要用來幫助別人。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "馬良得到了一枝什麼樣的筆？",
-       "keywords": [
-        "神筆",
-        "神奇",
-        "魔法",
-        "畫什麼就變",
-        "會變",
-        "變成真的"
-       ],
-       "answer": "馬良得到一枝神筆，用它畫的東西都會變成真的。",
-       "hint": "這枝筆很特別，畫出來的東西會怎麼樣？"
-      },
-      {
-       "type": "fact",
-       "q": "馬良喜歡用神筆幫助誰？",
-       "keywords": [
-        "窮人",
-        "窮苦",
-        "村民",
-        "鄉親",
-        "大家",
-        "需要幫助",
-        "別人",
-        "朋友",
-        "農夫"
-       ],
-       "answer": "馬良用神筆幫助窮苦的人，畫出他們需要的東西。",
-       "hint": "是有錢的人，還是很辛苦、沒有錢的人？"
-      },
-      {
-       "type": "open",
-       "q": "如果你有一枝神筆，你想畫什麼送給別人？",
-       "sample": "我想畫一把大雨傘，送給下雨天沒有傘的小朋友。",
-       "praise": "你的心好善良，跟馬良一樣！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "8QiVRvW0jRo",
-     "title": "伊索寓言《寶貴的遺產》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "伊索寓言・勤勞",
-     "why": "經典伊索寓言「農夫和他的兒子們」，動畫輕快好懂，帶低年級孩子明白勤勞工作才是真正的寶藏。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "爸爸說寶藏藏在哪裡？",
-       "keywords": [
-        "田",
-        "田裡",
-        "土裡",
-        "地裡",
-        "葡萄園",
-        "果園",
-        "農田",
-        "地下"
-       ],
-       "answer": "爸爸說寶藏埋在田地裡，兒子們就去挖。",
-       "hint": "農夫每天工作、種東西的地方。"
-      },
-      {
-       "type": "fact",
-       "q": "兒子們最後得到的真正寶藏是什麼？",
-       "keywords": [
-        "收成",
-        "豐收",
-        "勤勞",
-        "努力",
-        "工作",
-        "農作物",
-        "葡萄",
-        "糧食",
-        "好收成"
-       ],
-       "answer": "他們把田都翻鬆了，結果大豐收，原來勤勞工作就是寶藏。",
-       "hint": "他們辛苦挖土以後，田裡長出了什麼？"
-      },
-      {
-       "type": "open",
-       "q": "你覺得有什麼事情，是要努力很久才會有收穫的？",
-       "sample": "練鋼琴，我每天練習，後來就能彈完一首歌了。",
-       "praise": "你懂得努力的價值，真棒！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "U9uvSkv7Btk",
-     "title": "聽聽成語故事 41【打草驚蛇】",
-     "channel": "momokids 親子台",
-     "topic": "成語典故・謹慎行事",
-     "why": "親子台姐姐講「打草驚蛇」的由來，語言淺白又有趣，適合中高年級認識成語出處和用法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「打草驚蛇」字面上是說，打了草會嚇到什麼動物？",
-       "keywords": [
-        "蛇"
-       ],
-       "answer": "打草會驚動藏在草裡的蛇。",
-       "hint": "沒有腳、長長的、會在草叢裡爬的動物。"
-      },
-      {
-       "type": "fact",
-       "q": "「打草驚蛇」現在比喻什麼樣的做法？",
-       "keywords": [
-        "不小心",
-        "讓對方",
-        "被發現",
-        "驚動",
-        "提防",
-        "警覺",
-        "打草驚蛇",
-        "有了防備",
-        "小心"
-       ],
-       "answer": "比喻做事不夠謹慎，讓對方察覺、有了防備。",
-       "hint": "想想看，蛇被嚇到以後會怎麼樣？"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有遇過「打草驚蛇」的情況？或你會怎麼避免？",
-       "sample": "我想給媽媽驚喜，可是先問她喜歡什麼禮物，她就猜到了。",
-       "praise": "你能把成語用在生活裡，很厲害！"
-      }
-     ]
-    },
-    "m": {
-     "id": "I6VycKB2jpI",
-     "title": "成語任務 25｜沉魚落雁",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・莊子",
-     "why": "成語任務系列以動畫解說「沉魚落雁」的出處與演變，適合中學生認識《莊子》原意和成語後來的用法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「沉魚落雁」現在通常用來形容什麼？",
-       "keywords": [
-        "美",
-        "漂亮",
-        "美麗",
-        "美女",
-        "容貌",
-        "好看"
-       ],
-       "answer": "形容女子容貌非常美麗。",
-       "hint": "跟一個人的長相有關。"
-      },
-      {
-       "type": "fact",
-       "q": "後來的傳說中，「沉魚」常常跟哪一位古代美女連在一起？",
-       "keywords": [
-        "西施"
-       ],
-       "answer": "傳說西施在河邊浣紗，魚兒看到她都沉到水底，所以「沉魚」指西施。",
-       "hint": "四大美女之一，傳說在溪邊洗紗。"
-      },
-      {
-       "type": "open",
-       "q": "《莊子》原本說，魚和鳥看到人們眼中的美女卻躲開了。你覺得「美」有統一的標準嗎？",
-       "sample": "我覺得沒有，每個人、每種動物覺得美的東西都不一樣。",
-       "praise": "你會換個角度思考，很有見解！"
       }
      ]
     }
