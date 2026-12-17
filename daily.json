@@ -1,6 +1,315 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "days": [
+  {
+   "date": "2026-12-18",
+   "picks": {
+    "k": {
+     "id": "UwTnFq9PTkw",
+     "title": "兒童有聲繪本《母雞蘿絲去散步》",
+     "channel": "格子酱讲绘本",
+     "topic": "繪本・觀察與幽默",
+     "why": "經典繪本，句子短、重複多，畫面裡狐狸一路出糗很好笑，適合幼兒練習看圖觀察、說出地點和順序。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "母雞蘿絲去散步的時候，是誰偷偷跟在她後面？",
+       "q_py": "mǔ jī luó sī qù sàn bù de shí hòu shì shéi tōu tōu gēn zài tā hòu miàn",
+       "q_en": "When Rosie the hen went for a walk, who was secretly following her?",
+       "keywords": [
+        "狐狸",
+        "狐"
+       ],
+       "answer": "是一隻狐狸。",
+       "hint": "牠有一條毛茸茸的大尾巴喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蘿絲散完步，最後回到了哪裡？",
+       "q_py": "luó sī sàn wán bù zuì hòu huí dào le nǎ lǐ",
+       "q_en": "After her walk, where did Rosie go back to in the end?",
+       "keywords": [
+        "家",
+        "雞舍",
+        "雞窩",
+        "鸡舍",
+        "雞籠",
+        "农场",
+        "農場"
+       ],
+       "answer": "蘿絲平平安安回到家，剛好趕上吃晚飯。",
+       "hint": "她走了一圈，又回到出發的地方！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "狐狸為什麼一直跟著蘿絲？",
+       "q_py": "hú li wèi shén me yì zhí gēn zhe luó sī",
+       "q_en": "Why did the fox keep following Rosie?",
+       "keywords": [
+        "吃",
+        "抓",
+        "捉",
+        "撲"
+       ],
+       "answer": "因為狐狸想抓住蘿絲，把她吃掉。",
+       "hint": "狐狸肚子餓的時候想做什麼？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "蘿絲知不知道狐狸跟在後面？你是怎麼看出來的？",
+       "q_py": "luó sī zhī bù zhī dào hú li gēn zài hòu miàn nǐ shì zěn me kàn chū lái de",
+       "q_en": "Did Rosie know the fox was behind her? How can you tell?",
+       "sample": "她不知道，因為她一直慢慢走，沒有回頭，也沒有害怕。",
+       "praise": "你看得好仔細！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得故事裡哪一個地方最好笑？為什麼？",
+       "q_py": "nǐ jué de gù shì lǐ nǎ yí ge dì fāng zuì hǎo xiào wèi shén me",
+       "q_en": "Which part of the story do you think is the funniest? Why?",
+       "sample": "狐狸掉進池塘最好笑，因為牠想抓蘿絲，結果自己變得濕答答。",
+       "praise": "你說得好有趣！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "wFC-zsEDkQo",
+     "title": "聽聽成語故事 06【望梅止渴】",
+     "channel": "momokids 親子台",
+     "topic": "成語・想辦法鼓舞人心",
+     "why": "情節簡單、只有一個關鍵轉折，哥哥用說故事的方式介紹成語由來，適合低年級認識第一批成語。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡帶著士兵趕路的人是誰？",
+       "q_py": "gù shì lǐ dài zhe shì bīng gǎn lù de rén shì shéi",
+       "q_en": "In the story, who was leading the soldiers on the march?",
+       "keywords": [
+        "曹操",
+        "曹"
+       ],
+       "answer": "是曹操。",
+       "hint": "他是三國時代很有名的人物喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "曹操告訴士兵，前面有一大片什麼樹林？",
+       "q_py": "cáo cāo gào sù shì bīng qián miàn yǒu yí dà piàn shén me shù lín",
+       "q_en": "Cao Cao told the soldiers there was a big forest of what kind of trees ahead?",
+       "keywords": [
+        "梅",
+        "梅子",
+        "梅林",
+        "梅樹"
+       ],
+       "answer": "曹操說前面有一大片梅子林。",
+       "hint": "就是成語裡的那個字！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "士兵聽到梅子，為什麼就不覺得那麼渴了？",
+       "q_py": "shì bīng tīng dào méi zi wèi shén me jiù bù jué de nà me kě le",
+       "q_en": "Why did the soldiers feel less thirsty when they heard about plums?",
+       "keywords": [
+        "口水",
+        "酸",
+        "流口水"
+       ],
+       "answer": "因為一想到酸酸的梅子，嘴巴就流出口水，好像沒那麼渴了。",
+       "hint": "想一想，你想到酸酸的東西時，嘴巴裡會怎麼樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「望梅止渴」這個成語是什麼意思？",
+       "q_py": "wàng méi zhǐ kě zhè ge chéng yǔ shì shén me yì sì",
+       "q_en": "What does the idiom 'looking at plums to quench thirst' mean?",
+       "sample": "意思是用想像來安慰自己，讓自己暫時好過一點。",
+       "praise": "你說明得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得曹操的方法好不好？為什麼？",
+       "q_py": "nǐ jué de cáo cāo de fāng fǎ hǎo bù hǎo wèi shén me",
+       "q_en": "Do you think Cao Cao's idea was a good one? Why?",
+       "sample": "我覺得很好，因為士兵有了力氣繼續走，後來真的找到水；可是他沒有說實話，所以只能偶爾用。",
+       "praise": "你有自己的想法，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "yNyFkhlx2sc",
+     "title": "聽聽成語故事 49【家徒四壁】",
+     "channel": "momokids 親子台",
+     "topic": "成語典故・司馬相如與卓文君",
+     "why": "透過西漢文人司馬相如的故事認識成語由來，帶入歷史人物，適合中高年級理解成語意思與用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「家徒四壁」這個成語，說的是哪一位文人的故事？",
+       "q_py": "jiā tú sì bì zhè ge chéng yǔ shuō de shì nǎ yí wèi wén rén de gù shì",
+       "q_en": "The idiom 'a home with only four walls' tells the story of which scholar?",
+       "keywords": [
+        "司馬相如",
+        "相如",
+        "司马相如"
+       ],
+       "answer": "是西漢的司馬相如。",
+       "hint": "他的姓是兩個字喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "卓文君跟著司馬相如回到家，看到家裡是什麼樣子？",
+       "q_py": "zhuó wén jūn gēn zhe sī mǎ xiàng rú huí dào jiā kàn dào jiā lǐ shì shén me yàng zi",
+       "q_en": "When Zhuo Wenjun went home with Sima Xiangru, what did his home look like?",
+       "keywords": [
+        "牆",
+        "墙",
+        "壁",
+        "什麼都沒有",
+        "空",
+        "窮",
+        "穷"
+       ],
+       "answer": "家裡空空的，只剩下四面牆壁，非常貧窮。",
+       "hint": "想想成語裡的「四壁」是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "司馬相如這麼窮，卓文君為什麼還願意跟著他？",
+       "q_py": "sī mǎ xiàng rú zhè me qióng zhuó wén jūn wèi shén me hái yuàn yì gēn zhe tā",
+       "q_en": "Sima Xiangru was so poor. Why was Zhuo Wenjun still willing to go with him?",
+       "keywords": [
+        "才華",
+        "才华",
+        "才",
+        "琴",
+        "欣賞",
+        "欣赏",
+        "喜歡",
+        "喜欢",
+        "愛",
+        "爱"
+       ],
+       "answer": "因為她欣賞司馬相如的才華，也喜歡他彈的琴。",
+       "hint": "她看重的是錢，還是這個人的本事？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「家徒四壁」是什麼意思？請用它說一個句子。",
+       "q_py": "jiā tú sì bì shì shén me yì sì qǐng yòng tā shuō yí ge jù zi",
+       "q_en": "What does 'a home with only four walls' mean? Please use it in a sentence.",
+       "sample": "意思是家裡非常窮，什麼都沒有。例如：他小時候家徒四壁，但還是努力讀書。",
+       "praise": "你會用成語造句了，真厲害！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得一個家要幸福，最重要的是錢，還是別的東西？為什麼？",
+       "q_py": "nǐ jué de yí ge jiā yào xìng fú zuì zhòng yào de shì qián hái shì bié de dōng xī wèi shén me",
+       "q_en": "Do you think money is the most important thing for a happy family, or something else? Why?",
+       "sample": "我覺得是互相關心和一起努力，因為司馬相如和卓文君雖然窮，還是一起開店過日子。",
+       "praise": "你想得很深入！"
+      }
+     ]
+    },
+    "m": {
+     "id": "q-qS2-TVOIM",
+     "title": "成語任務 14｜伯樂相馬",
+     "channel": "FCCSD 中華文化永續發展基金會",
+     "topic": "成語出處・識才與知遇",
+     "why": "從春秋時代伯樂識千里馬的典故，談到韓愈〈馬說〉的人才觀，適合中學生討論「人才與賞識者」的關係。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "伯樂最擅長的本領是什麼？",
+       "q_py": "bó lè zuì shàn cháng de běn lǐng shì shén me",
+       "q_en": "What was Bo Le's greatest skill?",
+       "keywords": [
+        "相馬",
+        "看馬",
+        "識馬",
+        "認馬",
+        "挑馬",
+        "辨別馬",
+        "马"
+       ],
+       "answer": "伯樂最會相馬，一看就知道哪匹是好馬。",
+       "hint": "成語的後兩個字就是答案！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "在典故裡，伯樂遇到的千里馬當時正在做什麼粗重的工作？",
+       "q_py": "zài diǎn gù lǐ bó lè yù dào de qiān lǐ mǎ dāng shí zhèng zài zuò shén me cū zhòng de gōng zuò",
+       "q_en": "In the original tale, what heavy work was the fine horse doing when Bo Le met it?",
+       "keywords": [
+        "鹽車",
+        "盐车",
+        "拉車",
+        "拉车",
+        "拉鹽",
+        "拉鹽巴"
+       ],
+       "answer": "牠正在拉一輛沉重的鹽車上山坡。",
+       "hint": "牠背後拖著很重的東西，裡面裝的是調味品。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "千里馬看見伯樂時，為什麼會仰頭長嘶？",
+       "q_py": "qiān lǐ mǎ kàn jiàn bó lè shí wèi shén me huì yǎng tóu cháng sī",
+       "q_en": "Why did the fine horse lift its head and neigh loudly when it saw Bo Le?",
+       "keywords": [
+        "懂",
+        "了解",
+        "瞭解",
+        "認出",
+        "賞識",
+        "赏识",
+        "知己",
+        "欣賞",
+        "知道"
+       ],
+       "answer": "因為牠終於遇到懂得牠、賞識牠的人，心裡很激動。",
+       "hint": "牠一直被當成普通的馬，終於有人看出牠的價值……"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "韓愈說「世有伯樂，然後有千里馬」，這句話想表達什麼觀點？",
+       "q_py": "hán yù shuō shì yǒu bó lè rán hòu yǒu qiān lǐ mǎ zhè jù huà xiǎng biǎo dá shén me guān diǎn",
+       "q_en": "Han Yu said, 'Only when there is a Bo Le can there be a thousand-li horse.' What view does this express?",
+       "sample": "人才需要被發現和重用才能發揮；如果沒有懂得賞識的人，再好的人才也會被埋沒。",
+       "praise": "你能說出作者的用意，很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你同意「先有伯樂，才有千里馬」嗎？千里馬能不能主動讓別人看見自己？",
+       "q_py": "nǐ tóng yì xiān yǒu bó lè cái yǒu qiān lǐ mǎ ma qiān lǐ mǎ néng bù néng zhǔ dòng ràng bié rén kàn jiàn zì jǐ",
+       "q_en": "Do you agree that 'Bo Le must come before the fine horse'? Can a fine horse take the initiative to get noticed?",
+       "sample": "部分同意。賞識的人很重要，但人才也可以主動爭取機會、展現能力，就像毛遂自薦一樣。",
+       "praise": "你能從兩方面思考，很有見地！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-17",
    "picks": {
@@ -4197,186 +4506,6 @@
        "q_en": "When using 河東獅吼 to describe someone, what should you be careful about? Why?",
        "sample": "要注意場合和對方的感受，因為這個成語帶有取笑的意思，用錯會讓人不舒服。",
        "praise": "你考慮到別人的感受，很成熟！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "picks": {
-    "k": {
-     "id": "p0ieGfG-6RY",
-     "title": "佳佳老師說故事 EP213《愛吹牛的青蛙》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・誠實不吹牛",
-     "why": "佳佳老師用溫柔的語氣講繪本故事，主題是「不要說大話」，適合幼兒園孩子學習誠實。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "故事裡愛吹牛的是什麼動物？",
-       "keywords": [
-        "青蛙",
-        "小青蛙",
-        "蛙"
-       ],
-       "answer": "愛吹牛的是一隻青蛙。",
-       "hint": "綠綠的，會呱呱叫、跳來跳去。"
-      },
-      {
-       "type": "fact",
-       "q": "「吹牛」是什麼意思？",
-       "keywords": [
-        "說大話",
-        "大話",
-        "騙人",
-        "說謊",
-        "誇張",
-        "亂說",
-        "不是真的"
-       ],
-       "answer": "吹牛就是說大話，把自己說得很厲害，但其實不是真的。",
-       "hint": "說的話比真的還要厲害很多。"
-      },
-      {
-       "type": "open",
-       "q": "如果你的朋友一直說大話，你會怎麼跟他說？",
-       "sample": "我會跟他說，說真話大家才會相信你。",
-       "praise": "你是誠實又會關心朋友的好孩子！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "staQfeVnM4U",
-     "title": "伊索寓言《烏鴉喝水》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・動腦解決問題",
-     "why": "經典伊索寓言動畫，故事簡單好懂，能讓低年級孩子學到遇到困難要動腦想辦法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "烏鴉口渴了，可是瓶子裡的水怎麼了？",
-       "keywords": [
-        "太少",
-        "很少",
-        "不多",
-        "太低",
-        "喝不到",
-        "搆不到",
-        "夠不到",
-        "碰不到"
-       ],
-       "answer": "瓶子裡的水太少、太低了，烏鴉的嘴巴喝不到。",
-       "hint": "水在瓶子的最下面。"
-      },
-      {
-       "type": "fact",
-       "q": "烏鴉把什麼東西放進瓶子裡？",
-       "keywords": [
-        "石頭",
-        "小石頭",
-        "石子",
-        "小石子",
-        "石块",
-        "石塊"
-       ],
-       "answer": "烏鴉把小石頭一顆一顆放進瓶子裡，水就變高了。",
-       "hint": "地上撿得到的，硬硬的東西。"
-      },
-      {
-       "type": "open",
-       "q": "你遇到困難時會怎麼想辦法？",
-       "sample": "我的球卡在樹上，我請爸爸幫忙用竹竿把它弄下來。",
-       "praise": "你也是會動腦的小聰明！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "YhqcqEzfhso",
-     "title": "聽聽成語故事 33【朝三暮四】",
-     "channel": "momokids 親子台",
-     "topic": "成語典故・莊子",
-     "why": "親子台姐姐用故事介紹「朝三暮四」的由來和意思，適合中高年級孩子認識成語典故。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「朝三暮四」的故事裡，養猴子的人給猴子吃什麼？",
-       "keywords": [
-        "橡子",
-        "橡實",
-        "栗子",
-        "果子",
-        "果實",
-        "堅果"
-       ],
-       "answer": "養猴子的人給猴子吃橡子（一種果實），早上三顆、晚上四顆，猴子不高興；改成早上四顆、晚上三顆，猴子就高興了。",
-       "hint": "一種小小的果實，猴子很愛吃。"
-      },
-      {
-       "type": "fact",
-       "q": "「朝三暮四」現在常用來形容什麼樣的人？",
-       "keywords": [
-        "變來變去",
-        "反覆",
-        "反復",
-        "三心二意",
-        "不專心",
-        "主意",
-        "常常改變",
-        "沒有定性",
-        "善變",
-        "不專一"
-       ],
-       "answer": "現在常用來形容人常常改變主意、反覆無常、不專一。",
-       "hint": "跟「一下這樣、一下那樣」有關。"
-      },
-      {
-       "type": "open",
-       "q": "總數一樣多，順序換一下猴子就高興了。你覺得猴子聰明嗎？為什麼？",
-       "sample": "我覺得不聰明，因為加起來都是七顆，根本沒有變多。",
-       "praise": "你會仔細想清楚，真厲害！"
-      }
-     ]
-    },
-    "m": {
-     "id": "RzNa5YSlidU",
-     "title": "成語任務 23｜東山再起",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・謝安",
-     "why": "成語任務系列以動畫解說「東山再起」與東晉謝安的故事，適合中學生認識成語出處和魏晉歷史人物。",
-     "quiz": [
-      {
-       "type": "fact",
-       "q": "「東山再起」這個成語跟東晉哪一位人物有關？",
-       "keywords": [
-        "謝安",
-        "谢安"
-       ],
-       "answer": "跟東晉的謝安有關。他曾在東山隱居，後來再出來做官，帶領東晉度過難關。",
-       "hint": "他姓謝，淝水之戰時是東晉的宰相。"
-      },
-      {
-       "type": "fact",
-       "q": "「東山再起」現在用來比喻什麼？",
-       "keywords": [
-        "失敗",
-        "重新",
-        "再次",
-        "恢復",
-        "捲土重來",
-        "卷土重来",
-        "重來",
-        "振作",
-        "重新開始"
-       ],
-       "answer": "比喻失敗或失勢後，重新振作、再度得到地位或成功。",
-       "hint": "跌倒以後又站起來。"
-      },
-      {
-       "type": "open",
-       "q": "你有沒有失敗過後又重新努力、最後做成的經驗？說說看。",
-       "sample": "我第一次參加演講比賽沒得獎，後來每天練習，第二年拿到第二名。",
-       "praise": "不怕失敗、重新出發，你就是自己的「東山再起」！"
       }
      ]
     }
