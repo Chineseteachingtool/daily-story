@@ -1,6 +1,309 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "days": [
+  {
+   "date": "2026-12-19",
+   "picks": {
+    "k": {
+     "id": "nfadm78_Akk",
+     "title": "佳佳老師說故事 EP79《年獸來了》",
+     "channel": "佳佳老師說故事",
+     "topic": "繪本・過年習俗",
+     "why": "用溫柔的語氣講年獸的民間故事，順便認識貼紅色春聯、放鞭炮等過年習俗，適合幼兒聽故事、說感受。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡那隻很可怕的怪獸叫什麼名字？",
+       "q_py": "gù shì lǐ nà zhī hěn kě pà de guài shòu jiào shén me míng zi",
+       "q_en": "What is the name of the scary monster in the story?",
+       "keywords": [
+        "年獸",
+        "年兽",
+        "年"
+       ],
+       "answer": "牠叫做年獸。",
+       "hint": "牠的名字和「過年」有關喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "年獸最怕什麼顏色？",
+       "q_py": "nián shòu zuì pà shén me yán sè",
+       "q_en": "What color is the Nian monster most afraid of?",
+       "keywords": [
+        "紅",
+        "红"
+       ],
+       "answer": "年獸最怕紅色。",
+       "hint": "就是春聯和紅包的顏色！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "大家為什麼要放鞭炮？",
+       "q_py": "dà jiā wèi shén me yào fàng biān pào",
+       "q_en": "Why did everyone set off firecrackers?",
+       "keywords": [
+        "趕走",
+        "赶走",
+        "嚇",
+        "吓",
+        "怕",
+        "跑"
+       ],
+       "answer": "因為年獸怕很大的聲音，放鞭炮可以把年獸嚇跑。",
+       "hint": "鞭炮的聲音很大，年獸聽到會怎麼樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "故事最後，大家過年的時候心情怎麼樣？",
+       "q_py": "gù shì zuì hòu dà jiā guò nián de shí hòu xīn qíng zěn me yàng",
+       "q_en": "At the end of the story, how did everyone feel during the New Year?",
+       "sample": "大家很開心，因為不用再怕年獸，可以一起熱熱鬧鬧過年。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你家過年的時候會做什麼？你最喜歡哪一件事？",
+       "q_py": "nǐ jiā guò nián de shí hòu huì zuò shén me nǐ zuì xǐ huān nǎ yí jiàn shì",
+       "q_en": "What does your family do at New Year? Which thing do you like best?",
+       "sample": "我們會貼春聯、吃年夜飯，我最喜歡拿紅包。",
+       "praise": "謝謝你分享你家的過年！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "Y4Xd8lrmRRU",
+     "title": "聽聽成語故事 44【守株待兔】",
+     "channel": "momokids 親子台",
+     "topic": "寓言成語・不勞而獲",
+     "why": "經典寓言《守株待兔》情節簡單、道理清楚，由親子台姐姐講解成語，適合低年級認識成語並思考努力的重要。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "有一天，農夫在田邊看到一隻兔子撞到了什麼？",
+       "q_py": "yǒu yì tiān nóng fū zài tián biān kàn dào yì zhī tù zi zhuàng dào le shén me",
+       "q_en": "One day, what did the farmer see a rabbit crash into next to his field?",
+       "keywords": [
+        "樹",
+        "树",
+        "樹樁",
+        "树桩",
+        "木頭",
+        "株"
+       ],
+       "answer": "兔子撞到了一根樹樁。",
+       "hint": "成語裡的「株」就是它！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "撿到兔子以後，農夫每天都做什麼？",
+       "q_py": "jiǎn dào tù zi yǐ hòu nóng fū měi tiān dōu zuò shén me",
+       "q_en": "After he picked up the rabbit, what did the farmer do every day?",
+       "keywords": [
+        "等",
+        "守",
+        "坐"
+       ],
+       "answer": "他每天坐在樹樁旁邊，等兔子再撞上來。",
+       "hint": "成語裡的「待」是什麼意思？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "最後農夫的田為什麼長滿了雜草？",
+       "q_py": "zuì hòu nóng fū de tián wèi shén me zhǎng mǎn le zá cǎo",
+       "q_en": "Why was the farmer's field full of weeds in the end?",
+       "keywords": [
+        "不種",
+        "不种",
+        "沒有種",
+        "没有种",
+        "不工作",
+        "偷懶",
+        "偷懒",
+        "只等",
+        "不做"
+       ],
+       "answer": "因為他只等兔子，不再下田工作，田就荒掉了。",
+       "hint": "他每天都在等，有沒有照顧他的田？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「守株待兔」告訴我們什麼道理？",
+       "q_py": "shǒu zhū dài tù gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does the idiom 'waiting by a tree stump for a rabbit' teach us?",
+       "sample": "不能只等好運氣，要靠自己努力才會有收穫。",
+       "praise": "你懂這個成語了！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是農夫的好朋友，你會跟他說什麼？",
+       "q_py": "rú guǒ nǐ shì nóng fū de hǎo péng yǒu nǐ huì gēn tā shuō shén me",
+       "q_en": "If you were the farmer's good friend, what would you tell him?",
+       "sample": "我會跟他說：兔子不會天天來，快回去種田吧！",
+       "praise": "你是一個會幫助朋友的人！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "sNDLqr0lr20",
+     "title": "紙上談兵【成語故事系列】",
+     "channel": "學習吧LearnMode",
+     "topic": "成語典故・趙括與長平之戰",
+     "why": "學習吧「成語練功坊」為國小國語課製作的成語動畫，透過戰國時代趙括的故事，讓中高年級理解成語由來與「實際經驗」的重要。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「紙上談兵」說的是戰國時代哪一個人的故事？",
+       "q_py": "zhǐ shàng tán bīng shuō de shì zhàn guó shí dài nǎ yí ge rén de gù shì",
+       "q_en": "The idiom 'discussing war on paper' tells the story of which person from the Warring States period?",
+       "keywords": [
+        "趙括",
+        "赵括",
+        "括"
+       ],
+       "answer": "是趙國將軍的兒子趙括。",
+       "hint": "他是趙國人，名字只有兩個字。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "趙王後來讓趙括代替了哪一位老將軍？",
+       "q_py": "zhào wáng hòu lái ràng zhào kuò dài tì le nǎ yí wèi lǎo jiāng jūn",
+       "q_en": "Which old general did the King of Zhao later replace with Zhao Kuo?",
+       "keywords": [
+        "廉頗",
+        "廉颇"
+       ],
+       "answer": "趙括代替了老將軍廉頗。",
+       "hint": "這位老將軍一直守著不出戰。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "趙括讀了很多兵書，為什麼還是打了敗仗？",
+       "q_py": "zhào kuò dú le hěn duō bīng shū wèi shén me hái shì dǎ le bài zhàng",
+       "q_en": "Zhao Kuo read many books on war. Why did he still lose the battle?",
+       "keywords": [
+        "經驗",
+        "经验",
+        "驕傲",
+        "骄傲",
+        "輕敵",
+        "轻敌",
+        "不會變通",
+        "只會說",
+        "只会说",
+        "衝動",
+        "冲动"
+       ],
+       "answer": "因為他只會讀書、說道理，沒有真正打仗的經驗，又太驕傲輕敵。",
+       "hint": "會說和會做，一樣嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「紙上談兵」是什麼意思？請用它說一個句子。",
+       "q_py": "zhǐ shàng tán bīng shì shén me yì sì qǐng yòng tā shuō yí ge jù zi",
+       "q_en": "What does 'discussing war on paper' mean? Please use it in a sentence.",
+       "sample": "意思是只會空談理論，不能解決實際問題。例如：他把游泳的方法背得很熟，卻從來不下水，只是紙上談兵。",
+       "praise": "你會用成語造句了，真厲害！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得讀書學到的知識和實際練習，哪一個比較重要？為什麼？",
+       "q_py": "nǐ jué de dú shū xué dào de zhī shì hé shí jì liàn xí nǎ yí ge bǐ jiào zhòng yào wèi shén me",
+       "q_en": "Which do you think is more important: knowledge from books or real practice? Why?",
+       "sample": "兩個都重要。讀書讓我們知道方法，但要多練習才會真的會，像趙括就是只讀書不練習才失敗。",
+       "praise": "你的想法很有條理！"
+      }
+     ]
+    },
+    "m": {
+     "id": "P4iFK5tZCRg",
+     "title": "負荊請罪【成語故事系列】",
+     "channel": "學習吧LearnMode",
+     "topic": "成語出處・《史記》廉頗與藺相如",
+     "why": "故事出自《史記・廉頗藺相如列傳》，可以帶中學生討論「以國家為重」與勇於認錯，並延伸認識原典與人物性格。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「負荊請罪」的故事裡，是誰背著荊條去道歉？",
+       "q_py": "fù jīng qǐng zuì de gù shì lǐ shì shéi bēi zhe jīng tiáo qù dào qiàn",
+       "q_en": "In the story behind 'carrying thorns to ask for punishment', who carried thorny sticks to apologize?",
+       "keywords": [
+        "廉頗",
+        "廉颇"
+       ],
+       "answer": "是趙國大將軍廉頗。",
+       "hint": "他是一位很會打仗的老將軍。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "廉頗去向誰請罪？",
+       "q_py": "lián pō qù xiàng shéi qǐng zuì",
+       "q_en": "To whom did Lian Po go to ask for forgiveness?",
+       "keywords": [
+        "藺相如",
+        "蔺相如",
+        "相如"
+       ],
+       "answer": "他去向藺相如請罪。",
+       "hint": "這個人曾經「完璧歸趙」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "藺相如為什麼一直避開廉頗，不和他爭吵？",
+       "q_py": "lìn xiàng rú wèi shén me yì zhí bì kāi lián pō bù hé tā zhēng chǎo",
+       "q_en": "Why did Lin Xiangru keep avoiding Lian Po instead of arguing with him?",
+       "keywords": [
+        "國家",
+        "国家",
+        "趙國",
+        "赵国",
+        "秦",
+        "團結",
+        "团结",
+        "不和"
+       ],
+       "answer": "因為他以國家為重，怕兩人不和會讓秦國有機會攻打趙國。",
+       "hint": "如果趙國的兩個重要大臣吵架，誰最高興？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "廉頗從看不起藺相如到負荊請罪，他的想法有什麼轉變？",
+       "q_py": "lián pō cóng kàn bù qǐ lìn xiàng rú dào fù jīng qǐng zuì tā de xiǎng fǎ yǒu shén me zhuǎn biàn",
+       "q_en": "Lian Po went from looking down on Lin Xiangru to carrying thorns to apologize. How did his thinking change?",
+       "sample": "一開始他覺得自己戰功大，藺相如只靠一張嘴；後來明白藺相如是為了國家才忍讓，於是知道自己錯了，願意放下面子認錯。",
+       "praise": "你把人物的轉變說得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你比較欣賞廉頗還是藺相如？請說出你的理由。",
+       "q_py": "nǐ bǐ jiào xīn shǎng lián pō hái shì lìn xiàng rú qǐng shuō chū nǐ de lǐ yóu",
+       "q_en": "Do you admire Lian Po or Lin Xiangru more? Please give your reasons.",
+       "sample": "我比較欣賞廉頗，因為身為大將軍還能公開認錯，很不容易；藺相如的忍讓也很了不起，兩人一起才有「將相和」。",
+       "praise": "你能提出理由支持自己的看法，很棒！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-18",
    "picks": {
@@ -4173,339 +4476,6 @@
        "q_en": "Some say 'showing off before an expert' can also be a brave way to learn from masters. Do you agree? Why?",
        "sample": "部分同意。如果是虛心請教、願意被指正，就是學習；如果只是想炫耀，就是不自量力。",
        "praise": "你的觀點很有深度！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "picks": {
-    "k": {
-     "id": "qiFIbzZsASI",
-     "title": "佳佳老師說故事 EP219《獅子與老鼠》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・互相幫忙",
-     "why": "佳佳老師用溫柔的語氣講經典繪本故事，告訴孩子「小小的人也能幫上大忙」，適合幼兒園孩子聽。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡有哪兩種動物？",
-       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
-       "q_en": "Which two animals are in the story?",
-       "keywords": [
-        "獅子",
-        "老鼠",
-        "狮子"
-       ],
-       "answer": "故事裡有一隻獅子和一隻小老鼠。",
-       "hint": "一隻很大，一隻很小喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "獅子被網子困住時，是誰救了牠？",
-       "q_py": "shī zi bèi wǎng zi kùn zhù shí shì shéi jiù le tā",
-       "q_en": "When the lion was caught in the net, who saved it?",
-       "keywords": [
-        "老鼠",
-        "小老鼠"
-       ],
-       "answer": "是小老鼠救了獅子。",
-       "hint": "就是那隻小小的動物！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "獅子一開始為什麼覺得小老鼠幫不了牠？",
-       "q_py": "shī zi yì kāi shǐ wèi shén me jué de xiǎo lǎo shǔ bāng bù liǎo tā",
-       "q_en": "At first, why did the lion think the little mouse could not help it?",
-       "keywords": [
-        "小",
-        "太小",
-        "很小",
-        "力氣",
-        "沒力"
-       ],
-       "answer": "因為小老鼠長得很小，獅子覺得牠沒有力氣幫忙。",
-       "hint": "比一比獅子和老鼠，誰比較大？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story teach us?",
-       "sample": "小小的人也能幫上大忙，不要看不起別人。",
-       "praise": "你說出了故事的道理，好棒！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你喜歡故事裡的哪一個角色？為什麼？",
-       "q_py": "nǐ xǐ huān gù shì lǐ de nǎ yí ge jiǎo sè wèi shén me",
-       "q_en": "Which character in the story do you like? Why?",
-       "sample": "我喜歡小老鼠，因為牠很勇敢，還會幫助朋友。",
-       "praise": "你的理由說得很清楚！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "ihjPdZJu-jg",
-     "title": "伊索寓言《孤孤單單的小蝙蝠》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・誠實與朋友",
-     "why": "經典伊索寓言動畫，故事短又好懂，讓低年級孩子想一想：一下說東、一下說西，會失去朋友。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "這個故事的主角是什麼動物？",
-       "q_py": "zhè ge gù shì de zhǔ jiǎo shì shén me dòng wù",
-       "q_en": "What animal is the main character of this story?",
-       "keywords": [
-        "蝙蝠"
-       ],
-       "answer": "主角是一隻小蝙蝠。",
-       "hint": "牠白天睡覺，晚上才出來飛。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "小蝙蝠一下說自己是鳥，一下又說自己是什麼？",
-       "q_py": "xiǎo biān fú yí xià shuō zì jǐ shì niǎo yí xià yòu shuō zì jǐ shì shén me",
-       "q_en": "The little bat sometimes said it was a bird. What else did it say it was?",
-       "keywords": [
-        "野獸",
-        "走獸",
-        "獸",
-        "老鼠",
-        "野兽"
-       ],
-       "answer": "牠一下又說自己是野獸，因為牠有牙齒、身上有毛。",
-       "hint": "牠說自己和獅子、老虎是同一邊的。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "小蝙蝠為什麼一下說東、一下說西？",
-       "q_py": "xiǎo biān fú wèi shén me yí xià shuō dōng yí xià shuō xī",
-       "q_en": "Why did the little bat keep changing what it said?",
-       "keywords": [
-        "贏",
-        "勝",
-        "厲害",
-        "強",
-        "好處",
-        "安全",
-        "保護自己"
-       ],
-       "answer": "因為牠想站在會贏的那一邊，保護自己。",
-       "hint": "想一想，牠想站在哪一邊？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "小蝙蝠最後為什麼孤孤單單、沒有朋友？",
-       "q_py": "xiǎo biān fú zuì hòu wèi shén me gū gū dān dān méi yǒu péng yǒu",
-       "q_en": "In the end, why was the little bat all alone with no friends?",
-       "keywords": [
-        "不誠實",
-        "說謊",
-        "騙",
-        "不相信",
-        "不信任",
-        "不喜歡",
-        "兩邊"
-       ],
-       "answer": "因為牠不誠實，鳥和野獸都不相信牠，也不要和牠做朋友。",
-       "hint": "大家發現牠說的話是真的嗎？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得小蝙蝠的做法聰明嗎？為什麼？",
-       "q_py": "nǐ jué de xiǎo biān fú de zuò fǎ cōng míng ma wèi shén me",
-       "q_en": "Do you think what the little bat did was smart? Why?",
-       "sample": "不聰明，因為說謊會失去別人的信任，最後沒有朋友。",
-       "praise": "你有自己的看法，很好！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "SH5XRjgkLk8",
-     "title": "聽聽成語故事 31【望塵莫及】",
-     "channel": "momokids 親子台",
-     "topic": "成語典故・望塵莫及",
-     "why": "哥哥姐姐用說故事的方式介紹成語的由來和意思，適合中高年級孩子累積成語、學會用在句子裡。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「望塵莫及」的「塵」是指什麼？",
-       "q_py": "wàng chén mò jí de chén shì zhǐ shén me",
-       "q_en": "In the idiom 望塵莫及, what does 塵 refer to?",
-       "keywords": [
-        "灰塵",
-        "塵土",
-        "沙土",
-        "煙塵",
-        "土",
-        "灰"
-       ],
-       "answer": "「塵」是車馬跑過時揚起的灰塵。",
-       "hint": "車子或馬跑得很快時，地上會飛起什麼？"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「望塵莫及」的「莫及」是什麼意思？",
-       "q_py": "wàng chén mò jí de mò jí shì shén me yì si",
-       "q_en": "In 望塵莫及, what does 莫及 mean?",
-       "keywords": [
-        "追不上",
-        "趕不上",
-        "來不及",
-        "比不上",
-        "跟不上",
-        "不及"
-       ],
-       "answer": "「莫及」就是追不上、趕不上。",
-       "hint": "「莫」是「不」的意思。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼只看得到前面的灰塵，就表示追不上？",
-       "q_py": "wèi shén me zhǐ kàn de dào qián miàn de huī chén jiù biǎo shì zhuī bú shàng",
-       "q_en": "Why does seeing only the dust ahead mean you cannot catch up?",
-       "keywords": [
-        "太遠",
-        "很遠",
-        "太快",
-        "很快",
-        "跑遠",
-        "跑得快",
-        "看不到"
-       ],
-       "answer": "因為前面的人跑得太快、太遠了，只剩下揚起的灰塵。",
-       "hint": "如果人還在身邊，你看到的會是灰塵嗎？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「望塵莫及」現在多用來形容什麼？",
-       "q_py": "wàng chén mò jí xiàn zài duō yòng lái xíng róng shén me",
-       "q_en": "What is 望塵莫及 mostly used to describe today?",
-       "keywords": [
-        "比不上",
-        "差很多",
-        "遠遠",
-        "落後",
-        "趕不上",
-        "追不上",
-        "差距",
-        "差太多"
-       ],
-       "answer": "形容遠遠落後、差距很大，怎麼追也追不上。",
-       "hint": "想想看，它在說兩個人之間差多少？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "有沒有哪個人的本領讓你覺得「望塵莫及」？你想怎麼努力追上他？",
-       "q_py": "yǒu méi yǒu nǎ ge rén de běn lǐng ràng nǐ jué de wàng chén mò jí nǐ xiǎng zěn me nǔ lì zhuī shàng tā",
-       "q_en": "Is there someone whose skill makes you feel 望塵莫及? How will you work to catch up?",
-       "sample": "我的同學跑步很快，讓我望塵莫及。我想每天早上練習跑步。",
-       "praise": "你會用成語說自己的經驗了！"
-      }
-     ]
-    },
-    "m": {
-     "id": "ckccGUl3m0c",
-     "title": "成語任務 11｜河東獅吼",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・河東獅吼",
-     "why": "以動畫帶出成語背後的宋代文人故事，和蘇東坡的詩句連結，適合國中生認識成語出處與古人的幽默。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「河東獅吼」和宋代哪一位大文學家寫的詩有關？",
-       "q_py": "hé dōng shī hǒu hé sòng dài nǎ yí wèi dà wén xué jiā xiě de shī yǒu guān",
-       "q_en": "Which great Song-dynasty writer's poem is the idiom 河東獅吼 connected to?",
-       "keywords": [
-        "蘇東坡",
-        "蘇軾",
-        "东坡",
-        "苏轼",
-        "苏东坡",
-        "東坡"
-       ],
-       "answer": "和蘇東坡（蘇軾）寫的詩有關。",
-       "hint": "他也寫過〈水調歌頭〉，號「東坡居士」。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "蘇東坡的詩是在開哪一位朋友的玩笑？",
-       "q_py": "sū dōng pō de shī shì zài kāi nǎ yí wèi péng yǒu de wán xiào",
-       "q_en": "In his poem, which friend was Su Dongpo joking about?",
-       "keywords": [
-        "陳季常",
-        "陳慥",
-        "季常",
-        "陈季常",
-        "陈慥"
-       ],
-       "answer": "蘇東坡開的是好朋友陳季常（陳慥）的玩笑。",
-       "hint": "這位朋友姓陳。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "詩裡的「獅子吼」其實是在說誰的聲音？",
-       "q_py": "shī lǐ de shī zi hǒu qí shí shì zài shuō shéi de shēng yīn",
-       "q_en": "In the poem, whose voice does “the lion’s roar” really refer to?",
-       "keywords": [
-        "太太",
-        "妻子",
-        "老婆",
-        "夫人",
-        "柳氏",
-        "柳"
-       ],
-       "answer": "說的是陳季常的太太柳氏大聲罵人的聲音。",
-       "hint": "想一想，陳季常在家裡最怕誰？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「河東獅吼」現在用來形容什麼樣的人？",
-       "q_py": "hé dōng shī hǒu xiàn zài yòng lái xíng róng shén me yàng de rén",
-       "q_en": "What kind of person is 河東獅吼 used to describe today?",
-       "keywords": [
-        "兇",
-        "凶",
-        "悍",
-        "罵",
-        "太太",
-        "妻子",
-        "老婆",
-        "怕"
-       ],
-       "answer": "形容兇悍、愛大聲罵人的妻子，也用來說怕太太的丈夫。",
-       "hint": "想一想詩裡那個大聲的人是誰。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得用「河東獅吼」形容別人時，要注意什麼？為什麼？",
-       "q_py": "nǐ jué de yòng hé dōng shī hǒu xíng róng bié rén shí yào zhù yì shén me wèi shén me",
-       "q_en": "When using 河東獅吼 to describe someone, what should you be careful about? Why?",
-       "sample": "要注意場合和對方的感受，因為這個成語帶有取笑的意思，用錯會讓人不舒服。",
-       "praise": "你考慮到別人的感受，很成熟！"
       }
      ]
     }
