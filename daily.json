@@ -1,6 +1,301 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "days": [
+  {
+   "date": "2026-12-20",
+   "picks": {
+    "k": {
+     "id": "VSnHVz-zg0c",
+     "title": "佳佳老師說故事 EP218《羨慕孔雀的烏鴉》",
+     "channel": "佳佳老師說故事",
+     "topic": "寓言・做自己",
+     "why": "改編自伊索寓言，佳佳老師用溫柔的語氣講烏鴉想變成孔雀的故事，帶幼兒認識「做真正的自己」。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的烏鴉羨慕哪一種鳥？",
+       "q_py": "gù shì lǐ de wū yā xiàn mù nǎ yì zhǒng niǎo",
+       "q_en": "Which kind of bird did the crow in the story envy?",
+       "keywords": [
+        "孔雀"
+       ],
+       "answer": "烏鴉羨慕孔雀。",
+       "hint": "牠有很漂亮的長尾巴喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "烏鴉把什麼插在自己身上？",
+       "q_py": "wū yā bǎ shén me chā zài zì jǐ shēn shàng",
+       "q_en": "What did the crow stick onto its own body?",
+       "keywords": [
+        "羽毛",
+        "孔雀毛",
+        "毛"
+       ],
+       "answer": "牠把孔雀的羽毛插在自己身上。",
+       "hint": "孔雀身上漂亮的東西是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "烏鴉為什麼要把自己打扮成孔雀？",
+       "q_py": "wū yā wèi shén me yào bǎ zì jǐ dǎ bàn chéng kǒng què",
+       "q_en": "Why did the crow dress itself up as a peacock?",
+       "keywords": [
+        "漂亮",
+        "美",
+        "好看",
+        "羨慕",
+        "羡慕",
+        "喜歡",
+        "喜欢",
+        "一樣",
+        "一样"
+       ],
+       "answer": "因為牠覺得孔雀很漂亮，想變得和孔雀一樣美。",
+       "hint": "牠覺得孔雀看起來怎麼樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me",
+       "q_en": "What is this story trying to tell us?",
+       "sample": "要做真正的自己，不要假裝成別人。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是烏鴉，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ shì wū yā nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you were the crow, what would you do? Why?",
+       "sample": "我會當一隻快樂的烏鴉，因為烏鴉也有自己的好。",
+       "praise": "你有自己的想法，很棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "jO3cFGUwwYM",
+     "title": "聽聽成語故事 39【五十步笑百步】",
+     "channel": "momokids 親子台",
+     "topic": "成語・不要只看別人的錯",
+     "why": "momo 親子台的成語節目，用故事說明「五十步笑百步」，適合低年級學習成語並反省自己。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「五十步笑百步」裡，跑了五十步的人笑跑了多少步的人？",
+       "q_py": "wǔ shí bù xiào bǎi bù lǐ pǎo le wǔ shí bù de rén xiào pǎo le duō shǎo bù de rén",
+       "q_en": "In 'fifty steps laughing at a hundred steps', the person who ran fifty steps laughed at the person who ran how many steps?",
+       "keywords": [
+        "一百",
+        "百",
+        "100"
+       ],
+       "answer": "他笑跑了一百步的人。",
+       "hint": "看看成語的最後兩個字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「五十步笑百步」這個比喻是誰說的？",
+       "q_py": "wǔ shí bù xiào bǎi bù zhè ge bǐ yù shì shéi shuō de",
+       "q_en": "Who first used the comparison 'fifty steps laughing at a hundred steps'?",
+       "keywords": [
+        "孟子"
+       ],
+       "answer": "是孟子說的。",
+       "hint": "他是很有名的古代思想家，名字有個「子」字。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "跑五十步和跑一百步的人，其實有什麼一樣的地方？",
+       "q_py": "pǎo wǔ shí bù hé pǎo yì bǎi bù de rén qí shí yǒu shén me yí yàng de dì fāng",
+       "q_en": "What do the person who ran fifty steps and the person who ran a hundred steps actually have in common?",
+       "keywords": [
+        "逃",
+        "都",
+        "一樣",
+        "一样",
+        "害怕",
+        "怕"
+       ],
+       "answer": "他們都逃跑了，一樣都做錯了。",
+       "hint": "他們兩個都做了什麼事？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「五十步笑百步」是什麼意思？",
+       "q_py": "wǔ shí bù xiào bǎi bù shì shén me yì si",
+       "q_en": "What does 'fifty steps laughing at a hundred steps' mean?",
+       "sample": "自己也有一樣的缺點，只是比較輕一點，卻去笑別人。",
+       "praise": "你懂成語的意思了！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得笑別人之前，應該先想想什麼？",
+       "q_py": "nǐ jué de xiào bié rén zhī qián yīng gāi xiān xiǎng xiǎng shén me",
+       "q_en": "Before laughing at others, what do you think you should think about first?",
+       "sample": "應該先想想自己有沒有犯一樣的錯。",
+       "praise": "你很會反省自己！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "BNDz9oIbSTE",
+     "title": "「看動畫．學歷史」第十六集：唐太宗（普通話）",
+     "channel": "香港教育大學",
+     "topic": "歷史人物・唐太宗與納諫",
+     "why": "香港教育大學製作的普通話歷史動畫，介紹唐太宗李世民虛心聽取意見、開創盛世，適合高年級認識歷史人物。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "唐太宗的名字叫什麼？",
+       "q_py": "táng tài zōng de míng zi jiào shén me",
+       "q_en": "What was Emperor Taizong of Tang's personal name?",
+       "keywords": [
+        "李世民",
+        "世民"
+       ],
+       "answer": "唐太宗叫李世民。",
+       "hint": "他姓李喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "唐太宗治理國家的那段好時期，叫做什麼？",
+       "q_py": "táng tài zōng zhì lǐ guó jiā de nà duàn hǎo shí qí jiào zuò shén me",
+       "q_en": "What is the good period when Emperor Taizong ruled the country called?",
+       "keywords": [
+        "貞觀",
+        "贞观"
+       ],
+       "answer": "叫做「貞觀之治」。",
+       "hint": "這個名稱是他的年號，最後兩個字是「之治」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "魏徵常常指出唐太宗的錯誤，唐太宗為什麼還要重用他？",
+       "q_py": "wèi zhēng cháng cháng zhǐ chū táng tài zōng de cuò wù táng tài zōng wèi shén me hái yào zhòng yòng tā",
+       "q_en": "Wei Zheng often pointed out Emperor Taizong's mistakes. Why did the emperor still give him an important position?",
+       "keywords": [
+        "改正",
+        "改過",
+        "改过",
+        "發現",
+        "发现",
+        "更好",
+        "鏡子",
+        "镜子",
+        "幫助",
+        "帮助",
+        "國家",
+        "国家"
+       ],
+       "answer": "因為魏徵的話能幫他發現並改正錯誤，把國家治理得更好。",
+       "hint": "聽到別人說自己的錯，有什麼好處？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "唐太宗說「以人為鏡，可以明得失」，這句話是什麼意思？",
+       "q_py": "táng tài zōng shuō yǐ rén wéi jìng kě yǐ míng dé shī zhè jù huà shì shén me yì si",
+       "q_en": "Emperor Taizong said, 'Using people as a mirror, one can see one's gains and losses.' What does this mean?",
+       "sample": "把別人當作鏡子，聽聽別人的意見，就能知道自己哪裡做得好、哪裡做得不好。",
+       "praise": "你解釋得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得一個好的領袖需要具備什麼特點？請用唐太宗的例子說明。",
+       "q_py": "nǐ jué de yí ge hǎo de lǐng xiù xū yào jù bèi shén me tè diǎn qǐng yòng táng tài zōng de lì zi shuō míng",
+       "q_en": "What qualities do you think a good leader needs? Use Emperor Taizong as an example.",
+       "sample": "好的領袖要願意聽不同的意見。唐太宗肯接受魏徵的批評，所以能改正錯誤，讓國家強盛。",
+       "praise": "你的看法有理有據！"
+      }
+     ]
+    },
+    "m": {
+     "id": "E7ydvZ9WI0k",
+     "title": "杯水車薪【成語故事系列】",
+     "channel": "學習吧LearnMode",
+     "topic": "成語出處・《孟子》杯水車薪",
+     "why": "成語出自《孟子・告子上》，可以帶中學生從比喻理解孟子的論點，並討論「力量太小、無濟於事」時該如何累積改變。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「杯水車薪」這個成語出自哪一本書？",
+       "q_py": "bēi shuǐ chē xīn zhè ge chéng yǔ chū zì nǎ yì běn shū",
+       "q_en": "Which book does the idiom 'a cup of water on a cartload of burning firewood' come from?",
+       "keywords": [
+        "孟子"
+       ],
+       "answer": "出自《孟子》。",
+       "hint": "這本書是一位儒家思想家和弟子的言論。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡，那個人想用一杯水撲滅什麼？",
+       "q_py": "gù shì lǐ nà ge rén xiǎng yòng yì bēi shuǐ pū miè shén me",
+       "q_en": "In the story, what did the person try to put out with a cup of water?",
+       "keywords": [
+        "車",
+        "柴",
+        "薪",
+        "火"
+       ],
+       "answer": "他想撲滅一整車燃燒的柴火。",
+       "hint": "看看成語的後兩個字「車薪」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "一杯水為什麼救不了這場火？",
+       "q_py": "yì bēi shuǐ wèi shén me jiù bù liǎo zhè chǎng huǒ",
+       "q_en": "Why couldn't a cup of water put out this fire?",
+       "keywords": [
+        "太少",
+        "少",
+        "太大",
+        "不夠",
+        "不够",
+        "差太多"
+       ],
+       "answer": "因為水太少、火太大，力量差太多了。",
+       "hint": "比一比一杯水和一車柴火的大小。"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "孟子用這個比喻，想說明什麼道理？",
+       "q_py": "mèng zǐ yòng zhè ge bǐ yù xiǎng shuō míng shén me dào lǐ",
+       "q_en": "What point was Mencius making with this comparison?",
+       "sample": "孟子說，行仁的力量太小就像用一杯水救一車柴火，沒成功就說水不能勝火是不對的；說明力量太小解決不了大問題，要持續累積。",
+       "praise": "你掌握了作者的用意！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "請舉一個生活中「杯水車薪」的例子，並說說可以怎麼改善。",
+       "q_py": "qǐng jǔ yí ge shēng huó zhōng bēi shuǐ chē xīn de lì zi bìng shuō shuō kě yǐ zěn me gǎi shàn",
+       "q_en": "Give an example of 'a cup of water on a cartload of burning firewood' from daily life, and say how it could be improved.",
+       "sample": "考試前一天才讀一小時書，對整本課本來說只是杯水車薪；應該每天固定複習，慢慢累積。",
+       "praise": "你能把成語連結到生活，很棒！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-19",
    "picks": {
@@ -4154,328 +4449,6 @@
        "q_en": "What are examples of \"waiting by the stump for a rabbit\" in daily life? How should they change?",
        "sample": "考試只靠猜題，猜中一次就不再讀書；應該扎實準備，不能靠運氣。",
        "praise": "你能把成語連結到生活，很有見地！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "picks": {
-    "k": {
-     "id": "WjS8Ni_b8_w",
-     "title": "佳佳老師說故事 EP194《稻草富翁》",
-     "channel": "佳佳老師說故事",
-     "topic": "民間故事・善良與分享",
-     "why": "佳佳老師溫柔慢慢說，一根小稻草換來大幸福，讓小朋友體會幫助別人的快樂。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事一開始，主角手上只有什麼東西？",
-       "q_py": "gù shì yì kāi shǐ zhǔ jiǎo shǒu shàng zhǐ yǒu shén me dōng xi",
-       "q_en": "At the start of the story, what was the only thing the main character had in his hand?",
-       "keywords": [
-        "稻草",
-        "草"
-       ],
-       "answer": "他手上只有一根稻草。",
-       "hint": "看看故事的名字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事最後，主角變成了什麼樣的人？",
-       "q_py": "gù shì zuì hòu zhǔ jiǎo biàn chéng le shén me yàng de rén",
-       "q_en": "At the end of the story, what kind of person did the main character become?",
-       "keywords": [
-        "富翁",
-        "有錢",
-        "富有",
-        "財主",
-        "富人",
-        "有钱"
-       ],
-       "answer": "他變成了有錢的富翁。",
-       "hint": "故事名字的最後兩個字。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "主角為什麼願意把自己的東西換給別人？",
-       "q_py": "zhǔ jiǎo wèi shén me yuàn yì bǎ zì jǐ de dōng xi huàn gěi bié rén",
-       "q_en": "Why was the main character willing to trade his things to other people?",
-       "keywords": [
-        "幫助",
-        "幫忙",
-        "需要",
-        "善良",
-        "好心",
-        "可憐",
-        "帮助",
-        "帮忙"
-       ],
-       "answer": "因為他很善良，看到別人需要幫忙，就願意分享。",
-       "hint": "別人遇到困難時，他心裡怎麼想？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story want to teach us?",
-       "sample": "要做一個善良的人，願意幫助別人，好運也會來到身邊。",
-       "praise": "說得真好，你聽懂故事了！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你願意把自己喜歡的東西送給需要的人嗎？為什麼？",
-       "q_py": "nǐ yuàn yì bǎ zì jǐ xǐ huān de dōng xi sòng gěi xū yào de rén ma wèi shén me",
-       "q_en": "Would you give something you like to someone who needs it? Why?",
-       "sample": "我願意，因為看到別人開心，我也會很開心。",
-       "praise": "你有自己的想法，很好！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "5o-x99avmeE",
-     "title": "伊索寓言《替貓戴上鈴鐺》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・說到做到",
-     "why": "經典伊索寓言動畫，老鼠開會想辦法的情節有趣好懂，讓低年級孩子明白「說起來容易、做起來難」。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "小老鼠們最害怕什麼動物？",
-       "q_py": "xiǎo lǎo shǔ men zuì hài pà shén me dòng wù",
-       "q_en": "What animal were the little mice most afraid of?",
-       "keywords": [
-        "貓",
-        "猫"
-       ],
-       "answer": "牠們最怕貓。",
-       "hint": "牠會喵喵叫。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "老鼠們想出什麼辦法對付貓？",
-       "q_py": "lǎo shǔ men xiǎng chū shén me bàn fǎ duì fù māo",
-       "q_en": "What idea did the mice come up with to deal with the cat?",
-       "keywords": [
-        "鈴鐺",
-        "鈴",
-        "铃铛",
-        "铃"
-       ],
-       "answer": "牠們想在貓的身上戴一個鈴鐺。",
-       "hint": "一種會叮叮噹噹響的東西。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼要在貓的脖子上掛鈴鐺？",
-       "q_py": "wèi shén me yào zài māo de bó zi shàng guà líng dāng",
-       "q_en": "Why did they want to hang a bell on the cat's neck?",
-       "keywords": [
-        "聲音",
-        "聽到",
-        "聽見",
-        "響",
-        "逃",
-        "跑",
-        "躲",
-        "知道",
-        "听到"
-       ],
-       "answer": "這樣貓一走過來，鈴鐺就會響，老鼠聽到了就能趕快逃走。",
-       "hint": "鈴鐺動一動，會發出什麼？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "最後為什麼沒有老鼠去替貓戴上鈴鐺？",
-       "q_py": "zuì hòu wèi shén me méi yǒu lǎo shǔ qù tì māo dài shàng líng dāng",
-       "q_en": "In the end, why did no mouse go and put the bell on the cat?",
-       "keywords": [
-        "怕",
-        "不敢",
-        "危險",
-        "吃掉",
-        "危险"
-       ],
-       "answer": "因為大家都怕被貓吃掉，這個辦法說起來容易，做起來很難。",
-       "hint": "靠近貓，會發生什麼事？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得這個辦法好不好？如果你是小老鼠，你會怎麼做？",
-       "q_py": "nǐ jué de zhè ge bàn fǎ hǎo bù hǎo rú guǒ nǐ shì xiǎo lǎo shǔ nǐ huì zěn me zuò",
-       "q_en": "Do you think this idea is good? If you were a little mouse, what would you do?",
-       "sample": "辦法聽起來很好，可是沒人做得到。我會想一個大家真的做得到的辦法，例如把洞口做小一點。",
-       "praise": "你有自己的想法，很好！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "Jb4tJYXsW1Q",
-     "title": "「看動畫．學歷史」第五集：杜甫（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・詩聖杜甫",
-     "why": "香港教育大學製作的普通話歷史動畫，認識唐代詩人杜甫關心百姓的一生，適合高年級延伸讀唐詩。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "杜甫是哪一個朝代的詩人？",
-       "q_py": "dù fǔ shì nǎ yí ge cháo dài de shī rén",
-       "q_en": "Which dynasty was the poet Du Fu from?",
-       "keywords": [
-        "唐",
-        "唐朝",
-        "唐代"
-       ],
-       "answer": "杜甫是唐朝的詩人。",
-       "hint": "和李白是同一個朝代。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "杜甫被人稱為什麼？",
-       "q_py": "dù fǔ bèi rén chēng wéi shén me",
-       "q_en": "What title is Du Fu given by people?",
-       "keywords": [
-        "詩聖",
-        "诗圣",
-        "聖"
-       ],
-       "answer": "杜甫被稱為「詩聖」。",
-       "hint": "李白是「詩仙」，杜甫是「詩＿」？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "杜甫為什麼常常在詩裡寫老百姓的苦？",
-       "q_py": "dù fǔ wèi shén me cháng cháng zài shī lǐ xiě lǎo bǎi xìng de kǔ",
-       "q_en": "Why did Du Fu often write about the hardships of ordinary people in his poems?",
-       "keywords": [
-        "關心",
-        "同情",
-        "憂國憂民",
-        "戰亂",
-        "打仗",
-        "窮",
-        "苦",
-        "关心"
-       ],
-       "answer": "因為他經歷過戰亂，自己也過著窮苦的日子，所以很同情、關心老百姓。",
-       "hint": "想一想杜甫自己過的是什麼樣的生活。"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "從杜甫的故事看來，他是一個怎樣的人？",
-       "q_py": "cóng dù fǔ de gù shì kàn lái tā shì yí ge zěn yàng de rén",
-       "q_en": "From Du Fu's story, what kind of person do you think he was?",
-       "sample": "他是一個關心國家和百姓的人，自己很窮，卻還想著別人過得好不好。",
-       "praise": "你把整個故事想得很完整！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得一首詩能幫助別人嗎？說說你的想法。",
-       "q_py": "nǐ jué de yì shǒu shī néng bāng zhù bié rén ma shuō shuo nǐ de xiǎng fǎ",
-       "q_en": "Do you think a poem can help other people? Share your thoughts.",
-       "sample": "可以。詩能讓更多人知道別人的痛苦，大家就會想辦法幫忙。",
-       "praise": "你有自己的想法，很好！"
-      }
-     ]
-    },
-    "m": {
-     "id": "8bGhURSr8Nk",
-     "title": "成語任務 27｜班門弄斧",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・謙虛與自知",
-     "why": "從巧匠魯班認識成語「班門弄斧」的來歷與用法，適合中學生思考謙虛與自信的分寸。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「班門弄斧」的「班」指的是哪一位人物？",
-       "q_py": "bān mén nòng fǔ de bān zhǐ de shì nǎ yí wèi rén wù",
-       "q_en": "In the idiom 班門弄斧, who does 班 refer to?",
-       "keywords": [
-        "魯班",
-        "鲁班"
-       ],
-       "answer": "「班」指的是古代有名的巧匠魯班。",
-       "hint": "他是木匠的祖師爺。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "魯班最擅長的是什麼工作？",
-       "q_py": "lǔ bān zuì shàn cháng de shì shén me gōng zuò",
-       "q_en": "What kind of work was Lu Ban best at?",
-       "keywords": [
-        "木匠",
-        "木工",
-        "工匠",
-        "建築",
-        "做木",
-        "巧匠",
-        "建筑"
-       ],
-       "answer": "魯班是技術高超的木匠、工匠。",
-       "hint": "和斧頭、鋸子有關的工作。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "在魯班家門口揮弄斧頭，為什麼會讓人覺得好笑？",
-       "q_py": "zài lǔ bān jiā mén kǒu huī nòng fǔ tou wèi shén me huì ràng rén jué de hǎo xiào",
-       "q_en": "Why would it seem funny to swing an axe around at Lu Ban's front door?",
-       "keywords": [
-        "高手",
-        "專家",
-        "厲害",
-        "不自量力",
-        "比不上",
-        "行家",
-        "专家"
-       ],
-       "answer": "因為魯班是最厲害的木匠，在他面前賣弄斧頭，是不自量力。",
-       "hint": "想一想，誰才是用斧頭的高手？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「班門弄斧」比喻什麼樣的行為？",
-       "q_py": "bān mén nòng fǔ bǐ yù shén me yàng de xíng wéi",
-       "q_en": "What kind of behavior does the idiom 班門弄斧 describe?",
-       "keywords": [
-        "賣弄",
-        "炫耀",
-        "不自量力",
-        "專家面前",
-        "行家面前",
-        "高手面前",
-        "卖弄"
-       ],
-       "answer": "比喻在行家、高手面前賣弄本事，不自量力。",
-       "hint": "在「誰」的面前表現自己？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "有人說「班門弄斧」也可以是勇敢向高手學習。你同意嗎？為什麼？",
-       "q_py": "yǒu rén shuō bān mén nòng fǔ yě kě yǐ shì yǒng gǎn xiàng gāo shǒu xué xí nǐ tóng yì ma wèi shén me",
-       "q_en": "Some say 'showing off before an expert' can also be a brave way to learn from masters. Do you agree? Why?",
-       "sample": "部分同意。如果是虛心請教、願意被指正，就是學習；如果只是想炫耀，就是不自量力。",
-       "praise": "你的觀點很有深度！"
       }
      ]
     }
