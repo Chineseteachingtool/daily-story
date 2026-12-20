@@ -1,6 +1,335 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "picks": {
+    "k": {
+     "id": "rg3geFN5yks",
+     "title": "東雨節日故事 EP19《聖誕節的感恩奇蹟》",
+     "channel": "東雨文化",
+     "topic": "節日・分享與感恩",
+     "why": "聖誕節快到了，用溫暖的節日繪本故事，帶幼兒學會分享和說謝謝。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這是哪一個節日的故事？",
+       "q_py": "zhè shì nǎ yí ge jié rì de gù shì",
+       "q_en": "Which holiday is this story about?",
+       "keywords": [
+        "聖誕節",
+        "圣诞节",
+        "聖誕",
+        "圣诞",
+        "耶誕節",
+        "耶誕"
+       ],
+       "answer": "這是聖誕節的故事。",
+       "hint": "有聖誕老公公和聖誕樹的節日喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個故事想教我們學會什麼？",
+       "q_py": "zhè ge gù shì xiǎng jiāo wǒ men xué huì shén me",
+       "q_en": "What does this story want to teach us?",
+       "keywords": [
+        "感恩",
+        "分享",
+        "感謝",
+        "感谢",
+        "謝謝",
+        "谢谢"
+       ],
+       "answer": "要學會分享和感恩。",
+       "hint": "故事名字裡有一個「感」字的詞喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "別人幫助你的時候，你可以說什麼？",
+       "q_py": "bié rén bāng zhù nǐ de shí hòu nǐ kě yǐ shuō shén me",
+       "q_en": "When someone helps you, what can you say?",
+       "keywords": [
+        "謝謝",
+        "谢谢",
+        "感謝",
+        "感谢",
+        "謝",
+        "谢"
+       ],
+       "answer": "可以說「謝謝你」。",
+       "hint": "兩個一樣的字喔！"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "為什麼分享會讓大家都快樂呢？",
+       "q_py": "wèi shén me fēn xiǎng huì ràng dà jiā dōu kuài lè ne",
+       "q_en": "Why does sharing make everyone happy?",
+       "sample": "因為把好東西分給別人，別人開心，自己也會覺得心裡暖暖的。",
+       "praise": "你想得很清楚，真棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "聖誕節的時候，你想感謝誰？為什麼？",
+       "q_py": "shèng dàn jié de shí hòu nǐ xiǎng gǎn xiè shéi wèi shén me",
+       "q_en": "At Christmas, who do you want to thank? Why?",
+       "sample": "我想感謝媽媽，因為她每天照顧我、煮飯給我吃。",
+       "praise": "你是一個懂得感恩的孩子！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "b_gSsStfS8Y",
+     "title": "佳佳老師說故事 EP243《盲人摸象》",
+     "channel": "佳佳老師說故事",
+     "topic": "寓言・看事情要全面",
+     "why": "經典寓言故事簡單好懂，讓低年級孩子明白不能只看一部分就下結論。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡的盲人一起去摸什麼動物？",
+       "q_py": "gù shì lǐ de máng rén yì qǐ qù mō shén me dòng wù",
+       "q_en": "In the story, what animal did the blind men go to touch?",
+       "keywords": [
+        "大象",
+        "象"
+       ],
+       "answer": "他們去摸大象。",
+       "hint": "鼻子長長、耳朵大大的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "摸到大象腿的人說大象像什麼？",
+       "q_py": "mō dào dà xiàng tuǐ de rén shuō dà xiàng xiàng shén me",
+       "q_en": "What did the man who touched the elephant's leg say it was like?",
+       "keywords": [
+        "柱子",
+        "柱",
+        "樹幹",
+        "树干",
+        "樹",
+        "树"
+       ],
+       "answer": "他說大象像一根柱子。",
+       "hint": "又粗又直，可以撐住房子的東西！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼每個盲人說的都不一樣？",
+       "q_py": "wèi shén me měi ge máng rén shuō de dōu bù yí yàng",
+       "q_en": "Why did each blind man say something different?",
+       "keywords": [
+        "一部分",
+        "一部份",
+        "部分",
+        "部份",
+        "只摸到",
+        "不同的地方",
+        "一個地方",
+        "一小部分"
+       ],
+       "answer": "因為每個人只摸到大象身體的一部分。",
+       "hint": "他們摸到的是大象的同一個地方嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「盲人摸象」這個成語告訴我們什麼道理？",
+       "q_py": "máng rén mō xiàng zhè ge chéng yǔ gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does the idiom 'blind men touching an elephant' teach us?",
+       "keywords": [
+        "全部",
+        "全面",
+        "整體",
+        "整体",
+        "完整",
+        "片面",
+        "一部分",
+        "一部份",
+        "全貌"
+       ],
+       "answer": "看事情要看全部，不能只看到一部分就下結論。",
+       "hint": "只看一小部分，能知道全部的樣子嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是其中一位盲人，你會怎麼做才知道大象真正的樣子？",
+       "q_py": "rú guǒ nǐ shì qí zhōng yí wèi máng rén nǐ huì zěn me zuò cái zhī dào dà xiàng zhēn zhèng de yàng zi",
+       "q_en": "If you were one of the blind men, what would you do to find out what the elephant really looks like?",
+       "sample": "我會從頭到尾把大象摸一遍，再和其他人一起討論，把大家摸到的合起來。",
+       "praise": "好方法！你懂得多方了解。"
+      }
+     ]
+    },
+    "p2": {
+     "id": "FVsvxiyLQko",
+     "title": "寶吉祥成語故事 第三輯《乘龍快婿》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・乘龍快婿",
+     "why": "以秦穆公之女弄玉與蕭史吹簫的傳說，帶高年級認識成語由來和稱讚別人的用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "秦穆公的女兒叫什麼名字？",
+       "q_py": "qín mù gōng de nǚ ér jiào shén me míng zì",
+       "q_en": "What was the name of Duke Mu of Qin's daughter?",
+       "keywords": [
+        "弄玉"
+       ],
+       "answer": "她叫弄玉。",
+       "hint": "名字裡有一個「玉」字。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "蕭史最擅長吹奏哪一種樂器？",
+       "q_py": "xiāo shǐ zuì shàn cháng chuī zòu nǎ yì zhǒng yuè qì",
+       "q_en": "Which instrument was Xiao Shi best at playing?",
+       "keywords": [
+        "簫",
+        "箫",
+        "洞簫",
+        "洞箫",
+        "吹簫",
+        "吹箫"
+       ],
+       "answer": "他最會吹簫。",
+       "hint": "這個樂器的讀音和他的姓一樣喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "秦穆公為什麼願意把女兒嫁給蕭史？",
+       "q_py": "qín mù gōng wèi shén me yuàn yì bǎ nǚ ér jià gěi xiāo shǐ",
+       "q_en": "Why was Duke Mu willing to let his daughter marry Xiao Shi?",
+       "keywords": [
+        "簫",
+        "箫",
+        "音樂",
+        "音乐",
+        "吹得好",
+        "才華",
+        "才华",
+        "樂器",
+        "乐器",
+        "相配"
+       ],
+       "answer": "因為弄玉喜愛音樂，蕭史的簫吹得非常好，兩人很相配。",
+       "hint": "想一想弄玉喜歡什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "現在人們說「乘龍快婿」，是在稱讚什麼樣的人？",
+       "q_py": "xiàn zài rén men shuō chéng lóng kuài xù shì zài chēng zàn shén me yàng de rén",
+       "q_en": "Today, when people say 'a son-in-law riding a dragon', whom are they praising?",
+       "keywords": [
+        "女婿",
+        "好女婿",
+        "婿",
+        "丈夫"
+       ],
+       "answer": "稱讚別人家優秀、令人滿意的女婿。",
+       "hint": "蕭史後來成了秦穆公的什麼人？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得和好朋友有共同的興趣重要嗎？為什麼？",
+       "q_py": "nǐ jué de hé hǎo péng yǒu yǒu gòng tóng de xìng qù zhòng yào ma wèi shén me",
+       "q_en": "Do you think having shared interests with good friends is important? Why?",
+       "sample": "重要。像蕭史和弄玉都愛音樂，一起吹簫很快樂；有共同興趣，相處會更開心。不過興趣不同也能互相學習。",
+       "praise": "你的想法很有道理！"
+      }
+     ]
+    },
+    "m": {
+     "id": "NfbtWynHC_w",
+     "title": "空穴來風【成語故事系列】",
+     "channel": "學習吧LearnMode",
+     "topic": "成語出處・詞義演變",
+     "why": "從宋玉〈風賦〉認識成語出處，並比較古今用法的差異，適合中學生思考詞義演變與正確用法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「空穴來風」的「穴」是什麼意思？",
+       "q_py": "kōng xuè lái fēng de xuè shì shén me yì si",
+       "q_en": "In the idiom 空穴來風, what does 穴 mean?",
+       "keywords": [
+        "洞",
+        "孔",
+        "窟窿",
+        "洞穴",
+        "洞口",
+        "孔洞"
+       ],
+       "answer": "「穴」是洞、孔的意思。",
+       "hint": "想一想「洞穴」這個詞。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個成語最早出自戰國時代哪一位文人的作品？",
+       "q_py": "zhè ge chéng yǔ zuì zǎo chū zì zhàn guó shí dài nǎ yí wèi wén rén de zuò pǐn",
+       "q_en": "This idiom first came from the work of which writer of the Warring States period?",
+       "keywords": [
+        "宋玉",
+        "風賦",
+        "风赋"
+       ],
+       "answer": "出自楚國文人宋玉的〈風賦〉。",
+       "hint": "他是楚國的文學家，和屈原差不多同一個時代。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "「有了空洞，風才吹得進來」，這說明了什麼因果關係？",
+       "q_py": "yǒu le kōng dòng fēng cái chuī de jìn lái zhè shuō míng le shén me yīn guǒ guān xì",
+       "q_en": "'Only when there is a hole can the wind blow in.' What cause and effect does this show?",
+       "keywords": [
+        "原因",
+        "根據",
+        "根据",
+        "事出有因",
+        "有因",
+        "才會",
+        "才会"
+       ],
+       "answer": "事情發生一定有原因；消息會傳開，通常也有一些根據。",
+       "hint": "先有什麼，才會有風？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "「空穴來風」原本和現在常見的用法有什麼不同？",
+       "q_py": "kōng xuè lái fēng yuán běn hé xiàn zài cháng jiàn de yòng fǎ yǒu shén me bù tóng",
+       "q_en": "How is the original meaning of 空穴來風 different from how it is commonly used today?",
+       "sample": "原本指消息不是憑空而來，是有根據的；現在很多人用來說消息毫無根據，意思幾乎相反。",
+       "praise": "你注意到詞義的變化，很細心！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "聽到沒有證據的傳言時，你會怎麼判斷要不要相信？",
+       "q_py": "tīng dào méi yǒu zhèng jù de chuán yán shí nǐ huì zěn me pàn duàn yào bú yào xiāng xìn",
+       "q_en": "When you hear a rumor without evidence, how do you decide whether to believe it?",
+       "sample": "我會先查資料或問可靠的人，看看有沒有根據，不會馬上相信或轉傳。",
+       "praise": "你有獨立思考的能力，很棒！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-20",
    "picks": {
@@ -4140,315 +4469,6 @@
        "q_en": "Do you think Liu Bei's approach is worth learning from? Why?",
        "sample": "值得，因為他放下身分、有耐心又尊重人才，才能得到真心的幫助。",
        "praise": "你的評價有理有據，很好！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "picks": {
-    "k": {
-     "id": "TKqWvFaz0rQ",
-     "title": "佳佳老師說故事 EP32《我永遠永遠愛你》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・親情與愛",
-     "why": "宮西達也的恐龍繪本，佳佳老師溫柔慢慢說，讓小朋友感受媽媽無條件的愛。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "恐龍媽媽撿到了什麼東西？",
-       "q_py": "kǒng lóng mā ma jiǎn dào le shén me dōng xi",
-       "q_en": "What did the dinosaur mom find?",
-       "keywords": [
-        "蛋",
-        "恐龍蛋",
-        "一顆蛋"
-       ],
-       "answer": "恐龍媽媽撿到了一顆蛋。",
-       "hint": "小恐龍是從哪裡出來的？"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "蛋裡出來的寶寶，長大後發現自己是什麼恐龍？",
-       "q_py": "dàn lǐ chū lái de bǎo bao zhǎng dà hòu fā xiàn zì jǐ shì shén me kǒng lóng",
-       "q_en": "The baby that came out of the egg grew up and found out what kind of dinosaur it was?",
-       "keywords": [
-        "霸王龍",
-        "暴龍",
-        "肉食",
-        "吃肉"
-       ],
-       "answer": "他發現自己是霸王龍，和媽媽不一樣。",
-       "hint": "牠是一種很大、會吃肉的恐龍。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "媽媽知道寶寶跟自己不一樣，為什麼還是好好照顧他？",
-       "q_py": "mā ma zhī dào bǎo bao gēn zì jǐ bù yí yàng wèi shén me hái shì hǎo hǎo zhào gù tā",
-       "q_en": "Mom knew the baby was different from her. Why did she still take good care of him?",
-       "keywords": [
-        "愛",
-        "喜歡",
-        "寶貝",
-        "孩子",
-        "疼"
-       ],
-       "answer": "因為媽媽很愛他，把他當成自己的孩子。",
-       "hint": "看看故事的名字！"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "故事的名字為什麼說「永遠永遠」愛你？",
-       "q_py": "gù shì de míng zi wèi shén me shuō yǒng yuǎn yǒng yuǎn ài nǐ",
-       "q_en": "Why does the story's title say \"I will love you forever and ever\"?",
-       "sample": "因為不管孩子長什麼樣子、走到哪裡，媽媽都會一直愛他。",
-       "praise": "你想得很仔細，很棒！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你的家人怎麼讓你知道他們愛你？",
-       "q_py": "nǐ de jiā rén zěn me ràng nǐ zhī dào tā men ài nǐ",
-       "q_en": "How does your family show you that they love you?",
-       "sample": "媽媽每天晚上抱抱我，還說故事給我聽。",
-       "praise": "謝謝你分享，你的家人真愛你！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "bsWkcjTfOSU",
-     "title": "聽聽成語故事 07【狼狽為奸】",
-     "channel": "momokids 親子台",
-     "topic": "成語・分辨好壞朋友",
-     "why": "哥哥姐姐用動畫說成語由來，狼和狽合作做壞事的故事簡單好懂，適合低年級認識成語。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「狼狽為奸」裡面有哪兩種動物？",
-       "q_py": "láng bèi wéi jiān lǐ miàn yǒu nǎ liǎng zhǒng dòng wù",
-       "q_en": "Which two animals are in the idiom 狼狽為奸?",
-       "keywords": [
-        "狼",
-        "狽",
-        "狈"
-       ],
-       "answer": "有狼和狽兩種動物。",
-       "hint": "看看成語的前兩個字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "狼和狽一起去做什麼壞事？",
-       "q_py": "láng hé bèi yì qǐ qù zuò shén me huài shì",
-       "q_en": "What bad thing did the wolf and the bei do together?",
-       "keywords": [
-        "偷",
-        "羊",
-        "搶",
-        "抓"
-       ],
-       "answer": "牠們一起去偷農夫的羊。",
-       "hint": "農夫的羊圈裡有什麼？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "狼和狽為什麼要互相幫忙？",
-       "q_py": "láng hé bèi wèi shén me yào hù xiāng bāng máng",
-       "q_en": "Why did the wolf and the bei need to help each other?",
-       "keywords": [
-        "腿",
-        "腳",
-        "短",
-        "長",
-        "爬不",
-        "不夠高",
-        "搆不到",
-        "够不到"
-       ],
-       "answer": "因為狽的前腿短、狼的後腿短，各自都爬不進去，合在一起才搆得到。",
-       "hint": "想一想牠們的腿長得怎麼樣。"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「狼狽為奸」現在用來形容什麼樣的人？",
-       "q_py": "láng bèi wéi jiān xiàn zài yòng lái xíng róng shén me yàng de rén",
-       "q_en": "Today, what kind of people does 狼狽為奸 describe?",
-       "keywords": [
-        "壞人",
-        "做壞事",
-        "勾結",
-        "一起做壞",
-        "互相勾結",
-        "干坏事"
-       ],
-       "answer": "形容壞人互相勾結、一起做壞事。",
-       "hint": "狼和狽在故事裡是好人還是壞人？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果好朋友找你一起做壞事，你會怎麼做？為什麼？",
-       "q_py": "rú guǒ hǎo péng yǒu zhǎo nǐ yì qǐ zuò huài shì nǐ huì zěn me zuò wèi shén me",
-       "q_en": "If a good friend asked you to do something bad together, what would you do? Why?",
-       "sample": "我會拒絕，還會勸他不要做，因為真正的好朋友要一起做好事。",
-       "praise": "你很有勇氣，也很明白是非！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "3aaQjapU2Is",
-     "title": "聽聽成語故事 08【小時了了，大未必佳】",
-     "channel": "momokids 親子台",
-     "topic": "成語・孔融的機智",
-     "why": "透過東漢孔融小時候的機智應答，認識歷史人物與成語，也學會不以小時候的表現論斷一個人。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡那個聰明的小孩是誰？",
-       "q_py": "gù shì lǐ nà ge cōng míng de xiǎo hái shì shéi",
-       "q_en": "Who is the clever child in the story?",
-       "keywords": [
-        "孔融"
-       ],
-       "answer": "是東漢的孔融。",
-       "hint": "他也是「讓梨」故事的主角。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "有人說孔融「小時了了，大未必佳」，這句話是什麼意思？",
-       "q_py": "yǒu rén shuō kǒng róng xiǎo shí liǎo liǎo dà wèi bì jiā zhè jù huà shì shén me yì si",
-       "q_en": "Someone said Kong Rong was \"clever when young, but not necessarily great when grown up.\" What does this mean?",
-       "keywords": [
-        "小時候聰明",
-        "長大",
-        "不一定",
-        "未必"
-       ],
-       "answer": "意思是小時候很聰明，長大以後不一定有成就。",
-       "hint": "把「了了」想成「聰明」，「未必」想成「不一定」。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "孔融回答「想君小時，必當了了」，他其實想說什麼？",
-       "q_py": "kǒng róng huí dá xiǎng jūn xiǎo shí bì dāng liǎo liǎo tā qí shí xiǎng shuō shén me",
-       "q_en": "Kong Rong replied, \"You must have been very clever when you were young.\" What did he really mean?",
-       "keywords": [
-        "不聰明",
-        "現在",
-        "笨",
-        "不怎麼樣",
-        "長大",
-        "反駁",
-        "諷刺",
-        "讽刺"
-       ],
-       "answer": "他是在反過來說對方：你小時候一定很聰明，所以現在長大才不怎麼樣。",
-       "hint": "照那個人自己的話，小時候聰明的人長大會怎樣？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "從這個故事看，孔融是一個什麼樣的孩子？",
-       "q_py": "cóng zhè ge gù shì kàn kǒng róng shì yí ge shén me yàng de hái zi",
-       "q_en": "From this story, what kind of child was Kong Rong?",
-       "sample": "他反應很快、很會說話，而且有勇氣面對大人的批評。",
-       "praise": "你把故事整理得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得孔融這樣回答大人好不好？如果是你，你會怎麼說？",
-       "q_py": "nǐ jué de kǒng róng zhè yàng huí dá dà rén hǎo bù hǎo rú guǒ shì nǐ nǐ huì zěn me shuō",
-       "q_en": "Do you think it was good for Kong Rong to answer the adult like that? What would you say if you were him?",
-       "sample": "很聰明，但有點不禮貌。我會說：我會努力，長大一樣有成就。",
-       "praise": "你能從不同角度想，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "Goafk-pKLlc",
-     "title": "成語任務 09｜守株待兔",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・《韓非子》與變通",
-     "why": "從《韓非子・五蠹》的宋國農夫故事，讓中學生理解成語本義、作者用意與「因時制宜」的思考。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡的農夫是哪一國人？",
-       "q_py": "gù shì lǐ de nóng fū shì nǎ yì guó rén",
-       "q_en": "Which state was the farmer in the story from?",
-       "keywords": [
-        "宋",
-        "宋國",
-        "宋人"
-       ],
-       "answer": "他是宋國人。",
-       "hint": "成語原文開頭是「X人有耕者」。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "農夫看到兔子撞到樹樁後，他做了什麼？",
-       "q_py": "nóng fū kàn dào tù zi zhuàng dào shù zhuāng hòu tā zuò le shén me",
-       "q_en": "After the farmer saw a rabbit run into the tree stump, what did he do?",
-       "keywords": [
-        "不耕",
-        "放下",
-        "守",
-        "等",
-        "農具",
-        "锄头",
-        "鋤頭"
-       ],
-       "answer": "他放下農具不再耕田，天天守在樹樁旁邊等兔子。",
-       "hint": "看成語的後三個字「株待兔」。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "農夫最後為什麼被人嘲笑？",
-       "q_py": "nóng fū zuì hòu wèi shén me bèi rén cháo xiào",
-       "q_en": "Why was the farmer laughed at in the end?",
-       "keywords": [
-        "沒有",
-        "再也",
-        "荒",
-        "田",
-        "等不到",
-        "没有"
-       ],
-       "answer": "因為他再也等不到兔子，田也荒廢了。",
-       "hint": "兔子還會再撞上來嗎？他的田變得怎樣？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "韓非用這個故事，原本是想批評當時哪一種人？",
-       "q_py": "hán fēi yòng zhè ge gù shì yuán běn shì xiǎng pī píng dāng shí nǎ yì zhǒng rén",
-       "q_en": "Who did Han Fei originally want to criticize with this story?",
-       "sample": "批評那些想用古代君王的方法治理現在國家的人，他們不懂得隨時代改變。",
-       "praise": "你掌握了作者的用意！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "生活中有什麼「守株待兔」的例子？你覺得應該怎樣改？",
-       "q_py": "shēng huó zhōng yǒu shén me shǒu zhū dài tù de lì zi nǐ jué de yīng gāi zěn yàng gǎi",
-       "q_en": "What are examples of \"waiting by the stump for a rabbit\" in daily life? How should they change?",
-       "sample": "考試只靠猜題，猜中一次就不再讀書；應該扎實準備，不能靠運氣。",
-       "praise": "你能把成語連結到生活，很有見地！"
       }
      ]
     }
