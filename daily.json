@@ -1,6 +1,351 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "days": [
+  {
+   "date": "2026-12-22",
+   "picks": {
+    "k": {
+     "id": "EX7aGUYRErc",
+     "title": "佳佳老師說故事 EP193《老鼠開會》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・說到要做到",
+     "why": "老鼠們想出「替貓掛鈴鐺」的好主意，卻沒有人敢去做，簡單有趣，讓幼兒明白光說不做沒有用。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老鼠們最害怕哪一種動物？",
+       "q_py": "lǎo shǔ men zuì hài pà nǎ yì zhǒng dòng wù",
+       "q_en": "Which animal are the mice most afraid of?",
+       "keywords": [
+        "貓",
+        "猫",
+        "大貓",
+        "大猫"
+       ],
+       "answer": "老鼠們最怕貓。",
+       "hint": "喵喵叫的那一種動物！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "有一隻老鼠想到要把什麼東西掛在貓的脖子上？",
+       "q_py": "yǒu yì zhī lǎo shǔ xiǎng dào yào bǎ shén me dōng xi guà zài māo de bó zi shàng",
+       "q_en": "One mouse thought of hanging something on the cat's neck. What was it?",
+       "keywords": [
+        "鈴鐺",
+        "铃铛",
+        "鈴",
+        "铃",
+        "鈴噹"
+       ],
+       "answer": "要在貓的脖子上掛一個鈴鐺。",
+       "hint": "會發出叮叮噹噹聲音的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼貓戴上鈴鐺，老鼠就比較安全？",
+       "q_py": "wèi shén me māo dài shàng líng dāng lǎo shǔ jiù bǐ jiào ān quán",
+       "q_en": "Why would the mice be safer if the cat wore a bell?",
+       "keywords": [
+        "聽到",
+        "听到",
+        "聲音",
+        "声音",
+        "響",
+        "响",
+        "逃",
+        "跑",
+        "躲"
+       ],
+       "answer": "因為貓一走路鈴鐺就會響，老鼠聽到聲音就可以趕快躲起來。",
+       "hint": "鈴鐺會發出什麼？老鼠聽到了會怎麼做？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "最後為什麼這個好辦法沒有用？",
+       "q_py": "zuì hòu wèi shén me zhè ge hǎo bàn fǎ méi yǒu yòng",
+       "q_en": "In the end, why didn't this good idea work?",
+       "keywords": [
+        "沒有人",
+        "没有人",
+        "不敢",
+        "沒人",
+        "没人",
+        "誰去",
+        "谁去",
+        "害怕",
+        "怕"
+       ],
+       "answer": "因為大家都害怕，沒有一隻老鼠敢去幫貓掛鈴鐺。",
+       "hint": "想一想：誰要去幫貓掛鈴鐺呢？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是小老鼠，你敢去掛鈴鐺嗎？為什麼？",
+       "q_py": "rú guǒ nǐ shì xiǎo lǎo shǔ nǐ gǎn qù guà líng dāng ma wèi shén me",
+       "q_en": "If you were a little mouse, would you dare to hang the bell? Why?",
+       "sample": "我不敢，因為貓會抓我。我會想別的辦法，像是請大家一起幫忙。",
+       "praise": "你說出了自己的想法，好勇敢！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "z4x0zNzKUvM",
+     "title": "豌豆公主｜FOOD超人故事世界",
+     "channel": "FOOD超人",
+     "topic": "安徒生童話・真正的公主",
+     "why": "安徒生經典童話，情節簡單又有懸念，適合低年級練習找細節和說出因果。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "王子想要找一位什麼樣的公主？",
+       "q_py": "wáng zǐ xiǎng yào zhǎo yí wèi shén me yàng de gōng zhǔ",
+       "q_en": "What kind of princess did the prince want to find?",
+       "keywords": [
+        "真正",
+        "真的",
+        "真公主"
+       ],
+       "answer": "王子想找一位真正的公主。",
+       "hint": "不是假的，是＿＿的公主！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "皇后把什麼東西放在床墊下面？",
+       "q_py": "huáng hòu bǎ shén me dōng xi fàng zài chuáng diàn xià miàn",
+       "q_en": "What did the queen put under the mattresses?",
+       "keywords": [
+        "豌豆",
+        "豆子",
+        "豆",
+        "一顆豌豆",
+        "一颗豌豆"
+       ],
+       "answer": "皇后在床墊下面放了一顆豌豆。",
+       "hint": "答案就在故事的名字裡！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "公主第二天早上為什麼說她睡得不好？",
+       "q_py": "gōng zhǔ dì èr tiān zǎo shàng wèi shén me shuō tā shuì de bù hǎo",
+       "q_en": "Why did the princess say she slept badly the next morning?",
+       "keywords": [
+        "豌豆",
+        "豆",
+        "硬",
+        "不舒服",
+        "痛",
+        "疼",
+        "硌"
+       ],
+       "answer": "因為床墊下有一顆豌豆，硌得她全身不舒服。",
+       "hint": "床墊下面藏著什麼小東西？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "皇后為什麼用一顆豌豆來試驗公主？",
+       "q_py": "huáng hòu wèi shén me yòng yì kē wān dòu lái shì yàn gōng zhǔ",
+       "q_en": "Why did the queen use a pea to test the princess?",
+       "sample": "因為皇后認為真正的公主很嬌貴、很敏感，隔著很多層床墊也能感覺到小小的豌豆。",
+       "praise": "你把故事前後想通了，真厲害！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得用豌豆找公主的方法好不好？為什麼？",
+       "q_py": "nǐ jué de yòng wān dòu zhǎo gōng zhǔ de fāng fǎ hǎo bù hǎo wèi shén me",
+       "q_en": "Do you think using a pea to find a princess is a good method? Why?",
+       "sample": "我覺得不太好，因為睡不好的原因有很多，應該看她是不是善良、有禮貌。",
+       "praise": "你會思考故事合不合理，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "vobYJWEB4dU",
+     "title": "寶吉祥成語故事 第二輯《瓜田李下》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・避免嫌疑",
+     "why": "從「瓜田不納履，李下不正冠」認識成語由來，讓中高年級學會在生活中避免讓人誤會。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "在瓜田裡，不要做什麼動作？",
+       "q_py": "zài guā tián lǐ bú yào zuò shén me dòng zuò",
+       "q_en": "In a melon field, what should you not do?",
+       "keywords": [
+        "鞋",
+        "穿鞋",
+        "提鞋",
+        "彎腰",
+        "弯腰",
+        "蹲"
+       ],
+       "answer": "在瓜田裡不要彎下腰來提鞋子。",
+       "hint": "古人說「瓜田不納履」，「履」就是鞋子。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "在李子樹下，不要做什麼動作？",
+       "q_py": "zài lǐ zi shù xià bú yào zuò shén me dòng zuò",
+       "q_en": "Under a plum tree, what should you not do?",
+       "keywords": [
+        "帽子",
+        "帽",
+        "冠",
+        "舉手",
+        "举手",
+        "整理"
+       ],
+       "answer": "在李子樹下不要舉手整理帽子。",
+       "hint": "古人說「李下不正冠」，「冠」就是帽子。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼在李子樹下整理帽子，會被人誤會？",
+       "q_py": "wèi shén me zài lǐ zi shù xià zhěng lǐ mào zi huì bèi rén wù huì",
+       "q_en": "Why might fixing your hat under a plum tree make people misunderstand you?",
+       "keywords": [
+        "偷",
+        "摘",
+        "李子"
+       ],
+       "answer": "因為舉起手的樣子像在偷摘李子，別人會以為你是小偷。",
+       "hint": "手舉高高，看起來像在做什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「瓜田李下」這個成語比喻什麼？",
+       "q_py": "guā tián lǐ xià zhè ge chéng yǔ bǐ yù shén me",
+       "q_en": "What does the idiom \"melon field, under the plum tree\" mean?",
+       "keywords": [
+        "嫌疑",
+        "誤會",
+        "误会",
+        "懷疑",
+        "怀疑",
+        "避嫌",
+        "被人以為",
+        "被人以为"
+       ],
+       "answer": "比喻容易惹人懷疑、引起誤會的場合或情況。",
+       "hint": "在這些地方做事，別人容易怎麼想你？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "生活中有什麼時候，我們也要避免被人誤會？請舉一個例子。",
+       "q_py": "shēng huó zhōng yǒu shén me shí hòu wǒ men yě yào bì miǎn bèi rén wù huì qǐng jǔ yí ge lì zi",
+       "q_en": "In daily life, when should we also avoid being misunderstood? Give an example.",
+       "sample": "考試的時候，我不會一直轉頭看旁邊，免得老師以為我在偷看別人的答案。",
+       "praise": "你能把成語用在生活裡，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "m6YGLMnEZYs",
+     "title": "寶吉祥成語故事 第三輯《膠柱鼓瑟》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語出處・懂得變通",
+     "why": "成語出自《史記》，從樂器的比喻理解「拘泥不知變通」，適合中學生思考如何活用所學。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "成語裡的「瑟」是一種什麼東西？",
+       "q_py": "chéng yǔ lǐ de sè shì yì zhǒng shén me dōng xi",
+       "q_en": "In this idiom, what kind of thing is a \"se\"?",
+       "keywords": [
+        "樂器",
+        "乐器",
+        "琴",
+        "弦樂",
+        "弦乐"
+       ],
+       "answer": "瑟是一種古代的弦樂器，樣子像琴。",
+       "hint": "它是可以彈奏的東西。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "把瑟上的柱子用膠黏住以後，還能調音嗎？",
+       "q_py": "bǎ sè shàng de zhù zi yòng jiāo nián zhù yǐ hòu hái néng tiáo yīn ma",
+       "q_en": "After the bridges on the se are glued down, can it still be tuned?",
+       "keywords": [
+        "不能",
+        "不可以",
+        "沒辦法",
+        "没办法",
+        "不行",
+        "無法",
+        "无法"
+       ],
+       "answer": "不能，柱子黏死了就無法移動，也就不能調音。",
+       "hint": "柱子還能不能移動？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼柱子黏住了，瑟就彈不出好聽的曲子？",
+       "q_py": "wèi shén me zhù zi nián zhù le sè jiù tán bù chū hǎo tīng de qǔ zi",
+       "q_en": "Why can't the se play beautiful music once its bridges are glued?",
+       "keywords": [
+        "調",
+        "调",
+        "音",
+        "變",
+        "变",
+        "移動",
+        "移动",
+        "固定"
+       ],
+       "answer": "因為彈不同的曲子要移動柱子來調整音高，柱子固定了，音就不能變化。",
+       "hint": "彈曲子時，音要不要改變？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「膠柱鼓瑟」比喻什麼樣的人？",
+       "q_py": "jiāo zhù gǔ sè bǐ yù shén me yàng de rén",
+       "q_en": "What kind of person does the idiom \"gluing the bridges and playing the se\" describe?",
+       "keywords": [
+        "固執",
+        "固执",
+        "死板",
+        "不知變通",
+        "不懂變通",
+        "不會變通",
+        "变通",
+        "變通",
+        "拘泥"
+       ],
+       "answer": "比喻做事死板、拘泥成規，不知道變通的人。",
+       "hint": "想想看：被黏住、動不了的柱子像什麼樣的想法？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得只會死讀書、不懂得變通，會有什麼問題？請舉一個例子。",
+       "q_py": "nǐ jué de zhǐ huì sǐ dú shū bù dǒng de biàn tōng huì yǒu shén me wèn tí qǐng jǔ yí ge lì zi",
+       "q_en": "What problems can come from only memorizing books without being flexible? Give an example.",
+       "sample": "像趙括只會讀兵書、不懂實際作戰，結果打了敗仗。學數學也一樣，只背公式不理解，題目一變就不會了。",
+       "praise": "你能連結歷史和生活來評論，很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-21",
    "picks": {
@@ -4130,345 +4475,6 @@
        "q_en": "The word 狡 (crafty) in 狡兔三窟 is originally negative. Do you think it suits Feng Xuan's planning? Why?",
        "sample": "我覺得恰當，「狡」在這裡強調機靈、有遠見，馮諼替孟嘗君預留退路是聰明的謀略，不是欺騙。",
        "praise": "你能分析用詞的意味，很有見地！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "picks": {
-    "k": {
-     "id": "EIekpOKEiOo",
-     "title": "佳佳老師說故事 EP223《小紅母雞》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・勤勞與分享",
-     "why": "經典繪本故事，情節重複好記，讓小朋友明白一起動手做事、付出才有收穫。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "小紅母雞找到了什麼東西？",
-       "q_py": "xiǎo hóng mǔ jī zhǎo dào le shén me dōng xi",
-       "q_en": "What did the Little Red Hen find?",
-       "keywords": [
-        "麥子",
-        "麥粒",
-        "种子",
-        "種子",
-        "小麥",
-        "麦子"
-       ],
-       "answer": "小紅母雞找到了一些麥子。",
-       "hint": "是可以種在土裡的東西喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "最後小紅母雞用麥子做成了什麼？",
-       "q_py": "zuì hòu xiǎo hóng mǔ jī yòng mài zi zuò chéng le shén me",
-       "q_en": "In the end, what did the Little Red Hen make with the wheat?",
-       "keywords": [
-        "麵包",
-        "面包"
-       ],
-       "answer": "她做成了香噴噴的麵包。",
-       "hint": "是一種又香又軟、可以吃的東西！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼小紅母雞最後不讓其他動物吃麵包？",
-       "q_py": "wèi shén me xiǎo hóng mǔ jī zuì hòu bú ràng qí tā dòng wù chī miàn bāo",
-       "q_en": "Why didn't the Little Red Hen let the other animals eat the bread in the end?",
-       "keywords": [
-        "沒有幫忙",
-        "沒幫忙",
-        "不幫忙",
-        "不肯幫",
-        "沒有帮忙",
-        "懶",
-        "自己做",
-        "都不要"
-       ],
-       "answer": "因為麵包是她自己辛苦做的，其他動物都不肯幫忙。",
-       "hint": "想一想，她請大家幫忙的時候，大家怎麼說？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story want to teach us?",
-       "sample": "要肯幫忙、一起努力，才能一起分享好東西。",
-       "praise": "你說得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果小紅母雞請你幫忙，你會幫她嗎？為什麼？",
-       "q_py": "rú guǒ xiǎo hóng mǔ jī qǐng nǐ bāng máng nǐ huì bāng tā ma wèi shén me",
-       "q_en": "If the Little Red Hen asked you for help, would you help her? Why?",
-       "sample": "我會幫她，因為大家一起做比較快，也比較開心。",
-       "praise": "你有自己的想法，真棒！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "D9H2zvj4nQo",
-     "title": "伊索寓言《螞蟻和蚱蜢》",
-     "channel": "碰碰狐 鯊魚寶寶",
-     "topic": "寓言・未雨綢繆",
-     "why": "經典伊索寓言動畫，對比勤勞的螞蟻和貪玩的蚱蜢，適合低年級理解「事先做好準備」。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "夏天的時候，螞蟻們在忙著做什麼？",
-       "q_py": "xià tiān de shí hòu mǎ yǐ men zài máng zhe zuò shén me",
-       "q_en": "In summer, what were the ants busy doing?",
-       "keywords": [
-        "食物",
-        "糧食",
-        "粮食",
-        "搬",
-        "存",
-        "儲存",
-        "工作",
-        "吃的"
-       ],
-       "answer": "螞蟻們忙著搬運、儲存過冬的食物。",
-       "hint": "牠們在為冬天準備什麼？"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "夏天的時候，蚱蜢在做什麼？",
-       "q_py": "xià tiān de shí hòu zhà měng zài zuò shén me",
-       "q_en": "What was the grasshopper doing in summer?",
-       "keywords": [
-        "唱歌",
-        "玩",
-        "彈琴",
-        "拉琴",
-        "音樂",
-        "休息",
-        "睡覺",
-        "跳舞"
-       ],
-       "answer": "蚱蜢整天唱歌、玩耍，不去工作。",
-       "hint": "牠覺得夏天就是要開心地……？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "冬天來了，為什麼蚱蜢又冷又餓？",
-       "q_py": "dōng tiān lái le wèi shén me zhà měng yòu lěng yòu è",
-       "q_en": "When winter came, why was the grasshopper cold and hungry?",
-       "keywords": [
-        "沒有準備",
-        "沒準備",
-        "沒有存",
-        "沒存",
-        "只顧著玩",
-        "只會玩",
-        "貪玩",
-        "沒有食物",
-        "沒食物",
-        "没有准备"
-       ],
-       "answer": "因為牠夏天只顧著玩，沒有存食物準備過冬。",
-       "hint": "想一想牠夏天都在做什麼。"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story teach us?",
-       "sample": "做事要提早準備，不能只顧著玩，等到需要的時候才不會來不及。",
-       "praise": "你把故事想得很清楚！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你比較像螞蟻還是蚱蜢？為什麼？",
-       "q_py": "nǐ bǐ jiào xiàng mǎ yǐ hái shì zhà měng wèi shén me",
-       "q_en": "Are you more like the ants or the grasshopper? Why?",
-       "sample": "我比較像螞蟻，因為我會先寫完功課再去玩。",
-       "praise": "你很誠實地想了自己，很棒！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "bcBp2ooczTw",
-     "title": "「看動畫．學歷史」第二十集：冰心（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・作家冰心",
-     "why": "香港教育大學製作的普通話歷史動畫，認識寫《繁星》《寄小讀者》的作家冰心，適合高年級延伸閱讀。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "冰心是做什麼工作的？",
-       "q_py": "bīng xīn shì zuò shén me gōng zuò de",
-       "q_en": "What was Bing Xin's job?",
-       "keywords": [
-        "作家",
-        "寫作",
-        "詩人",
-        "寫書",
-        "寫文章",
-        "文學家",
-        "写作",
-        "寫詩"
-       ],
-       "answer": "冰心是一位作家，也寫詩。",
-       "hint": "她用筆寫出很多作品。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "冰心本來的名字叫什麼？",
-       "q_py": "bīng xīn běn lái de míng zi jiào shén me",
-       "q_en": "What was Bing Xin's real name?",
-       "keywords": [
-        "謝婉瑩",
-        "谢婉莹",
-        "婉瑩",
-        "婉莹"
-       ],
-       "answer": "冰心本名叫謝婉瑩。",
-       "hint": "她姓謝喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "冰心寫《寄小讀者》，你猜這本書是寫給誰看的？",
-       "q_py": "bīng xīn xiě jì xiǎo dú zhě nǐ cāi zhè běn shū shì xiě gěi shéi kàn de",
-       "q_en": "Bing Xin wrote \"To Young Readers\". Who do you think this book was written for?",
-       "keywords": [
-        "小朋友",
-        "孩子",
-        "兒童",
-        "儿童",
-        "小讀者",
-        "小孩",
-        "少年"
-       ],
-       "answer": "是寫給小朋友、小讀者看的。",
-       "hint": "看看書名裡的「小讀者」。"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "冰心的作品常寫母愛和大自然，她想告訴讀者什麼？",
-       "q_py": "bīng xīn de zuò pǐn cháng xiě mǔ ài hé dà zì rán tā xiǎng gào sù dú zhě shén me",
-       "q_en": "Bing Xin often wrote about a mother's love and nature. What did she want to tell her readers?",
-       "sample": "她想告訴讀者要珍惜愛、用溫柔的心去看世界，愛家人也愛大自然。",
-       "praise": "你讀懂了作家的心意！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你要寫信給冰心，你想對她說什麼？",
-       "q_py": "rú guǒ nǐ yào xiě xìn gěi bīng xīn nǐ xiǎng duì tā shuō shén me",
-       "q_en": "If you were to write a letter to Bing Xin, what would you want to say to her?",
-       "sample": "謝謝你寫了這麼多溫暖的文章給小朋友，讓我知道家人的愛很珍貴。",
-       "praise": "你的話很真誠，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "wyxHogqCTRo",
-     "title": "成語任務 08｜三顧茅廬",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・求才誠意",
-     "why": "以動畫帶出《三國》劉備三訪諸葛亮的典故與《出師表》出處，適合中學生理解成語來源與用法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「三顧茅廬」中，是誰去拜訪誰？",
-       "q_py": "sān gù máo lú zhōng shì shéi qù bài fǎng shéi",
-       "q_en": "In \"three visits to the thatched cottage\", who visited whom?",
-       "keywords": [
-        "劉備",
-        "刘备",
-        "諸葛亮",
-        "诸葛亮",
-        "孔明"
-       ],
-       "answer": "是劉備去拜訪諸葛亮。",
-       "hint": "一位是蜀漢的君主，一位是有名的軍師。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "劉備一共去了幾次才見到諸葛亮？",
-       "q_py": "liú bèi yí gòng qù le jǐ cì cái jiàn dào zhū gě liàng",
-       "q_en": "How many times did Liu Bei go before he finally met Zhuge Liang?",
-       "keywords": [
-        "三次",
-        "三",
-        "3",
-        "第三次"
-       ],
-       "answer": "劉備一共去了三次。",
-       "hint": "答案就藏在成語的第一個字裡。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "前兩次見不到人，劉備為什麼還要再去？",
-       "q_py": "qián liǎng cì jiàn bú dào rén liú bèi wèi shén me hái yào zài qù",
-       "q_en": "He couldn't meet him the first two times. Why did Liu Bei still go again?",
-       "keywords": [
-        "人才",
-        "誠意",
-        "誠心",
-        "诚意",
-        "尊重",
-        "需要",
-        "幫忙",
-        "幫助",
-        "有才能",
-        "有本事",
-        "聰明",
-        "重視"
-       ],
-       "answer": "因為劉備很需要諸葛亮這樣的人才，想用誠意打動他。",
-       "hint": "想一想諸葛亮是什麼樣的人。"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "現在我們用「三顧茅廬」形容什麼樣的事？",
-       "q_py": "xiàn zài wǒ men yòng sān gù máo lú xíng róng shén me yàng de shì",
-       "q_en": "Today, what kind of situation do we describe with \"three visits to the thatched cottage\"?",
-       "keywords": [
-        "誠心",
-        "誠意",
-        "诚心",
-        "诚意",
-        "邀請",
-        "邀请",
-        "請人",
-        "多次",
-        "真心",
-        "人才"
-       ],
-       "answer": "形容真心誠意、一再地去邀請有才能的人。",
-       "hint": "重點在「三次」和「誠意」。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得劉備的做法值得學習嗎？為什麼？",
-       "q_py": "nǐ jué de liú bèi de zuò fǎ zhí dé xué xí ma wèi shén me",
-       "q_en": "Do you think Liu Bei's approach is worth learning from? Why?",
-       "sample": "值得，因為他放下身分、有耐心又尊重人才，才能得到真心的幫助。",
-       "praise": "你的評價有理有據，很好！"
       }
      ]
     }
