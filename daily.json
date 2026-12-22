@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "days": [
+  {
+   "date": "2026-12-23",
+   "picks": {
+    "k": {
+     "id": "QFdfypEC8Ds",
+     "title": "佳佳老師說故事 EP228《貪心的獅子》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・不要貪心",
+     "why": "獅子什麼都想要，結果什麼都沒得到，情節簡單好懂，讓幼兒明白要知足、珍惜手上擁有的。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個故事裡，貪心的是哪一種動物？",
+       "q_py": "zhè ge gù shì lǐ tān xīn de shì nǎ yì zhǒng dòng wù",
+       "q_en": "In this story, which animal is greedy?",
+       "keywords": [
+        "獅子",
+        "狮子",
+        "獅",
+        "狮"
+       ],
+       "answer": "貪心的是獅子。",
+       "hint": "牠是森林之王喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "獅子最後有沒有吃到東西？",
+       "q_py": "shī zi zuì hòu yǒu méi yǒu chī dào dōng xi",
+       "q_en": "Did the lion get anything to eat in the end?",
+       "keywords": [
+        "沒有",
+        "没有",
+        "沒吃到",
+        "没吃到",
+        "什麼都沒",
+        "什么都没"
+       ],
+       "answer": "沒有，獅子最後什麼都沒吃到。",
+       "hint": "想一想故事的最後，獅子的肚子還餓不餓？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼獅子最後什麼都沒有吃到？",
+       "q_py": "wèi shén me shī zi zuì hòu shén me dōu méi yǒu chī dào",
+       "q_en": "Why did the lion end up with nothing to eat?",
+       "keywords": [
+        "貪心",
+        "贪心",
+        "都想要",
+        "太多",
+        "跑掉",
+        "跑走",
+        "逃",
+        "更大"
+       ],
+       "answer": "因為獅子太貪心，想要更多，結果原本的食物也跑掉了。",
+       "hint": "獅子是不是想要更多、更大的食物？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "keywords": [
+        "貪心",
+        "贪心",
+        "知足",
+        "滿足",
+        "满足",
+        "珍惜"
+       ],
+       "answer": "不要貪心，要珍惜已經擁有的東西。",
+       "hint": "獅子做錯了什麼事？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你有一個好吃的餅乾，又看到一個更大的，你會怎麼做？",
+       "q_py": "rú guǒ nǐ yǒu yí ge hǎo chī de bǐng gān yòu kàn dào yí ge gèng dà de nǐ huì zěn me zuò",
+       "q_en": "If you had a tasty cookie and then saw a bigger one, what would you do?",
+       "sample": "我會先好好吃完手上的餅乾，不要兩個都想搶。",
+       "praise": "你想得很好，懂得珍惜！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "Tlb4BGMmAEo",
+     "title": "寶吉祥成語故事 第四輯《虎頭蛇尾》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・做事要有始有終",
+     "why": "用老虎的大頭和蛇的細尾巴做比喻，形象好記，適合低年級學生學習做事要堅持到底。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「虎頭蛇尾」這個成語裡有哪兩種動物？",
+       "q_py": "hǔ tóu shé wěi zhè ge chéng yǔ lǐ yǒu nǎ liǎng zhǒng dòng wù",
+       "q_en": "Which two animals are in the idiom \"tiger's head, snake's tail\"?",
+       "keywords": [
+        "老虎",
+        "虎",
+        "蛇"
+       ],
+       "answer": "有老虎和蛇。",
+       "hint": "看看成語的第一個字和第三個字！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老虎的頭和蛇的尾巴，哪一個比較大？",
+       "q_py": "lǎo hǔ de tóu hé shé de wěi ba nǎ yí ge bǐ jiào dà",
+       "q_en": "Which is bigger: a tiger's head or a snake's tail?",
+       "keywords": [
+        "老虎的頭",
+        "老虎的头",
+        "虎頭",
+        "虎头",
+        "老虎"
+       ],
+       "answer": "老虎的頭比較大，蛇的尾巴又細又小。",
+       "hint": "想像一下老虎的大頭和蛇的尾巴。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼用「蛇尾」來形容事情的結尾？",
+       "q_py": "wèi shén me yòng shé wěi lái xíng róng shì qíng de jié wěi",
+       "q_en": "Why is a \"snake's tail\" used to describe the end of something?",
+       "keywords": [
+        "小",
+        "細",
+        "细",
+        "弱",
+        "沒力",
+        "没力",
+        "不好",
+        "草草"
+       ],
+       "answer": "因為蛇的尾巴又細又小，比喻後來做得很差、沒有力氣。",
+       "hint": "蛇的尾巴是粗粗大大的，還是細細小小的？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「虎頭蛇尾」是說一個人做事怎麼樣？",
+       "q_py": "hǔ tóu shé wěi shì shuō yí ge rén zuò shì zěn me yàng",
+       "q_en": "What does \"tiger's head, snake's tail\" say about how a person does things?",
+       "keywords": [
+        "開始",
+        "开始",
+        "後來",
+        "后来",
+        "不認真",
+        "不认真",
+        "沒做完",
+        "没做完",
+        "有始無終",
+        "有始无终",
+        "放棄",
+        "放弃",
+        "不堅持",
+        "不坚持"
+       ],
+       "answer": "比喻做事一開始很認真、很有氣勢，後來卻馬馬虎虎、沒有做完。",
+       "hint": "想一想：開始的時候和最後的時候一樣認真嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有虎頭蛇尾的經驗？下次你會怎麼做？",
+       "q_py": "nǐ yǒu méi yǒu hǔ tóu shé wěi de jīng yàn xià cì nǐ huì zěn me zuò",
+       "q_en": "Have you ever started something strong but not finished it well? What will you do next time?",
+       "sample": "我學鋼琴一開始每天練，後來就偷懶了。下次我會訂一個小目標，每天練十分鐘。",
+       "praise": "你很誠實，也想到好方法，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "6sjM54YfL5M",
+     "title": "寶吉祥成語故事 第四輯《夜以繼日》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・勤奮不懈",
+     "why": "成語源自《孟子》描寫周公日夜思考的典故，讓中高年級學生認識勤奮的態度，也思考努力與休息的平衡。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「夜以繼日」的意思是用晚上接著什麼？",
+       "q_py": "yè yǐ jì rì de yì si shì yòng wǎn shàng jiē zhe shén me",
+       "q_en": "\"Night continuing day\" means using the night to continue what?",
+       "keywords": [
+        "白天",
+        "白日",
+        "白晝",
+        "白昼",
+        "日"
+       ],
+       "answer": "用晚上接著白天，表示白天做完晚上還繼續做。",
+       "hint": "「日」在這裡是什麼時間？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "成語裡的「繼」是什麼意思？",
+       "q_py": "chéng yǔ lǐ de jì shì shén me yì si",
+       "q_en": "What does the character \"ji\" mean in this idiom?",
+       "keywords": [
+        "接",
+        "連",
+        "连",
+        "繼續",
+        "继续",
+        "接續",
+        "接续"
+       ],
+       "answer": "「繼」是接續、連下去的意思。",
+       "hint": "想想「繼續」這個詞。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "一個人為什麼會夜以繼日地做事？",
+       "q_py": "yí ge rén wèi shén me huì yè yǐ jì rì de zuò shì",
+       "q_en": "Why might a person work day and night?",
+       "keywords": [
+        "重要",
+        "急",
+        "趕",
+        "赶",
+        "認真",
+        "认真",
+        "努力",
+        "喜歡",
+        "喜欢",
+        "完成"
+       ],
+       "answer": "因為事情很重要或很急，他想認真把事情完成。",
+       "hint": "如果一件事非常重要，你會怎麼做？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「夜以繼日」可以用來形容什麼樣的態度？",
+       "q_py": "yè yǐ jì rì kě yǐ yòng lái xíng róng shén me yàng de tài dù",
+       "q_en": "What kind of attitude can \"night continuing day\" describe?",
+       "keywords": [
+        "努力",
+        "勤奮",
+        "勤奋",
+        "認真",
+        "认真",
+        "用功",
+        "不休息",
+        "辛苦",
+        "不停"
+       ],
+       "answer": "形容非常勤奮努力、日夜不停地做事的態度。",
+       "hint": "這個人是偷懶還是很努力？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得一直夜以繼日地工作好不好？為什麼？",
+       "q_py": "nǐ jué de yì zhí yè yǐ jì rì de gōng zuò hǎo bù hǎo wèi shén me",
+       "q_en": "Do you think it is good to always work day and night? Why?",
+       "sample": "努力很好，但一直不休息會累壞身體，所以要努力也要記得休息。",
+       "praise": "你能看到事情的兩面，想得很周到！"
+      }
+     ]
+    },
+    "m": {
+     "id": "rB4K2DzVdQM",
+     "title": "寶吉祥成語故事 第二輯《否極泰來》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語出處・《易經》否卦與泰卦",
+     "why": "成語出自《易經》的否卦與泰卦，適合中學生認識古代經典、理解「物極必反」的哲理，並學會面對困境。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「否」和「泰」原本是哪一本古書裡的卦名？",
+       "q_py": "pǐ hé tài yuán běn shì nǎ yì běn gǔ shū lǐ de guà míng",
+       "q_en": "\"Pi\" and \"Tai\" were originally names of hexagrams in which ancient book?",
+       "keywords": [
+        "易經",
+        "易经",
+        "周易"
+       ],
+       "answer": "出自《易經》（《周易》）。",
+       "hint": "這本書和八卦有關。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "成語裡的「泰」代表好運還是壞運？",
+       "q_py": "chéng yǔ lǐ de tài dài biǎo hǎo yùn hái shì huài yùn",
+       "q_en": "In this idiom, does \"tai\" stand for good luck or bad luck?",
+       "keywords": [
+        "好運",
+        "好运",
+        "順利",
+        "顺利",
+        "吉",
+        "平安",
+        "好"
+       ],
+       "answer": "「泰」代表好運、順利；「否」代表壞運、不順。",
+       "hint": "想想「國泰民安」的「泰」。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼說壞事到了極點，就會轉向好的一面？",
+       "q_py": "wèi shén me shuō huài shì dào le jí diǎn jiù huì zhuǎn xiàng hǎo de yí miàn",
+       "q_en": "Why do people say that when bad things reach their worst, they turn toward good?",
+       "keywords": [
+        "變化",
+        "变化",
+        "循環",
+        "循环",
+        "轉變",
+        "转变",
+        "不會一直",
+        "不会一直",
+        "物極必反",
+        "物极必反",
+        "輪流",
+        "轮流"
+       ],
+       "answer": "因為事物會不斷變化，到了極點就會往反方向發展，壞運不會一直持續。",
+       "hint": "事情會永遠不變嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「否極泰來」適合用在什麼樣的情況？",
+       "q_py": "pǐ jí tài lái shì hé yòng zài shén me yàng de qíng kuàng",
+       "q_en": "In what kind of situation is \"after the worst comes the best\" used?",
+       "keywords": [
+        "困難",
+        "困难",
+        "不順",
+        "不顺",
+        "倒楣",
+        "倒霉",
+        "低潮",
+        "壞事",
+        "坏事",
+        "轉好",
+        "转好",
+        "好轉",
+        "好转",
+        "逆境"
+       ],
+       "answer": "用在經歷一段很不順利的日子之後，情況終於好轉的時候。",
+       "hint": "先發生什麼，後來又變成怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你認為「否極泰來」這句話能帶給人什麼力量？請連結自己的經驗說說看。",
+       "q_py": "nǐ rèn wéi pǐ jí tài lái zhè jù huà néng dài gěi rén shén me lì liàng qǐng lián jié zì jǐ de jīng yàn shuō shuō kàn",
+       "q_en": "What strength can the saying \"after the worst comes the best\" give people? Connect it to your own experience.",
+       "sample": "它讓人在低潮時不放棄。我有一次考試考很差，很沮喪，但我調整讀書方法，下次就進步了。不過也要自己努力，好運不會自己掉下來。",
+       "praise": "你結合經驗又有自己的反思，很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-22",
    "picks": {
@@ -4158,323 +4532,6 @@
        "q_en": "What kind of person do you think Lin Xiangru was? Give an example from the story.",
        "sample": "他智勇雙全：看出秦王沒誠意就用計拿回璧，還敢以撞柱子威脅秦王，最後讓璧平安回到趙國。",
        "praise": "你的分析很有條理！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "picks": {
-    "k": {
-     "id": "NXe3cA8VwaU",
-     "title": "佳佳老師說故事 EP211《狐狸分肉》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・公平與不要爭吵",
-     "why": "簡單好懂的動物故事，讓小朋友明白好朋友之間要互相讓一讓，吵架只會讓別人佔便宜。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡是誰來幫忙分肉？",
-       "q_py": "gù shì lǐ shì shéi lái bāng máng fēn ròu",
-       "q_en": "In the story, who came to help divide the meat?",
-       "keywords": [
-        "狐狸"
-       ],
-       "answer": "是狐狸來幫忙分肉。",
-       "hint": "看看故事的名字就知道囉！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "大家要分的是什麼東西？",
-       "q_py": "dà jiā yào fēn de shì shén me dōng xi",
-       "q_en": "What was the thing everyone wanted to divide?",
-       "keywords": [
-        "肉"
-       ],
-       "answer": "大家要分的是一塊肉。",
-       "hint": "是可以吃的東西，故事名字裡也有喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼最後狐狸吃到最多的肉？",
-       "q_py": "wèi shén me zuì hòu hú li chī dào zuì duō de ròu",
-       "q_en": "Why did the fox get to eat the most meat in the end?",
-       "keywords": [
-        "咬",
-        "偷吃",
-        "自己吃",
-        "狡猾",
-        "騙",
-        "骗",
-        "不公平",
-        "吃掉"
-       ],
-       "answer": "因為狐狸假裝幫忙，一直把肉咬掉自己吃。",
-       "hint": "想一想，狐狸說要把肉分一樣多的時候，牠做了什麼？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story want to teach us?",
-       "sample": "朋友之間不要爭吵，要互相讓一讓，不然會被別人佔便宜。",
-       "praise": "你說得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你和好朋友只有一塊餅乾，你會怎麼分？",
-       "q_py": "rú guǒ nǐ hàn hǎo péng yǒu zhǐ yǒu yí kuài bǐng gān nǐ huì zěn me fēn",
-       "q_en": "If you and your good friend had only one cookie, how would you share it?",
-       "sample": "我會把餅乾分成一樣大的兩半，一人一半。",
-       "praise": "你真會分享，好棒！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "GrTidIyIFfg",
-     "title": "東雨成語小學堂 EP16《狐假虎威》",
-     "channel": "東雨文化",
-     "topic": "成語・不要仗勢欺人",
-     "why": "經典動物成語故事，情節有趣，適合低年級認識成語「狐假虎威」的意思。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事一開始，狐狸被哪一種動物抓住了？",
-       "q_py": "gù shì yì kāi shǐ hú li bèi nǎ yì zhǒng dòng wù zhuā zhù le",
-       "q_en": "At the beginning of the story, which animal caught the fox?",
-       "keywords": [
-        "老虎",
-        "虎"
-       ],
-       "answer": "狐狸被老虎抓住了。",
-       "hint": "是森林裡很厲害的大貓喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "其他動物看到狐狸和老虎走過來，牠們怎麼做？",
-       "q_py": "qí tā dòng wù kàn dào hú li hàn lǎo hǔ zǒu guò lái tā men zěn me zuò",
-       "q_en": "When the other animals saw the fox and the tiger coming, what did they do?",
-       "keywords": [
-        "跑",
-        "逃",
-        "躲",
-        "嚇"
-       ],
-       "answer": "其他動物都嚇得趕快逃跑了。",
-       "hint": "牠們是不是很害怕？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "森林裡的動物其實是怕誰？",
-       "q_py": "sēn lín lǐ de dòng wù qí shí shì pà shéi",
-       "q_en": "Who were the animals in the forest really afraid of?",
-       "keywords": [
-        "老虎",
-        "虎"
-       ],
-       "answer": "牠們其實是怕走在狐狸後面的老虎。",
-       "hint": "想一想，誰走在狐狸的後面？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「狐假虎威」的「假」是什麼意思？",
-       "q_py": "hú jiǎ hǔ wēi de jiǎ shì shén me yì si",
-       "q_en": "In the idiom 狐假虎威, what does 假 mean?",
-       "keywords": [
-        "借",
-        "利用",
-        "靠",
-        "憑"
-       ],
-       "answer": "「假」是「借」的意思，狐狸借老虎的威風來嚇別的動物。",
-       "hint": "不是「不真的」喔，是狐狸向老虎拿來用的東西。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得狐狸的做法好不好？為什麼？",
-       "q_py": "nǐ jué de hú li de zuò fǎ hǎo bù hǎo wèi shén me",
-       "q_en": "Do you think what the fox did was good? Why?",
-       "sample": "不好，因為狐狸靠別人的力量騙人、嚇人，不是真正的本領。",
-       "praise": "你有自己的看法，很好！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "Cdchy8Y-P2k",
-     "title": "成語任務 30｜黔驢技窮",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・真本領與虛張聲勢",
-     "why": "改編自柳宗元的寓言，故事短而有趣，適合中年級認識成語出處，學會看清事情的本質。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "老虎第一次看到驢子時，心裡覺得怎麼樣？",
-       "q_py": "lǎo hǔ dì yī cì kàn dào lǘ zi shí xīn lǐ jué de zěn me yàng",
-       "q_en": "When the tiger first saw the donkey, how did it feel?",
-       "keywords": [
-        "怕",
-        "害怕",
-        "神",
-        "厲害",
-        "嚇"
-       ],
-       "answer": "老虎覺得驢子又高又大，以為牠是很厲害的神獸，很害怕。",
-       "hint": "驢子又高又大，叫聲又很響亮喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "驢子生氣的時候，用什麼方法對付老虎？",
-       "q_py": "lǘ zi shēng qì de shí hòu yòng shén me fāng fǎ duì fù lǎo hǔ",
-       "q_en": "When the donkey got angry, what did it do to the tiger?",
-       "keywords": [
-        "踢",
-        "蹄",
-        "腳",
-        "踹"
-       ],
-       "answer": "驢子抬起腳去踢老虎。",
-       "hint": "是用腳做的動作！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼老虎後來一點也不怕驢子了？",
-       "q_py": "wèi shén me lǎo hǔ hòu lái yì diǎn yě bú pà lǘ zi le",
-       "q_en": "Why was the tiger no longer afraid of the donkey later?",
-       "keywords": [
-        "只會踢",
-        "沒有本領",
-        "沒本事",
-        "沒什麼本事",
-        "只會叫",
-        "沒有本事",
-        "不厲害"
-       ],
-       "answer": "因為老虎發現驢子只會叫和踢，沒有別的本領。",
-       "hint": "老虎觀察了很久，發現驢子會的東西多不多？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「黔驢技窮」現在用來比喻什麼？",
-       "q_py": "qián lǘ jì qióng xiàn zài yòng lái bǐ yù shén me",
-       "q_en": "What does the idiom 黔驢技窮 describe today?",
-       "keywords": [
-        "本領用完",
-        "本事用完",
-        "沒有辦法",
-        "沒辦法",
-        "用盡",
-        "用光",
-        "有限"
-       ],
-       "answer": "比喻僅有的一點本領已經用完，再也沒有辦法了。",
-       "hint": "「技」是本領，「窮」是用完的意思。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得老虎打敗驢子，是靠力氣大還是靠仔細觀察？為什麼？",
-       "q_py": "nǐ jué de lǎo hǔ dǎ bài lǘ zi shì kào lì qì dà hái shì kào zǐ xì guān chá wèi shén me",
-       "q_en": "Do you think the tiger beat the donkey because it was strong or because it observed carefully? Why?",
-       "sample": "靠仔細觀察，因為老虎一開始很怕，是慢慢試探、看清驢子沒有真本領，才敢撲上去。",
-       "praise": "你想得很仔細，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "U508UPuojL4",
-     "title": "成語任務 29｜狡兔三窟",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・戰國策・未雨綢繆",
-     "why": "出自《戰國策》馮諼為孟嘗君謀劃的故事，適合中學生認識成語出處，思考遠見與預留退路。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "馮諼是在誰的門下當食客？",
-       "q_py": "féng xuān shì zài shéi de mén xià dāng shí kè",
-       "q_en": "Whose household did Feng Xuan serve in as a retainer?",
-       "keywords": [
-        "孟嘗君",
-        "孟尝君",
-        "田文"
-       ],
-       "answer": "馮諼是戰國時齊國孟嘗君門下的食客。",
-       "hint": "他是戰國四公子之一。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "馮諼到薛地收債時，怎麼處理百姓的債券？",
-       "q_py": "féng xuān dào xuē dì shōu zhài shí zěn me chǔ lǐ bǎi xìng de zhài quàn",
-       "q_en": "When Feng Xuan went to Xue to collect debts, what did he do with the people's debt records?",
-       "keywords": [
-        "燒",
-        "烧",
-        "火"
-       ],
-       "answer": "他把債券全部燒掉了。",
-       "hint": "他用火做了一件事。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "孟嘗君失勢回到薛地時，百姓為什麼出城迎接他？",
-       "q_py": "mèng cháng jūn shī shì huí dào xuē dì shí bǎi xìng wèi shén me chū chéng yíng jiē tā",
-       "q_en": "When Lord Mengchang lost power and returned to Xue, why did the people come out to welcome him?",
-       "keywords": [
-        "燒",
-        "烧",
-        "債",
-        "债",
-        "恩",
-        "感激",
-        "民心",
-        "感謝"
-       ],
-       "answer": "因為馮諼替他燒了債券、免除百姓的債，百姓感激他的恩德。",
-       "hint": "想一想馮諼在薛地「買」回來的是什麼？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「狡兔三窟」比喻什麼？",
-       "q_py": "jiǎo tù sān kū bǐ yù shén me",
-       "q_en": "What does the idiom 狡兔三窟 compare to?",
-       "keywords": [
-        "退路",
-        "藏身",
-        "避禍",
-        "準備",
-        "后路",
-        "後路",
-        "安身"
-       ],
-       "answer": "比喻預先準備好多個藏身的地方或退路，以便躲避災禍。",
-       "hint": "兔子為什麼要挖三個洞？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "「狡兔三窟」的「狡」字原本有貶義，你覺得用在馮諼的謀劃上恰當嗎？為什麼？",
-       "q_py": "jiǎo tù sān kū de jiǎo zì yuán běn yǒu biǎn yì nǐ jué de yòng zài féng xuān de móu huà shàng qià dàng ma wèi shén me",
-       "q_en": "The word 狡 (crafty) in 狡兔三窟 is originally negative. Do you think it suits Feng Xuan's planning? Why?",
-       "sample": "我覺得恰當，「狡」在這裡強調機靈、有遠見，馮諼替孟嘗君預留退路是聰明的謀略，不是欺騙。",
-       "praise": "你能分析用詞的意味，很有見地！"
       }
      ]
     }
