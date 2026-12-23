@@ -1,6 +1,377 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "picks": {
+    "k": {
+     "id": "rPehTw50D-c",
+     "title": "佳佳老師說故事 EP157《狐狸與烏鴉》",
+     "channel": "佳佳老師說故事",
+     "topic": "伊索寓言・不要被甜言蜜語騙",
+     "why": "狐狸用好聽的話騙走烏鴉的肉，情節短又好懂，讓幼兒知道聽到誇獎也要想一想。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "烏鴉的嘴巴裡叼著什麼東西？",
+       "q_py": "wū yā de zuǐ ba lǐ diāo zhe shén me dōng xi",
+       "q_en": "What was the crow holding in its beak?",
+       "keywords": [
+        "肉",
+        "一塊肉",
+        "乳酪",
+        "奶酪",
+        "起司",
+        "食物"
+       ],
+       "answer": "烏鴉叼著一塊好吃的肉。",
+       "hint": "是一個好吃的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "是誰想要騙烏鴉？",
+       "q_py": "shì shéi xiǎng yào piàn wū yā",
+       "q_en": "Who wanted to trick the crow?",
+       "keywords": [
+        "狐狸",
+        "狐"
+       ],
+       "answer": "是狐狸想要騙烏鴉。",
+       "hint": "牠有一條毛茸茸的大尾巴！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "狐狸為什麼一直誇烏鴉唱歌好聽？",
+       "q_py": "hú li wèi shén me yì zhí kuā wū yā chàng gē hǎo tīng",
+       "q_en": "Why did the fox keep praising the crow's singing?",
+       "keywords": [
+        "肉",
+        "想吃",
+        "要吃",
+        "騙",
+        "骗",
+        "掉下來",
+        "掉下来",
+        "張開嘴",
+        "张开嘴"
+       ],
+       "answer": "因為狐狸想吃那塊肉，烏鴉一張嘴唱歌，肉就會掉下來。",
+       "hint": "狐狸是不是很想要烏鴉嘴裡的東西？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story teach us?",
+       "keywords": [
+        "好聽的話",
+        "好听的话",
+        "誇獎",
+        "夸奖",
+        "騙",
+        "骗",
+        "小心",
+        "驕傲",
+        "骄傲",
+        "甜言蜜語",
+        "甜言蜜语"
+       ],
+       "answer": "別人說好聽的話時要小心，不要一高興就上當。",
+       "hint": "烏鴉是怎麼被騙的？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是烏鴉，聽到狐狸誇你，你會怎麼做？",
+       "q_py": "rú guǒ nǐ shì wū yā tīng dào hú li kuā nǐ nǐ huì zěn me zuò",
+       "q_en": "If you were the crow and heard the fox praise you, what would you do?",
+       "sample": "我會先把肉吃完，或把肉放好再說謝謝，不會馬上張開嘴唱歌。",
+       "praise": "你想得很仔細，不容易被騙喔！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "MT1EChwcKTU",
+     "title": "金髮女孩與三隻熊｜FOOD超人故事世界",
+     "channel": "FOOD超人",
+     "topic": "童話・尊重別人的東西",
+     "why": "經典童話，三碗粥、三張椅子、三張床的重複情節好記好懂，適合低年級練習說出故事順序並討論禮貌。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "金髮女孩走進了誰的家？",
+       "q_py": "jīn fǎ nǚ hái zǒu jìn le shéi de jiā",
+       "q_en": "Whose house did the golden-haired girl walk into?",
+       "keywords": [
+        "熊",
+        "三隻熊",
+        "三只熊",
+        "熊家"
+       ],
+       "answer": "她走進了三隻熊的家。",
+       "hint": "這個家裡住著三隻毛茸茸的動物。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "金髮女孩在熊的家裡吃了什麼？",
+       "q_py": "jīn fǎ nǚ hái zài xióng de jiā lǐ chī le shén me",
+       "q_en": "What did the girl eat in the bears' house?",
+       "keywords": [
+        "粥",
+        "麥片粥",
+        "麦片粥",
+        "燕麥",
+        "燕麦",
+        "稀飯",
+        "稀饭"
+       ],
+       "answer": "她吃了小熊碗裡的粥。",
+       "hint": "桌上放著三碗熱熱的東西。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "三隻熊回家後，為什麼小熊很難過？",
+       "q_py": "sān zhī xióng huí jiā hòu wèi shén me xiǎo xióng hěn nán guò",
+       "q_en": "When the bears came home, why was the little bear sad?",
+       "keywords": [
+        "吃光",
+        "吃完",
+        "椅子",
+        "壞",
+        "坏",
+        "破",
+        "粥"
+       ],
+       "answer": "因為小熊的粥被吃光了，椅子也被坐壞了。",
+       "hint": "小熊的碗和椅子怎麼了？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事告訴我們，到別人家要注意什麼？",
+       "q_py": "zhè ge gù shì gào sù wǒ men dào bié rén jiā yào zhù yì shén me",
+       "q_en": "What does this story tell us to pay attention to at someone else's home?",
+       "keywords": [
+        "問",
+        "问",
+        "同意",
+        "允許",
+        "允许",
+        "禮貌",
+        "礼貌",
+        "不能亂",
+        "不能乱",
+        "尊重",
+        "隨便",
+        "随便"
+       ],
+       "answer": "沒有經過主人同意，不可以隨便用別人的東西。",
+       "hint": "金髮女孩有沒有先問過熊？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得金髮女孩的做法對不對？為什麼？",
+       "q_py": "nǐ jué de jīn fǎ nǚ hái de zuò fǎ duì bú duì wèi shén me",
+       "q_en": "Do you think what the golden-haired girl did was right? Why?",
+       "sample": "不對，她沒有問主人就吃別人的粥、坐壞椅子，應該要先問，做錯了也要道歉。",
+       "praise": "你會用規矩和禮貌來想事情，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "2dskAMoDG_c",
+     "title": "寶吉祥成語故事 第二輯《下筆成章、援筆立成》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語典故・曹植的文采",
+     "why": "透過曹植從小勤讀、當場寫賦的故事，一次學會兩個形容文思敏捷的成語，適合高年級練習寫作與用詞。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「下筆成章」這個成語說的是哪一位古人？",
+       "q_py": "xià bǐ chéng zhāng zhè ge chéng yǔ shuō de shì nǎ yí wèi gǔ rén",
+       "q_en": "Which ancient person is the idiom \"下筆成章\" about?",
+       "keywords": [
+        "曹植",
+        "曹子建",
+        "陳思王",
+        "陈思王"
+       ],
+       "answer": "說的是曹操的兒子曹植。",
+       "hint": "他是曹操的兒子，很會寫文章。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "曹操看了曹植的文章後，懷疑什麼？",
+       "q_py": "cáo cāo kàn le cáo zhí de wén zhāng hòu huái yí shén me",
+       "q_en": "After reading Cao Zhi's writing, what did Cao Cao suspect?",
+       "keywords": [
+        "別人寫",
+        "别人写",
+        "請人",
+        "请人",
+        "代寫",
+        "代写",
+        "找人"
+       ],
+       "answer": "曹操懷疑文章是請別人代寫的。",
+       "hint": "文章寫得太好了，曹操不太相信是他自己寫的。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "曹植為什麼能「援筆立成」，拿起筆馬上寫好文章？",
+       "q_py": "cáo zhí wèi shén me néng yuán bǐ lì chéng ná qǐ bǐ mǎ shàng xiě hǎo wén zhāng",
+       "q_en": "Why was Cao Zhi able to pick up a brush and finish writing right away?",
+       "keywords": [
+        "讀",
+        "读",
+        "背",
+        "書",
+        "书",
+        "練習",
+        "练习",
+        "用功",
+        "累積",
+        "累积"
+       ],
+       "answer": "因為他從小讀了很多詩文、勤於練習，肚子裡有很多學問。",
+       "hint": "他小時候讀了很多什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「下筆成章」和「援筆立成」都是在形容什麼？",
+       "q_py": "xià bǐ chéng zhāng hé yuán bǐ lì chéng dōu shì zài xíng róng shén me",
+       "q_en": "What do \"下筆成章\" and \"援筆立成\" both describe?",
+       "keywords": [
+        "寫得快",
+        "写得快",
+        "很快",
+        "文思敏捷",
+        "才華",
+        "才华",
+        "很會寫",
+        "很会写",
+        "文采"
+       ],
+       "answer": "都是形容文思敏捷、寫文章又快又好。",
+       "hint": "想一想曹植寫文章的速度。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得想要像曹植一樣很會寫作，可以怎麼做？",
+       "q_py": "nǐ jué de xiǎng yào xiàng cáo zhí yí yàng hěn huì xiě zuò kě yǐ zěn me zuò",
+       "q_en": "What do you think you could do to become as good at writing as Cao Zhi?",
+       "sample": "多讀書、多背好句子，每天寫一點日記，慢慢累積，寫作就會越來越快。",
+       "praise": "你的方法很實際，加油！"
+      }
+     ]
+    },
+    "m": {
+     "id": "HfHi4jUnOKY",
+     "title": "寶吉祥成語故事 第二輯《一字千金》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語出處・《呂氏春秋》",
+     "why": "呂不韋懸賞「增損一字者予千金」的典故，連結戰國歷史與《呂氏春秋》，適合中學生討論文字價值與權勢的關係。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「一字千金」的故事主角是戰國時代秦國的哪一位丞相？",
+       "q_py": "yí zì qiān jīn de gù shì zhǔ jiǎo shì zhàn guó shí dài qín guó de nǎ yí wèi chéng xiàng",
+       "q_en": "Who is the Qin chancellor at the center of the story of \"一字千金\"?",
+       "keywords": [
+        "呂不韋",
+        "吕不韦"
+       ],
+       "answer": "主角是秦國丞相呂不韋。",
+       "hint": "他姓呂，原本是個商人。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "呂不韋召集門客編成的書叫什麼名字？",
+       "q_py": "lǚ bù wéi zhào jí mén kè biān chéng de shū jiào shén me míng zi",
+       "q_en": "What was the name of the book Lü Buwei had his retainers compile?",
+       "keywords": [
+        "呂氏春秋",
+        "吕氏春秋",
+        "呂覽",
+        "吕览"
+       ],
+       "answer": "書名叫《呂氏春秋》。",
+       "hint": "書名裡有他的姓氏和一個季節名稱。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "呂不韋把書掛在城門，懸賞能改一個字就給千金，他真正的用意是什麼？",
+       "q_py": "lǚ bù wéi bǎ shū guà zài chéng mén xuán shǎng néng gǎi yí ge zì jiù gěi qiān jīn tā zhēn zhèng de yòng yì shì shén me",
+       "q_en": "Lü Buwei hung the book on the city gate and offered a thousand gold for changing one word. What was his real purpose?",
+       "keywords": [
+        "宣傳",
+        "宣传",
+        "名聲",
+        "名声",
+        "炫耀",
+        "完美",
+        "沒人能改",
+        "没人能改",
+        "權勢",
+        "权势",
+        "重視",
+        "重视"
+       ],
+       "answer": "他想宣傳這本書，顯示書寫得完美無缺，也提高自己的名聲。",
+       "hint": "他是真的希望有人來改，還是想讓大家知道這本書？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「一字千金」後來用來形容什麼？",
+       "q_py": "yí zì qiān jīn hòu lái yòng lái xíng róng shén me",
+       "q_en": "What did \"一字千金\" later come to describe?",
+       "keywords": [
+        "文章",
+        "文辭",
+        "文辞",
+        "精妙",
+        "價值",
+        "价值",
+        "珍貴",
+        "珍贵",
+        "寫得好",
+        "写得好",
+        "書法",
+        "书法"
+       ],
+       "answer": "形容文章或書法非常精妙、價值極高。",
+       "hint": "一個字就值千金，代表這些字怎麼樣？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "當時沒有人敢去改書裡的字，你認為是因為書真的完美，還是另有原因？請說說你的看法。",
+       "q_py": "dāng shí méi yǒu rén gǎn qù gǎi shū lǐ de zì nǐ rèn wéi shì yīn wèi shū zhēn de wán měi hái shì lìng yǒu yuán yīn qǐng shuō shuo nǐ de kàn fǎ",
+       "q_en": "At the time no one dared to change a word in the book. Do you think the book was truly perfect, or was there another reason? Share your view.",
+       "sample": "不一定完美，可能是因為呂不韋權力很大，大家怕得罪他，所以不敢改。這提醒我們評價作品要看內容，不要只看作者的地位。",
+       "praise": "你能從不同角度思考，很有見地！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-23",
    "picks": {
@@ -4199,339 +4570,6 @@
        "q_en": "In the internet age, can people still become \"frogs in a well\"? Share your opinion.",
        "sample": "會。如果只看自己喜歡的內容、只聽同樣的意見，眼界還是會變窄，所以要主動接觸不同的觀點。",
        "praise": "你的觀點很有深度！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "picks": {
-    "k": {
-     "id": "DxRZOFje2oE",
-     "title": "佳佳老師說故事 EP204《桃太郎》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・勇敢與合作",
-     "why": "經典民間故事，情節簡單又有冒險感，讓小朋友體會勇敢和朋友互相幫忙的力量。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "桃太郎是從什麼東西裡面跑出來的？",
-       "q_py": "táo tài láng shì cóng shén me dōng xi lǐ miàn pǎo chū lái de",
-       "q_en": "What did Momotaro come out of?",
-       "keywords": [
-        "桃子",
-        "桃"
-       ],
-       "answer": "桃太郎是從一顆大桃子裡面跑出來的。",
-       "hint": "看看他的名字裡有什麼水果！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "桃太郎帶了哪些動物朋友一起去？",
-       "q_py": "táo tài láng dài le nǎ xiē dòng wù péng yǒu yì qǐ qù",
-       "q_en": "Which animal friends went with Momotaro?",
-       "keywords": [
-        "狗",
-        "小狗",
-        "猴",
-        "猴子",
-        "雞",
-        "雉雞",
-        "野雞",
-        "鳥"
-       ],
-       "answer": "他帶了小狗、猴子和雉雞一起去。",
-       "hint": "有一隻會汪汪叫的動物喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼小動物願意跟著桃太郎一起去？",
-       "q_py": "wèi shén me xiǎo dòng wù yuàn yì gēn zhe táo tài láng yì qǐ qù",
-       "q_en": "Why were the little animals willing to go with Momotaro?",
-       "keywords": [
-        "糰子",
-        "丸子",
-        "團子",
-        "点心",
-        "點心",
-        "吃的",
-        "食物",
-        "分享",
-        "分給"
-       ],
-       "answer": "因為桃太郎把好吃的糰子分給牠們，牠們也想幫忙。",
-       "hint": "桃太郎給了牠們什麼好吃的東西？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "桃太郎和動物朋友們為什麼能成功？",
-       "q_py": "táo tài láng hé dòng wù péng yǒu men wèi shén me néng chéng gōng",
-       "q_en": "Why were Momotaro and his animal friends able to succeed?",
-       "sample": "因為大家很勇敢，又一起合作、互相幫忙。",
-       "praise": "你想得很仔細！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你是桃太郎，你會找誰當你的好幫手？為什麼？",
-       "q_py": "rú guǒ nǐ shì táo tài láng nǐ huì zhǎo shéi dāng nǐ de hǎo bāng shǒu wèi shén me",
-       "q_en": "If you were Momotaro, who would you choose as your helper? Why?",
-       "sample": "我會找我的好朋友，因為他很勇敢，也很會幫助別人。",
-       "praise": "好棒的想法！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "vsJJliOIsTI",
-     "title": "東雨寓言故事 EP8《誠實的樵夫》",
-     "channel": "東雨文化",
-     "topic": "寓言・誠實",
-     "why": "經典的金斧頭銀斧頭故事，情節對比清楚，適合低年級討論誠實與貪心。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "樵夫的什麼東西掉進了水裡？",
-       "q_py": "qiáo fū de shén me dōng xi diào jìn le shuǐ lǐ",
-       "q_en": "What did the woodcutter drop into the water?",
-       "keywords": [
-        "斧頭",
-        "斧",
-        "斧子",
-        "斧头"
-       ],
-       "answer": "樵夫的斧頭掉進了水裡。",
-       "hint": "是他砍柴時用的工具！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "樵夫的工作是做什麼？",
-       "q_py": "qiáo fū de gōng zuò shì zuò shén me",
-       "q_en": "What was the woodcutter's job?",
-       "keywords": [
-        "砍柴",
-        "砍樹",
-        "砍树",
-        "柴",
-        "木頭"
-       ],
-       "answer": "樵夫的工作是上山砍柴。",
-       "hint": "他每天拿著斧頭上山做什麼呢？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼樵夫可以得到金斧頭和銀斧頭？",
-       "q_py": "wèi shén me qiáo fū kě yǐ dé dào jīn fǔ tóu hé yín fǔ tóu",
-       "q_en": "Why did the woodcutter get the gold axe and the silver axe?",
-       "keywords": [
-        "誠實",
-        "诚实",
-        "說實話",
-        "说实话",
-        "不說謊",
-        "不说谎",
-        "老實",
-        "老实",
-        "不貪心"
-       ],
-       "answer": "因為他很誠實，說金斧頭和銀斧頭都不是他的。",
-       "hint": "他有沒有說謊呢？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story teach us?",
-       "sample": "做人要誠實，不可以貪心；誠實的人會得到好報。",
-       "praise": "說得真好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你撿到一個不是你的東西，你會怎麼做？為什麼？",
-       "q_py": "rú guǒ nǐ jiǎn dào yí ge bú shì nǐ de dōng xi nǐ huì zěn me zuò wèi shén me",
-       "q_en": "If you found something that wasn't yours, what would you do? Why?",
-       "sample": "我會交給老師或還給主人，因為不是自己的東西不能拿。",
-       "praise": "你是誠實的好孩子！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "o9shi0SD1oI",
-     "title": "寶吉祥成語故事 第三輯《葉公好龍》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語・表裡如一",
-     "why": "短小有趣的成語典故，讓中高年級認識「葉公好龍」的意思，學會分辨真心喜歡和表面喜歡。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "葉公最喜歡什麼？",
-       "q_py": "yè gōng zuì xǐ huān shén me",
-       "q_en": "What did Lord Ye like most?",
-       "keywords": [
-        "龍",
-        "龙"
-       ],
-       "answer": "葉公最喜歡龍。",
-       "hint": "看看成語裡的最後一個字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "真的龍來了以後，葉公怎麼樣了？",
-       "q_py": "zhēn de lóng lái le yǐ hòu yè gōng zěn me yàng le",
-       "q_en": "What happened to Lord Ye after the real dragon came?",
-       "keywords": [
-        "嚇",
-        "吓",
-        "跑",
-        "逃",
-        "怕",
-        "昏"
-       ],
-       "answer": "葉公嚇壞了，趕快逃走。",
-       "hint": "他是開心，還是害怕呢？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼真龍會來找葉公？",
-       "q_py": "wèi shén me zhēn lóng huì lái zhǎo yè gōng",
-       "q_en": "Why did the real dragon come to visit Lord Ye?",
-       "keywords": [
-        "喜歡",
-        "喜欢",
-        "聽說",
-        "听说",
-        "愛龍",
-        "爱龙",
-        "好龍",
-        "知道"
-       ],
-       "answer": "因為真龍聽說葉公非常喜歡龍，想來看看他。",
-       "hint": "真龍聽說了葉公的什麼事？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「葉公好龍」這個成語是用來形容什麼樣的人？",
-       "q_py": "yè gōng hào lóng zhè ge chéng yǔ shì yòng lái xíng róng shén me yàng de rén",
-       "q_en": "What kind of person does the idiom 葉公好龍 describe?",
-       "keywords": [
-        "假裝",
-        "假装",
-        "表面",
-        "嘴巴",
-        "口頭",
-        "口头",
-        "不是真",
-        "假"
-       ],
-       "answer": "形容嘴巴上說喜歡，其實並不是真心喜歡的人。",
-       "hint": "葉公是真的喜歡龍嗎？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你有沒有說自己喜歡一件事，但真的遇到時卻害怕的經驗？說說看。",
-       "q_py": "nǐ yǒu méi yǒu shuō zì jǐ xǐ huān yí jiàn shì dàn zhēn de yù dào shí què hài pà de jīng yàn shuō shuō kàn",
-       "q_en": "Have you ever said you liked something, but felt scared when you really faced it? Tell us about it.",
-       "sample": "我說喜歡游泳，可是第一次到深水區時很害怕；後來我慢慢練習，就不怕了。",
-       "praise": "謝謝你誠實分享！"
-      }
-     ]
-    },
-    "m": {
-     "id": "_r3gglHGsVM",
-     "title": "寶吉祥成語故事 第二輯《完璧歸趙》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語・《史記》・智勇雙全",
-     "why": "出自《史記・廉頗藺相如列傳》的經典典故，適合中學生認識戰國歷史，並討論藺相如的智慧與勇氣。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "秦王說要用什麼來換趙國的和氏璧？",
-       "q_py": "qín wáng shuō yào yòng shén me lái huàn zhào guó de hé shì bì",
-       "q_en": "What did the King of Qin offer in exchange for Zhao's He Shi jade?",
-       "keywords": [
-        "十五座城",
-        "十五城",
-        "城池",
-        "城"
-       ],
-       "answer": "秦王說要用十五座城來交換。",
-       "hint": "是一個很大的數字，和土地有關。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "趙王派誰帶著和氏璧去秦國？",
-       "q_py": "zhào wáng pài shéi dài zhe hé shì bì qù qín guó",
-       "q_en": "Whom did the King of Zhao send to Qin with the jade?",
-       "keywords": [
-        "藺相如",
-        "蔺相如",
-        "相如"
-       ],
-       "answer": "趙王派藺相如帶著和氏璧去秦國。",
-       "hint": "他就是這個故事的主角。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "藺相如為什麼要假裝說和氏璧上有瑕疵？",
-       "q_py": "lìn xiàng rú wèi shén me yào jiǎ zhuāng shuō hé shì bì shàng yǒu xiá cī",
-       "q_en": "Why did Lin Xiangru pretend there was a flaw in the jade?",
-       "keywords": [
-        "拿回",
-        "取回",
-        "要回",
-        "騙回",
-        "没有誠意",
-        "沒有誠意",
-        "不想給城",
-        "不给城",
-        "不給城"
-       ],
-       "answer": "因為他看出秦王沒有誠意交出城池，想藉機把璧拿回來。",
-       "hint": "想一想：秦王真的打算給城嗎？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「完璧歸趙」現在用來比喻什麼？",
-       "q_py": "wán bì guī zhào xiàn zài yòng lái bǐ yù shén me",
-       "q_en": "What does the idiom 完璧歸趙 mean today?",
-       "keywords": [
-        "歸還",
-        "归还",
-        "還給",
-        "还给",
-        "完整",
-        "完好",
-        "原物"
-       ],
-       "answer": "比喻把原來的東西完好無缺地歸還給主人。",
-       "hint": "「完」是完整，「歸」是送回去。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得藺相如是一個怎樣的人？請從故事中舉例說明。",
-       "q_py": "nǐ jué de lìn xiàng rú shì yí ge zěn yàng de rén qǐng cóng gù shì zhōng jǔ lì shuō míng",
-       "q_en": "What kind of person do you think Lin Xiangru was? Give an example from the story.",
-       "sample": "他智勇雙全：看出秦王沒誠意就用計拿回璧，還敢以撞柱子威脅秦王，最後讓璧平安回到趙國。",
-       "praise": "你的分析很有條理！"
       }
      ]
     }
