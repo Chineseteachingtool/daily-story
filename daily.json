@@ -1,6 +1,402 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "picks": {
+    "k": {
+     "id": "_ZK7ARj7gGU",
+     "title": "小熊不刷牙【晚安寶貝睡前故事】",
+     "channel": "晚安寶貝睡前故事",
+     "topic": "繪本・生活習慣・刷牙",
+     "why": "睡前繪本講小熊不刷牙的後果，貼近幼兒每天的生活，幫孩子養成早晚刷牙的好習慣。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡是誰不想刷牙？",
+       "q_py": "gù shì lǐ shì shéi bù xiǎng shuā yá",
+       "q_en": "In the story, who didn't want to brush his teeth?",
+       "keywords": [
+        "小熊",
+        "熊"
+       ],
+       "answer": "是小熊不想刷牙。",
+       "hint": "是一隻毛茸茸的小動物喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "小熊不刷牙，後來牙齒怎麼了？",
+       "q_py": "xiǎo xióng bù shuā yá hòu lái yá chǐ zěn me le",
+       "q_en": "The little bear didn't brush his teeth. What happened to his teeth later?",
+       "keywords": [
+        "痛",
+        "疼",
+        "蛀牙",
+        "牙痛",
+        "壞",
+        "坏",
+        "蟲",
+        "虫",
+        "黑"
+       ],
+       "answer": "小熊的牙齒蛀掉了，很痛。",
+       "hint": "牙齒會覺得舒服還是不舒服？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "小熊為什麼後來願意刷牙了？",
+       "q_py": "xiǎo xióng wèi shén me hòu lái yuàn yì shuā yá le",
+       "q_en": "Why was the little bear willing to brush his teeth later?",
+       "keywords": [
+        "痛",
+        "疼",
+        "蛀牙",
+        "不想再痛",
+        "健康",
+        "乾淨",
+        "干净",
+        "知道",
+        "醫生",
+        "医生"
+       ],
+       "answer": "因為牙齒痛過，小熊知道不刷牙會蛀牙，所以願意刷牙了。",
+       "hint": "想一想，牙齒痛的時候舒服嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事告訴我們要養成什麼好習慣？",
+       "q_py": "zhè ge gù shì gào sù wǒ men yào yǎng chéng shén me hǎo xí guàn",
+       "q_en": "What good habit does this story tell us to build?",
+       "keywords": [
+        "刷牙",
+        "每天刷牙",
+        "早晚刷牙",
+        "愛乾淨",
+        "爱干净",
+        "保護牙齒",
+        "保护牙齿"
+       ],
+       "answer": "要每天早晚刷牙，保護牙齒。",
+       "hint": "跟故事的名字有關喔！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你每天什麼時候刷牙？你喜歡刷牙嗎？",
+       "q_py": "nǐ měi tiān shén me shí hòu shuā yá nǐ xǐ huān shuā yá ma",
+       "q_en": "When do you brush your teeth every day? Do you like brushing your teeth?",
+       "sample": "我早上起床和晚上睡覺前都會刷牙，刷完牙嘴巴香香的，我很喜歡。",
+       "praise": "你會照顧自己的牙齒，真棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "tir5Cffy5PI",
+     "title": "螞蟻與蚱蜢",
+     "channel": "FOOD超人",
+     "topic": "伊索寓言・未雨綢繆",
+     "why": "經典伊索寓言，勤勞的螞蟻和貪玩的蚱蜢對比鮮明，適合低年級討論「提早準備」的道理。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "夏天的時候，螞蟻在忙著做什麼？",
+       "q_py": "xià tiān de shí hòu mǎ yǐ zài máng zhe zuò shén me",
+       "q_en": "In summer, what were the ants busy doing?",
+       "keywords": [
+        "搬食物",
+        "存糧",
+        "存粮",
+        "儲存",
+        "储存",
+        "食物",
+        "糧食",
+        "粮食",
+        "搬"
+       ],
+       "answer": "螞蟻忙著搬食物、存糧食，準備過冬。",
+       "hint": "牠們一直在搬東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "夏天的時候，蚱蜢在做什麼？",
+       "q_py": "xià tiān de shí hòu zhà měng zài zuò shén me",
+       "q_en": "In summer, what was the grasshopper doing?",
+       "keywords": [
+        "唱歌",
+        "玩",
+        "彈琴",
+        "弹琴",
+        "跳舞",
+        "休息",
+        "睡覺",
+        "睡觉",
+        "拉琴"
+       ],
+       "answer": "蚱蜢整天唱歌、玩耍。",
+       "hint": "牠過得很輕鬆、很快樂！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "冬天來了，蚱蜢為什麼又冷又餓？",
+       "q_py": "dōng tiān lái le zhà měng wèi shén me yòu lěng yòu è",
+       "q_en": "When winter came, why was the grasshopper cold and hungry?",
+       "keywords": [
+        "沒有準備",
+        "没有准备",
+        "沒存",
+        "没存",
+        "沒有存",
+        "没有存",
+        "只顧著玩",
+        "只顾着玩",
+        "沒有食物",
+        "没有食物",
+        "貪玩",
+        "贪玩"
+       ],
+       "answer": "因為蚱蜢夏天只顧著玩，沒有存食物，冬天就沒東西吃。",
+       "hint": "想想蚱蜢夏天有沒有存食物？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "這個故事想告訴我們什麼道理？",
+       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
+       "q_en": "What lesson does this story want to teach us?",
+       "keywords": [
+        "準備",
+        "准备",
+        "未雨綢繆",
+        "未雨绸缪",
+        "勤勞",
+        "勤劳",
+        "努力",
+        "提早",
+        "計畫",
+        "计划"
+       ],
+       "answer": "做事要勤勞，提早做好準備，才不會到時候手忙腳亂。",
+       "hint": "螞蟻和蚱蜢，誰的做法比較好？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是螞蟻，冬天時蚱蜢來敲門，你會怎麼做？為什麼？",
+       "q_py": "rú guǒ nǐ shì mǎ yǐ dōng tiān shí zhà měng lái qiāo mén nǐ huì zěn me zuò wèi shén me",
+       "q_en": "If you were the ant and the grasshopper knocked on your door in winter, what would you do? Why?",
+       "sample": "我會分一點食物給牠，因為牠很可憐，但我也會請牠明年夏天一起工作、提早準備。",
+       "praise": "你很會替別人著想，說得很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "jUi5u_MwnhQ",
+     "title": "《女媧補天》給孩子的神話－山海經 第2集",
+     "channel": "森林圖書館童書",
+     "topic": "中國神話・女媧補天",
+     "why": "用繪本動畫講經典神話女媧補天，故事完整、用詞淺白，適合中高年級認識中國神話與先民想像。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "天破了一個大洞時，是誰出來補天？",
+       "q_py": "tiān pò le yí ge dà dòng shí shì shéi chū lái bǔ tiān",
+       "q_en": "When there was a big hole in the sky, who came to mend it?",
+       "keywords": [
+        "女媧",
+        "女娲"
+       ],
+       "answer": "是女媧出來補天。",
+       "hint": "她就是用泥土造人的那位女神。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "女媧用什麼東西來補天？",
+       "q_py": "nǚ wā yòng shén me dōng xi lái bǔ tiān",
+       "q_en": "What did Nüwa use to mend the sky?",
+       "keywords": [
+        "石頭",
+        "石头",
+        "五色石",
+        "五彩石",
+        "彩色石頭",
+        "彩色石头",
+        "煉石",
+        "炼石",
+        "石"
+       ],
+       "answer": "女媧煉了五彩的石頭來補天。",
+       "hint": "是一種五顏六色的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "天破了以後，人們的生活為什麼會很痛苦？",
+       "q_py": "tiān pò le yǐ hòu rén men de shēng huó wèi shén me huì hěn tòng kǔ",
+       "q_en": "After the sky broke, why was life so hard for people?",
+       "keywords": [
+        "大水",
+        "洪水",
+        "火",
+        "野獸",
+        "野兽",
+        "猛獸",
+        "猛兽",
+        "下雨",
+        "災難",
+        "灾难",
+        "危險",
+        "危险"
+       ],
+       "answer": "因為天破了以後大水、大火和猛獸到處傷人，人們沒辦法好好生活。",
+       "hint": "天破了，會有什麼災難跑出來？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "從這個故事看，女媧是一位怎樣的神？",
+       "q_py": "cóng zhè ge gù shì kàn nǚ wā shì yí wèi zěn yàng de shén",
+       "q_en": "Based on this story, what kind of goddess is Nüwa?",
+       "keywords": [
+        "勇敢",
+        "善良",
+        "愛護",
+        "爱护",
+        "保護",
+        "保护",
+        "偉大",
+        "伟大",
+        "關心",
+        "关心",
+        "負責",
+        "负责",
+        "慈愛",
+        "慈爱",
+        "辛苦"
+       ],
+       "answer": "女媧勇敢、善良，愛護人類，願意辛苦地拯救大家。",
+       "hint": "她為什麼願意這麼辛苦地補天？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "古人為什麼要編出女媧補天這樣的神話？你覺得這個故事有什麼意義？",
+       "q_py": "gǔ rén wèi shén me yào biān chū nǚ wā bǔ tiān zhè yàng de shén huà nǐ jué de zhè ge gù shì yǒu shén me yì yì",
+       "q_en": "Why do you think ancient people made up myths like Nüwa mending the sky? What meaning does this story have for you?",
+       "sample": "古人遇到大水、地震不知道原因，就用神話來解釋，也表達希望有人保護大家；這個故事讓我知道遇到困難要勇敢面對。",
+       "praise": "你能想到神話背後的用意，很有想法！"
+      }
+     ]
+    },
+    "m": {
+     "id": "x-TGuq9clD4",
+     "title": "《成語故事》臥薪嘗膽 要發憤圖強",
+     "channel": "《成語故事》卡通動畫系列",
+     "topic": "成語出處・《史記》吳越爭霸",
+     "why": "越王勾踐「臥薪嘗膽」終於復國的典故，連結春秋吳越歷史，適合中學生討論忍辱、毅力與復仇的代價。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「臥薪嘗膽」故事中，打了敗仗後忍辱復國的是哪一國的國王？",
+       "q_py": "wò xīn cháng dǎn gù shì zhōng dǎ le bài zhàng hòu rěn rù fù guó de shì nǎ yì guó de guó wáng",
+       "q_en": "In the story of \"臥薪嘗膽\", which state's king endured humiliation after defeat and later restored his state?",
+       "keywords": [
+        "越王",
+        "勾踐",
+        "勾践",
+        "越國",
+        "越国",
+        "越"
+       ],
+       "answer": "是越國的國王勾踐。",
+       "hint": "他的名字叫勾踐。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "越王的敵人是哪一位國王？",
+       "q_py": "yuè wáng de dí rén shì nǎ yí wèi guó wáng",
+       "q_en": "Which king was the King of Yue's enemy?",
+       "keywords": [
+        "夫差",
+        "吳王",
+        "吴王",
+        "吳國",
+        "吴国"
+       ],
+       "answer": "越王的敵人是吳王夫差。",
+       "hint": "他是吳國的國王。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "勾踐為什麼每天要睡在柴草上、嘗苦膽？",
+       "q_py": "gōu jiàn wèi shén me měi tiān yào shuì zài chái cǎo shàng cháng kǔ dǎn",
+       "q_en": "Why did Goujian sleep on brushwood and taste bitter gall every day?",
+       "keywords": [
+        "不忘",
+        "恥辱",
+        "耻辱",
+        "報仇",
+        "报仇",
+        "提醒",
+        "復國",
+        "复国",
+        "警惕",
+        "激勵",
+        "激励",
+        "雪恥",
+        "雪耻"
+       ],
+       "answer": "他要用苦來提醒自己不忘戰敗的恥辱，激勵自己發憤圖強、報仇復國。",
+       "hint": "苦苦的味道能讓他記住什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「臥薪嘗膽」這個成語現在用來形容什麼樣的人？",
+       "q_py": "wò xīn cháng dǎn zhè ge chéng yǔ xiàn zài yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person is the idiom \"臥薪嘗膽\" used to describe today?",
+       "keywords": [
+        "刻苦",
+        "發憤",
+        "发愤",
+        "奮發",
+        "奋发",
+        "自強",
+        "自强",
+        "忍耐",
+        "吃苦",
+        "努力",
+        "不忘",
+        "圖強",
+        "图强"
+       ],
+       "answer": "形容人刻苦自勵、發憤圖強，為了目標忍耐吃苦。",
+       "hint": "影片標題已經給了提示：要發憤＿＿。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "勾踐為了復國忍受屈辱，你認為這種做法值得學習嗎？請結合生活經驗說說看。",
+       "q_py": "gōu jiàn wèi le fù guó rěn shòu qū rù nǐ rèn wéi zhè zhǒng zuò fǎ zhí dé xué xí ma qǐng jié hé shēng huó jīng yàn shuō shuo kàn",
+       "q_en": "Goujian endured humiliation to restore his state. Do you think this is worth learning from? Explain with your own life experience.",
+       "sample": "他的毅力值得學習，像我考試失利後也會記住教訓、每天多練習；但一心只想報仇也可能讓人變得狹隘，目標應該放在讓自己變好。",
+       "praise": "你能看見做法的優點和限制，思考很成熟！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-24",
    "picks": {
@@ -4263,312 +4659,6 @@
        "q_py": "kē jì yì zhí zài biàn xué xí fāng fǎ yě gāi gǎi biàn ma qǐng yòng zhè ge chéng yǔ shuō shuō nǐ de kàn fǎ",
        "q_en": "Technology keeps changing — should learning methods change too? Use this idiom to share your view.",
        "sample": "應該改變。如果世界在變，我們還死守舊方法，就像刻舟求劍；但好的基本功也要保留，要有判斷地調整。",
-       "praise": "你的觀點很有深度！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "picks": {
-    "k": {
-     "id": "il_BZ4yybqk",
-     "title": "東雨寓言故事 EP12《黑羊與白羊》",
-     "channel": "東雨文化",
-     "topic": "寓言・禮讓",
-     "why": "情節短又好懂，兩隻羊在窄橋上互不相讓的畫面，很適合讓小朋友學會禮讓和排隊。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡有哪兩隻動物？",
-       "q_py": "gù shì lǐ yǒu nǎ liǎng zhī dòng wù",
-       "q_en": "Which two animals are in the story?",
-       "keywords": [
-        "羊",
-        "黑羊",
-        "白羊",
-        "山羊"
-       ],
-       "answer": "有一隻黑羊和一隻白羊。",
-       "hint": "看看故事的名字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "黑羊和白羊在哪裡遇到了？",
-       "q_py": "hēi yáng hé bái yáng zài nǎ lǐ yù dào le",
-       "q_en": "Where did the black goat and the white goat meet?",
-       "keywords": [
-        "橋",
-        "獨木橋",
-        "小橋",
-        "河"
-       ],
-       "answer": "牠們在一座窄窄的小橋上遇到了。",
-       "hint": "那個地方下面有河水喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼兩隻羊最後都掉到水裡？",
-       "q_py": "wèi shén me liǎng zhī yáng zuì hòu dōu diào dào shuǐ lǐ",
-       "q_en": "Why did both goats fall into the water in the end?",
-       "keywords": [
-        "不讓",
-        "不肯讓",
-        "誰也不讓",
-        "互不相讓",
-        "擠",
-        "撞",
-        "頂",
-        "吵架",
-        "打架"
-       ],
-       "answer": "因為牠們誰也不肯讓誰，在橋上互相頂來頂去，就一起掉下去了。",
-       "hint": "牠們有沒有讓對方先走？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story teach us?",
-       "sample": "要懂得禮讓，大家互相讓一讓，才不會兩個人都吃虧。",
-       "praise": "你想得很清楚！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你和朋友都想先溜滑梯，你會怎麼做？",
-       "q_py": "rú guǒ nǐ hé péng yǒu dōu xiǎng xiān liū huá tī nǐ huì zěn me zuò",
-       "q_en": "If you and your friend both want to go down the slide first, what would you do?",
-       "sample": "我會讓朋友先溜，或是我們排隊輪流玩。",
-       "praise": "你真是會禮讓的好孩子！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "5QP0x44csws",
-     "title": "東雨寓言故事 EP6《自大的蚊子》",
-     "channel": "東雨文化",
-     "topic": "寓言・謙虛",
-     "why": "經典伊索寓言，小蚊子打贏獅子卻得意忘形，讓低年級孩子明白「謙虛」的重要。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "蚊子向哪一種大動物挑戰？",
-       "q_py": "wén zi xiàng nǎ yì zhǒng dà dòng wù tiǎo zhàn",
-       "q_en": "Which big animal did the mosquito challenge?",
-       "keywords": [
-        "獅子",
-        "狮子"
-       ],
-       "answer": "蚊子向獅子挑戰。",
-       "hint": "牠是森林之王喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "蚊子贏了以後，被什麼東西抓住了？",
-       "q_py": "wén zi yíng le yǐ hòu bèi shén me dōng xi zhuā zhù le",
-       "q_en": "After the mosquito won, what caught it?",
-       "keywords": [
-        "蜘蛛",
-        "蜘蛛網",
-        "蛛網",
-        "網"
-       ],
-       "answer": "蚊子被蜘蛛網黏住，被蜘蛛抓住了。",
-       "hint": "是一張黏黏的網！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "蚊子為什麼沒有注意到前面的危險？",
-       "q_py": "wén zi wèi shén me méi yǒu zhù yì dào qián miàn de wéi xiǎn",
-       "q_en": "Why didn't the mosquito notice the danger ahead?",
-       "keywords": [
-        "驕傲",
-        "得意",
-        "自大",
-        "炫耀",
-        "太高興",
-        "了不起"
-       ],
-       "answer": "因為牠打贏獅子後太得意、太驕傲，只顧著炫耀。",
-       "hint": "想想故事名字裡形容蚊子的詞。"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "故事的名字為什麼叫「自大的蚊子」？",
-       "q_py": "gù shì de míng zi wèi shén me jiào zì dà de wén zi",
-       "q_en": "Why is the story called \"The Arrogant Mosquito\"?",
-       "sample": "因為蚊子覺得自己最厲害，看不起別人，結果反而被蜘蛛抓住，告訴我們要謙虛。",
-       "praise": "你把整個故事連起來想了，很棒！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得做好一件事以後，應該怎麼做才好？為什麼？",
-       "q_py": "nǐ jué de zuò hǎo yí jiàn shì yǐ hòu yīng gāi zěn me zuò cái hǎo wèi shén me",
-       "q_en": "After you do something well, what do you think is the best thing to do? Why?",
-       "sample": "可以開心，但不要驕傲，要繼續小心、繼續努力，才不會像蚊子一樣出事。",
-       "praise": "你有自己的想法，很好！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "u_49VoOD8Lo",
-     "title": "「看動畫．學歷史」第九集：孫中山（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・孫中山",
-     "why": "大學製作的普通話歷史動畫，用故事認識孫中山與推翻帝制的歷史，適合高年級建立歷史概念。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孫中山年輕的時候學的是什麼？",
-       "q_py": "sūn zhōng shān nián qīng de shí hòu xué de shì shén me",
-       "q_en": "What did Sun Yat-sen study when he was young?",
-       "keywords": [
-        "醫",
-        "醫學",
-        "醫生",
-        "行醫",
-        "医"
-       ],
-       "answer": "孫中山學的是醫學，當過醫生。",
-       "hint": "他本來是幫人看病的。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孫中山帶領大家推翻了哪一個朝代？",
-       "q_py": "sūn zhōng shān dài lǐng dà jiā tuī fān le nǎ yí ge cháo dài",
-       "q_en": "Which dynasty did Sun Yat-sen lead people to overthrow?",
-       "keywords": [
-        "清",
-        "清朝",
-        "滿清"
-       ],
-       "answer": "他帶領革命推翻了清朝。",
-       "hint": "這是中國最後一個朝代。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "孫中山為什麼放下醫生的工作，去做革命？",
-       "q_py": "sūn zhōng shān wèi shén me fàng xià yī shēng de gōng zuò qù zuò gé mìng",
-       "q_en": "Why did Sun Yat-sen give up being a doctor to start a revolution?",
-       "keywords": [
-        "救國",
-        "國家",
-        "人民",
-        "百姓",
-        "落後",
-        "腐敗",
-        "改變",
-        "救中國"
-       ],
-       "answer": "因為他覺得國家很落後、人民很苦，醫生只能救少數人，革命才能救國家。",
-       "hint": "他想救的不只是病人，還有什麼？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "從孫中山的故事裡，你看到他有哪些特質？",
-       "q_py": "cóng sūn zhōng shān de gù shì lǐ nǐ kàn dào tā yǒu nǎ xiē tè zhí",
-       "q_en": "From Sun Yat-sen's story, what qualities do you see in him?",
-       "sample": "他很有理想、愛國，失敗很多次也不放棄，非常堅持。",
-       "praise": "你整理得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "孫中山失敗了很多次還繼續努力，你覺得值得嗎？為什麼？",
-       "q_py": "sūn zhōng shān shī bài le hěn duō cì hái jì xù nǔ lì nǐ jué de zhí dé ma wèi shén me",
-       "q_en": "Sun Yat-sen failed many times but kept trying. Do you think it was worth it? Why?",
-       "sample": "值得，因為只要目標是對的，堅持下去就有機會成功，像我練習樂器也一樣。",
-       "praise": "你有自己的看法，很好！"
-      }
-     ]
-    },
-    "m": {
-     "id": "iuqCSeAXvos",
-     "title": "成語任務 19｜井底之蛙",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語・眼界與謙虛",
-     "why": "從《莊子・秋水》的故事認識「井底之蛙」，引導中學生反思眼界與自滿。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "井底之蛙這個成語故事裡，青蛙住在什麼地方？",
-       "q_py": "jǐng dǐ zhī wā zhè ge chéng yǔ gù shì lǐ qīng wā zhù zài shén me dì fāng",
-       "q_en": "In the story behind this idiom, where does the frog live?",
-       "keywords": [
-        "井",
-        "井底",
-        "廢井",
-        "水井",
-        "枯井"
-       ],
-       "answer": "青蛙住在一口井的井底。",
-       "hint": "答案就在成語裡。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "這個成語出自哪一本古書？",
-       "q_py": "zhè ge chéng yǔ chū zì nǎ yì běn gǔ shū",
-       "q_en": "Which ancient book does this idiom come from?",
-       "keywords": [
-        "莊子",
-        "庄子",
-        "秋水"
-       ],
-       "answer": "出自《莊子・秋水》。",
-       "hint": "作者是道家的代表人物之一。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "青蛙為什麼覺得自己住的地方是最好的？",
-       "q_py": "qīng wā wèi shén me jué de zì jǐ zhù de dì fāng shì zuì hǎo de",
-       "q_en": "Why did the frog think its home was the best place?",
-       "keywords": [
-        "沒見過",
-        "沒看過",
-        "看不到",
-        "只看到",
-        "見識",
-        "眼界",
-        "天空",
-        "外面"
-       ],
-       "answer": "因為牠一直待在井裡，只看得到井口那一小片天，沒見過外面的世界。",
-       "hint": "牠從井底往上看，能看到多大的天空？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「井底之蛙」現在用來形容什麼樣的人？請造一個句子。",
-       "q_py": "jǐng dǐ zhī wā xiàn zài yòng lái xíng róng shén me yàng de rén qǐng zào yí ge jù zi",
-       "q_en": "What kind of person does \"a frog at the bottom of a well\" describe today? Make a sentence with it.",
-       "sample": "形容見識狹窄又自以為是的人。例句：只讀課本不看世界，很容易變成井底之蛙。",
-       "praise": "你理解得很透徹！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "在網路時代，人還會變成井底之蛙嗎？請說說你的看法。",
-       "q_py": "zài wǎng lù shí dài rén hái huì biàn chéng jǐng dǐ zhī wā ma qǐng shuō shuō nǐ de kàn fǎ",
-       "q_en": "In the internet age, can people still become \"frogs in a well\"? Share your opinion.",
-       "sample": "會。如果只看自己喜歡的內容、只聽同樣的意見，眼界還是會變窄，所以要主動接觸不同的觀點。",
        "praise": "你的觀點很有深度！"
       }
      ]
