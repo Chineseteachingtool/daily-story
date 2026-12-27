@@ -1,6 +1,351 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "picks": {
+    "k": {
+     "id": "5WCufDcfynU",
+     "title": "兒童有聲繪本故事《阿文的小毯子》",
+     "channel": "格子酱讲绘本",
+     "topic": "繪本・成長與安全感",
+     "why": "經典繪本，講孩子捨不得心愛小毯子的心情，貼近幼兒生活，也讓孩子看見長大可以慢慢來。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "阿文最喜歡的東西是什麼？",
+       "q_py": "ā wén zuì xǐ huān de dōng xi shì shén me",
+       "q_en": "What is Owen's favorite thing?",
+       "keywords": [
+        "毯子",
+        "小毯子",
+        "被子",
+        "毯"
+       ],
+       "answer": "阿文最喜歡他的小毯子。",
+       "hint": "是他每天都帶在身邊、軟軟的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "最後，媽媽把小毯子變成了什麼？",
+       "q_py": "zuì hòu mā ma bǎ xiǎo tǎn zi biàn chéng le shén me",
+       "q_en": "In the end, what did Mom turn the little blanket into?",
+       "keywords": [
+        "手帕",
+        "小手帕",
+        "手巾",
+        "帕子"
+       ],
+       "answer": "媽媽把小毯子剪開、縫成好多條小手帕。",
+       "hint": "是可以放進口袋裡的小東西！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼阿文不想和小毯子分開？",
+       "q_py": "wèi shén me ā wén bù xiǎng hé xiǎo tǎn zi fēn kāi",
+       "q_en": "Why didn't Owen want to be apart from his blanket?",
+       "keywords": [
+        "喜歡",
+        "安心",
+        "陪",
+        "舒服",
+        "好朋友",
+        "放心",
+        "愛"
+       ],
+       "answer": "因為小毯子一直陪著他，抱著它讓他覺得安心、舒服。",
+       "hint": "想一想，小毯子陪阿文做了哪些事？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "媽媽想的辦法，為什麼讓阿文很開心？",
+       "q_py": "mā ma xiǎng de bàn fǎ wèi shén me ràng ā wén hěn kāi xīn",
+       "q_en": "Why did Mom's idea make Owen so happy?",
+       "sample": "因為阿文不用丟掉小毯子，還可以把小手帕帶去上學，一直陪著他。",
+       "praise": "你想得很仔細，真棒！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你有沒有像阿文一樣，很捨不得的東西？是什麼？",
+       "q_py": "nǐ yǒu méi yǒu xiàng ā wén yí yàng hěn shě bù dé de dōng xi shì shén me",
+       "q_en": "Do you have something you can't bear to give up, like Owen? What is it?",
+       "sample": "我有一隻小熊，我每天晚上都要抱著它睡覺。",
+       "praise": "謝謝你和大家分享你的寶貝！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "sUVZNTChH54",
+     "title": "長髮公主｜FOOD超人故事世界",
+     "channel": "FOOD超人",
+     "topic": "童話・勇氣與自由",
+     "why": "格林童話經典，情節清楚、角色鮮明，適合低年級孩子練習說出故事的人物、地點和起因。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "長髮公主被巫婆關在什麼地方？",
+       "q_py": "cháng fǎ gōng zhǔ bèi wū pó guān zài shén me dì fāng",
+       "q_en": "Where did the witch lock up Rapunzel?",
+       "keywords": [
+        "塔",
+        "高塔",
+        "高樓",
+        "高楼",
+        "塔裡",
+        "塔里"
+       ],
+       "answer": "她被關在一座高高的塔裡。",
+       "hint": "是一個很高、沒有門的地方喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "巫婆要怎麼爬上高塔？",
+       "q_py": "wū pó yào zěn me pá shàng gāo tǎ",
+       "q_en": "How did the witch climb up the tower?",
+       "keywords": [
+        "頭髮",
+        "头发",
+        "長髮",
+        "长发",
+        "辮子",
+        "辫子"
+       ],
+       "answer": "公主把長長的頭髮放下來，巫婆抓著頭髮爬上去。",
+       "hint": "想一想公主身上最長的是什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼巫婆要把公主關在沒有門的高塔裡？",
+       "q_py": "wèi shén me wū pó yào bǎ gōng zhǔ guān zài méi yǒu mén de gāo tǎ lǐ",
+       "q_en": "Why did the witch lock the princess in a tower with no door?",
+       "keywords": [
+        "離開",
+        "离开",
+        "跑",
+        "見",
+        "见",
+        "不讓",
+        "不让",
+        "自己",
+        "別人",
+        "别人"
+       ],
+       "answer": "因為巫婆不想讓公主離開，也不想讓別人見到她。",
+       "hint": "沒有門，公主就能出去嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "長髮公主最後為什麼能過上幸福的日子？",
+       "q_py": "cháng fǎ gōng zhǔ zuì hòu wèi shén me néng guò shàng xìng fú de rì zi",
+       "q_en": "Why was Rapunzel able to live happily in the end?",
+       "sample": "因為她很勇敢，又善良，也遇到真心對她好的王子，終於離開了高塔。",
+       "praise": "你把整個故事想得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得巫婆把公主關起來的做法對嗎？為什麼？",
+       "q_py": "nǐ jué de wū pó bǎ gōng zhǔ guān qǐ lái de zuò fǎ duì ma wèi shén me",
+       "q_en": "Do you think it was right for the witch to lock the princess up? Why?",
+       "sample": "不對，因為每個人都應該可以自由地出去看看世界、交朋友。",
+       "praise": "你有自己的想法，說得很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "jS4hIZM9YuM",
+     "title": "《一鼓作氣》米小圈動畫成語故事",
+     "channel": "米小圈",
+     "topic": "成語・曹劌論戰",
+     "why": "從春秋時代齊魯長勺之戰認識成語由來，故事有因果、有策略，適合中年級練習推論。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個成語故事裡，是哪兩個國家在打仗？",
+       "q_py": "zhè ge chéng yǔ gù shì lǐ shì nǎ liǎng ge guó jiā zài dǎ zhàng",
+       "q_en": "In this idiom story, which two states were at war?",
+       "keywords": [
+        "齊國",
+        "齐国",
+        "魯國",
+        "鲁国",
+        "齊",
+        "魯"
+       ],
+       "answer": "是齊國和魯國在打仗。",
+       "hint": "兩個國名都只有一個字喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "是誰幫魯國想出打勝仗的辦法？",
+       "q_py": "shì shéi bāng lǔ guó xiǎng chū dǎ shèng zhàng de bàn fǎ",
+       "q_en": "Who came up with the plan that helped the State of Lu win?",
+       "keywords": [
+        "曹劌",
+        "曹刿",
+        "曹"
+       ],
+       "answer": "是曹劌。",
+       "hint": "他姓曹喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼曹劌要等齊軍打了三次鼓才出兵？",
+       "q_py": "wèi shén me cáo guì yào děng qí jūn dǎ le sān cì gǔ cái chū bīng",
+       "q_en": "Why did Cao Gui wait until the Qi army had beaten their drums three times before attacking?",
+       "keywords": [
+        "士氣",
+        "士气",
+        "累",
+        "沒力氣",
+        "没力气",
+        "衰",
+        "竭",
+        "洩氣",
+        "泄气",
+        "勇氣",
+        "勇气"
+       ],
+       "answer": "因為打第一次鼓時齊軍士氣最旺，到第三次已經沒力氣了；魯軍這時才擊鼓，士氣正旺，就能打敗齊軍。",
+       "hint": "打鼓是為了讓士兵怎麼樣？打太多次會怎樣？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「一鼓作氣」現在用來比喻什麼？",
+       "q_py": "yì gǔ zuò qì xiàn zài yòng lái bǐ yù shén me",
+       "q_en": "What does the idiom \"yi gu zuo qi\" mean today?",
+       "keywords": [
+        "一口氣",
+        "趁",
+        "勁頭",
+        "劲头",
+        "鼓足",
+        "精神",
+        "完成",
+        "做完"
+       ],
+       "answer": "比喻趁著勁頭最足的時候，一口氣把事情做完。",
+       "hint": "想想看，「一鼓」就是第一次打鼓，那時候大家的精神怎麼樣？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你做功課時，會一鼓作氣做完，還是休息很多次？哪一種比較好？",
+       "q_py": "nǐ zuò gōng kè shí huì yì gǔ zuò qì zuò wán hái shì xiū xí hěn duō cì nǎ yì zhǒng bǐ jiào hǎo",
+       "q_en": "When you do homework, do you finish it all at once or take many breaks? Which is better?",
+       "sample": "我會一鼓作氣先做完，因為休息太多次會分心，越做越沒精神。",
+       "praise": "你能聯想到自己的生活，很棒！"
+      }
+     ]
+    },
+    "m": {
+     "id": "W3K-Q7GsVMU",
+     "title": "寶吉祥成語故事 第三輯《樂不可支》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・《後漢書》張堪",
+     "why": "成語出自《後漢書・張堪傳》，帶中學生認識典故出處、百姓歌謠與「好官」的意義，可討論用詞與價值。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "「樂不可支」這個成語和東漢哪一位太守有關？",
+       "q_py": "lè bù kě zhī zhè ge chéng yǔ hé dōng hàn nǎ yí wèi tài shǒu yǒu guān",
+       "q_en": "The idiom \"le bu ke zhi\" is related to which governor of the Eastern Han dynasty?",
+       "keywords": [
+        "張堪",
+        "张堪"
+       ],
+       "answer": "和東漢的漁陽太守張堪有關。",
+       "hint": "他姓張喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "百姓用什麼方式表達對張堪的感謝？",
+       "q_py": "bǎi xìng yòng shén me fāng shì biǎo dá duì zhāng kān de gǎn xiè",
+       "q_en": "How did the common people show their thanks to Zhang Kan?",
+       "keywords": [
+        "唱歌",
+        "歌",
+        "歌謠",
+        "歌谣",
+        "編歌",
+        "编歌",
+        "歌頌",
+        "歌颂"
+       ],
+       "answer": "百姓編了歌謠來唱，讚美張堪。",
+       "hint": "「張君為政，樂不可支」是一句什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "百姓為什麼會「樂不可支」？",
+       "q_py": "bǎi xìng wèi shén me huì lè bù kě zhī",
+       "q_en": "Why were the people \"overjoyed beyond measure\"?",
+       "keywords": [
+        "豐收",
+        "丰收",
+        "稻田",
+        "生活",
+        "安定",
+        "好官",
+        "富足",
+        "吃飽",
+        "吃饱",
+        "種田",
+        "种田"
+       ],
+       "answer": "因為張堪守護邊境、帶百姓開墾稻田，大家豐收、生活安定，所以快樂得不得了。",
+       "hint": "想想看，張堪來了以後，百姓的生活有什麼改變？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「樂不可支」的「支」是什麼意思？整個成語形容什麼？",
+       "q_py": "lè bù kě zhī de zhī shì shén me yì si zhěng ge chéng yǔ xíng róng shén me",
+       "q_en": "What does \"zhi\" mean in \"le bu ke zhi\"? What does the whole idiom describe?",
+       "keywords": [
+        "支撐",
+        "支撑",
+        "撐",
+        "撑",
+        "極點",
+        "极点",
+        "非常快樂",
+        "非常快乐",
+        "高興",
+        "高兴"
+       ],
+       "answer": "「支」是支撐的意思；形容快樂到了極點，快要撐不住自己。",
+       "hint": "「支」就是「支撐」，快樂到撐不住會是什麼樣子？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你認為一位好官員最重要的是什麼？從張堪的故事說說你的看法。",
+       "q_py": "nǐ rèn wéi yí wèi hǎo guān yuán zuì zhòng yào de shì shén me cóng zhāng kān de gù shì shuō shuo nǐ de kàn fǎ",
+       "q_en": "What do you think matters most for a good official? Use Zhang Kan's story to explain your view.",
+       "sample": "我認為最重要的是真心為百姓做事，像張堪一樣帶大家種田、守護家園，百姓自然會感謝他。",
+       "praise": "你能從故事延伸出自己的觀點，很有深度！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-27",
    "picks": {
@@ -4440,321 +4785,6 @@
        "q_en": "What do you think Tao Yuanming wanted to express in \"The Peach Blossom Spring\"? What does your own ideal paradise look like?",
        "sample": "他生活在亂世，想表達對和平、純樸生活的嚮往。我心中的世外桃源是沒有競爭壓力、大家互相幫助的地方。",
        "praise": "你的想法很有深度！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "picks": {
-    "k": {
-     "id": "jqZ-ulpz5CA",
-     "title": "佳佳老師說故事 EP45《差不多先生》",
-     "channel": "佳佳老師說故事",
-     "topic": "生活故事・做事要認真仔細",
-     "why": "佳佳老師用溫柔的語氣講胡適筆下的「差不多先生」，句子簡單又好笑，適合幼兒學習做事要細心、不馬虎。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "媽媽叫差不多先生去買紅糖，他買回來什麼？",
-       "q_py": "mā ma jiào chà bù duō xiān shēng qù mǎi hóng táng tā mǎi huí lái shén me",
-       "q_en": "Mom asked Mr. Almost-Good-Enough to buy brown sugar. What did he bring back?",
-       "keywords": [
-        "白糖",
-        "白砂糖",
-        "白色的糖"
-       ],
-       "answer": "他買回來的是白糖。",
-       "hint": "不是紅色的，是另一種顏色的糖喔。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "差不多先生最常說的一句話是什麼？",
-       "q_py": "chà bù duō xiān shēng zuì cháng shuō de yí jù huà shì shén me",
-       "q_en": "What is the thing Mr. Almost-Good-Enough says most often?",
-       "keywords": [
-        "差不多",
-        "凡事只要差不多",
-        "不是差不多嗎"
-       ],
-       "answer": "他最常說：「差不多就好了！」",
-       "hint": "就是他的名字喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼差不多先生常常把事情做錯？",
-       "q_py": "wèi shén me chà bù duō xiān shēng cháng cháng bǎ shì qíng zuò cuò",
-       "q_en": "Why does Mr. Almost-Good-Enough often get things wrong?",
-       "keywords": [
-        "不仔細",
-        "不認真",
-        "馬虎",
-        "隨便",
-        "粗心",
-        "不細心",
-        "马虎",
-        "随便"
-       ],
-       "answer": "因為他做事不仔細、很馬虎，覺得差不多就可以了。",
-       "hint": "想一想，他做事的時候認不認真？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story want to teach us?",
-       "sample": "做事情要認真、仔細，不能只是差不多，不然會出錯。",
-       "praise": "你說得真好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你有沒有做事情「差不多」的時候？後來怎麼了？",
-       "q_py": "nǐ yǒu méi yǒu zuò shì qíng chà bù duō de shí hòu hòu lái zěn me le",
-       "q_en": "Have you ever done something in an \"almost good enough\" way? What happened after that?",
-       "sample": "有，我收玩具沒有收好，後來積木不見了，下次我要仔細收好。",
-       "praise": "謝謝你分享自己的經驗！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "aFYODQfzoWY",
-     "title": "聽聽成語故事 19【邯鄲學步】",
-     "channel": "momokids 親子台",
-     "topic": "成語故事・不要盲目模仿",
-     "why": "親子台姐姐用生動的方式講「邯鄲學步」，故事短、道理清楚，適合低年級認識成語並學會做自己。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡的年輕人到哪裡去學走路？",
-       "q_py": "gù shì lǐ de nián qīng rén dào nǎ lǐ qù xué zǒu lù",
-       "q_en": "Where did the young man in the story go to learn how to walk?",
-       "keywords": [
-        "邯鄲",
-        "趙國",
-        "邯郸",
-        "赵国"
-       ],
-       "answer": "他到趙國的邯鄲去學走路。",
-       "hint": "答案就在成語的前兩個字裡！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "年輕人最後是怎麼回家的？",
-       "q_py": "nián qīng rén zuì hòu shì zěn me huí jiā de",
-       "q_en": "How did the young man get home in the end?",
-       "keywords": [
-        "爬",
-        "爬回",
-        "爬著"
-       ],
-       "answer": "他最後只好爬著回家。",
-       "hint": "他連路都不會走了，只能用手和腳……"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼年輕人連自己原來的走法也忘了？",
-       "q_py": "wèi shén me nián qīng rén lián zì jǐ yuán lái de zǒu fǎ yě wàng le",
-       "q_en": "Why did the young man even forget his own original way of walking?",
-       "keywords": [
-        "只顧",
-        "模仿",
-        "學別人",
-        "丟掉",
-        "不練",
-        "放棄",
-        "忘了自己",
-        "学别人"
-       ],
-       "answer": "因為他一心只想模仿別人，把自己原來的走法丟掉了，結果新的沒學會，舊的也忘了。",
-       "hint": "他把心思都放在學誰身上？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「邯鄲學步」這個成語是在說什麼樣的人？",
-       "q_py": "hán dān xué bù zhè ge chéng yǔ shì zài shuō shén me yàng de rén",
-       "q_en": "What kind of person does the idiom \"learning to walk in Handan\" describe?",
-       "keywords": [
-        "模仿",
-        "盲目",
-        "學別人",
-        "照著別人",
-        "失去自己",
-        "学别人"
-       ],
-       "answer": "是在說一味模仿別人，結果沒學會，反而把自己原本的本領也丟掉的人。",
-       "hint": "想一想年輕人做了什麼事？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得向別人學習和盲目模仿有什麼不一樣？",
-       "q_py": "nǐ jué de xiàng bié rén xué xí hé máng mù mó fǎng yǒu shén me bù yí yàng",
-       "q_en": "What do you think is the difference between learning from others and blindly copying them?",
-       "sample": "學習是學別人的優點，再變成自己的；盲目模仿是什麼都照抄，最後失去自己。",
-       "praise": "你想得很清楚，很棒！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "jkTr5jn5jgw",
-     "title": "寶吉祥成語故事 第一輯《塞翁失馬》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語典故・禍福相依",
-     "why": "取材自《淮南子》的經典成語故事，情節有好幾次轉折，適合中高年級練習推論因果、理解「禍福相依」。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "塞翁家裡走失的是什麼動物？",
-       "q_py": "sài wēng jiā lǐ zǒu shī de shì shén me dòng wù",
-       "q_en": "What animal ran away from the old man's home at the border?",
-       "keywords": [
-        "馬"
-       ],
-       "answer": "塞翁家走失的是一匹馬。",
-       "hint": "答案就在成語裡！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "塞翁的兒子騎馬時發生了什麼事？",
-       "q_py": "sài wēng de ér zi qí mǎ shí fā shēng le shén me shì",
-       "q_en": "What happened to the old man's son when he was riding a horse?",
-       "keywords": [
-        "摔斷",
-        "跌斷",
-        "摔傷",
-        "斷了腿",
-        "腿斷",
-        "摔下",
-        "跌下",
-        "摔断"
-       ],
-       "answer": "他從馬上摔下來，把腿摔斷了。",
-       "hint": "他不小心從馬背上……"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼兒子摔斷了腿，最後反而是一件好事？",
-       "q_py": "wèi shén me ér zi shuāi duàn le tuǐ zuì hòu fǎn ér shì yí jiàn hǎo shì",
-       "q_en": "Why did the son's broken leg turn out to be a good thing in the end?",
-       "keywords": [
-        "打仗",
-        "當兵",
-        "上戰場",
-        "從軍",
-        "保住",
-        "活下來",
-        "不用去",
-        "打仗",
-        "战争",
-        "戰爭"
-       ],
-       "answer": "因為後來發生戰爭，年輕人都要去當兵打仗，他因為腿傷不用去，保住了性命。",
-       "hint": "後來國家發生了什麼大事？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「塞翁失馬，焉知非福」是什麼意思？",
-       "q_py": "sài wēng shī mǎ yān zhī fēi fú shì shén me yì si",
-       "q_en": "What does \"the old man lost his horse, but who knows if it isn't a blessing\" mean?",
-       "sample": "壞事可能會變成好事，好事也可能變成壞事，遇到事情不要太早下結論。",
-       "praise": "你解釋得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得塞翁面對好事和壞事的態度值得學習嗎？為什麼？",
-       "q_py": "nǐ jué de sài wēng miàn duì hǎo shì hé huài shì de tài dù zhí dé xué xí ma wèi shén me",
-       "q_en": "Do you think the old man's attitude toward good and bad events is worth learning from? Why?",
-       "sample": "值得，因為他不會太開心也不會太難過，心情平靜，比較能冷靜面對變化。",
-       "praise": "你有自己的想法，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "KdUJ8qQxRCM",
-     "title": "成語任務 02｜胸有成竹",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・文與可畫竹",
-     "why": "取材自蘇軾記述北宋畫家文與可畫竹的故事，適合中學生理解「觀察與準備」的價值，並學習成語的出處與用法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「胸有成竹」的故事裡，那位畫家最擅長畫什麼？",
-       "q_py": "xiōng yǒu chéng zhú de gù shì lǐ nà wèi huà jiā zuì shàn cháng huà shén me",
-       "q_en": "In the story behind \"having a bamboo already in one's chest,\" what was the painter best at painting?",
-       "keywords": [
-        "竹",
-        "竹子"
-       ],
-       "answer": "他最擅長畫竹子。",
-       "hint": "答案就藏在成語的最後一個字。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "這位擅長畫竹的北宋畫家叫什麼名字？",
-       "q_py": "zhè wèi shàn cháng huà zhú de běi sòng huà jiā jiào shén me míng zi",
-       "q_en": "What was the name of this Northern Song painter who was good at painting bamboo?",
-       "keywords": [
-        "文與可",
-        "文同",
-        "文与可"
-       ],
-       "answer": "他叫文與可，本名文同。",
-       "hint": "他姓「文」。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "畫家為什麼能一下筆就把竹子畫得那麼好？",
-       "q_py": "huà jiā wèi shén me néng yí xià bǐ jiù bǎ zhú zi huà de nà me hǎo",
-       "q_en": "Why could the painter paint bamboo so well as soon as he put brush to paper?",
-       "keywords": [
-        "觀察",
-        "仔細看",
-        "种竹",
-        "種竹",
-        "研究",
-        "心裡",
-        "心中",
-        "熟悉",
-        "观察"
-       ],
-       "answer": "因為他長期種竹、仔細觀察竹子在各種時候的樣子，心中早就有完整的竹子形象。",
-       "hint": "他平常花了很多時間做什麼？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「胸有成竹」現在多用來形容什麼樣的情況？請造一個句子。",
-       "q_py": "xiōng yǒu chéng zhú xiàn zài duō yòng lái xíng róng shén me yàng de qíng kuàng qǐng zào yí ge jù zi",
-       "q_en": "What kind of situation is \"having a bamboo already in one's chest\" used to describe today? Please make a sentence with it.",
-       "sample": "形容做事之前已有周全的準備和把握。例：他複習得很充分，考試時胸有成竹。",
-       "praise": "你的句子用得很恰當！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得「胸有成竹」和「自信滿滿」有什麼不同？哪一種更可靠？",
-       "q_py": "nǐ jué de xiōng yǒu chéng zhú hé zì xìn mǎn mǎn yǒu shén me bù tóng nǎ yì zhǒng gèng kě kào",
-       "q_en": "How do you think \"having a bamboo in one's chest\" differs from simply being full of confidence? Which is more reliable?",
-       "sample": "胸有成竹的把握來自長期觀察和準備，比只是感覺自信更可靠；沒有準備的自信可能只是自大。",
-       "praise": "你的比較很有見地！"
       }
      ]
     }
