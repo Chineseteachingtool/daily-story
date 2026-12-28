@@ -1,6 +1,353 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "days": [
+  {
+   "date": "2026-12-29",
+   "picks": {
+    "k": {
+     "id": "yuzVoV8KZIo",
+     "title": "好餓的毛毛蟲【晚安寶貝睡前故事】",
+     "channel": "晚安寶貝睡前故事",
+     "topic": "繪本・飲食習慣與成長",
+     "why": "經典繪本《好餓的毛毛蟲》，用星期、數字和水果帶幼兒認識健康飲食與毛毛蟲變蝴蝶的成長。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "毛毛蟲從什麼東西裡面出來？",
+       "q_py": "máo mao chóng cóng shén me dōng xi lǐ miàn chū lái",
+       "q_en": "What did the caterpillar come out of?",
+       "keywords": [
+        "蛋",
+        "卵"
+       ],
+       "answer": "毛毛蟲是從一顆小小的蛋裡出來的。",
+       "hint": "是一顆小小、圓圓的東西喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "星期一，毛毛蟲吃了什麼水果？",
+       "q_py": "xīng qí yī máo mao chóng chī le shén me shuǐ guǒ",
+       "q_en": "On Monday, what fruit did the caterpillar eat?",
+       "keywords": [
+        "蘋果",
+        "苹果"
+       ],
+       "answer": "星期一，牠吃了一個蘋果。",
+       "hint": "紅紅圓圓的水果！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "毛毛蟲吃了好多東西以後，為什麼肚子會痛？",
+       "q_py": "máo mao chóng chī le hǎo duō dōng xi yǐ hòu wèi shén me dù zi huì tòng",
+       "q_en": "After eating lots of food, why did the caterpillar get a tummy ache?",
+       "keywords": [
+        "吃太多",
+        "太多",
+        "吃太飽",
+        "吃太饱",
+        "亂吃",
+        "乱吃",
+        "甜食",
+        "零食",
+        "垃圾食物"
+       ],
+       "answer": "因為牠一下子吃了太多東西，還吃了很多甜食和零食。",
+       "hint": "想想看，牠一次吃了多少東西？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "故事最後，毛毛蟲長大變成了什麼？",
+       "q_py": "gù shì zuì hòu máo mao chóng zhǎng dà biàn chéng le shén me",
+       "q_en": "At the end of the story, what did the caterpillar grow into?",
+       "keywords": [
+        "蝴蝶"
+       ],
+       "answer": "牠變成了一隻美麗的蝴蝶。",
+       "hint": "會在花叢裡飛來飛去喔！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得吃東西的時候，要怎麼做才健康？",
+       "q_py": "nǐ jué de chī dōng xi de shí hòu yào zěn me zuò cái jiàn kāng",
+       "q_en": "What do you think we should do to eat in a healthy way?",
+       "sample": "不要一次吃太多，多吃水果和青菜，少吃糖果和零食。",
+       "praise": "你很會照顧自己的身體！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "5mh2-Wze5nY",
+     "title": "愛麗絲夢遊仙境｜FOOD超人故事世界",
+     "channel": "FOOD超人",
+     "topic": "童話・好奇與想像",
+     "why": "世界名著童話《愛麗絲夢遊仙境》，情節奇幻有趣，適合低年級練習聽懂故事順序、發揮想像力。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "愛麗絲跟著什麼動物跑進了洞裡？",
+       "q_py": "ài lì sī gēn zhe shén me dòng wù pǎo jìn le dòng lǐ",
+       "q_en": "What animal did Alice follow into the hole?",
+       "keywords": [
+        "兔子",
+        "白兔",
+        "兔"
+       ],
+       "answer": "她跟著一隻白兔跑進了兔子洞。",
+       "hint": "牠有長長的耳朵喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "愛麗絲喝了藥水或吃了蛋糕以後，身體發生了什麼事？",
+       "q_py": "ài lì sī hē le yào shuǐ huò chī le dàn gāo yǐ hòu shēn tǐ fā shēng le shén me shì",
+       "q_en": "After Alice drank the potion or ate the cake, what happened to her body?",
+       "keywords": [
+        "變大",
+        "变大",
+        "變小",
+        "变小",
+        "縮小",
+        "缩小",
+        "長高",
+        "长高",
+        "變高",
+        "变高",
+        "變矮",
+        "变矮"
+       ],
+       "answer": "她的身體一下子變小、一下子變大。",
+       "hint": "她的大小改變了！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "愛麗絲為什麼會跟著兔子跑？",
+       "q_py": "ài lì sī wèi shén me huì gēn zhe tù zi pǎo",
+       "q_en": "Why did Alice run after the rabbit?",
+       "keywords": [
+        "好奇",
+        "奇怪",
+        "想知道",
+        "有趣",
+        "特別",
+        "特别"
+       ],
+       "answer": "因為那隻兔子會說話、還急急忙忙的，愛麗絲覺得很奇怪，很好奇。",
+       "hint": "一隻會說話的兔子，你會有什麼感覺？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "最後愛麗絲醒來，發現這一切原來是什麼？",
+       "q_py": "zuì hòu ài lì sī xǐng lái fā xiàn zhè yí qiè yuán lái shì shén me",
+       "q_en": "When Alice woke up at the end, what did she find out all of it really was?",
+       "keywords": [
+        "夢",
+        "梦",
+        "做夢",
+        "做梦"
+       ],
+       "answer": "原來這一切都是她做的一場夢。",
+       "hint": "睡覺的時候會發生什麼？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你是愛麗絲，你會跟著兔子跑進洞裡嗎？為什麼？",
+       "q_py": "rú guǒ nǐ shì ài lì sī nǐ huì gēn zhe tù zi pǎo jìn dòng lǐ ma wèi shén me",
+       "q_en": "If you were Alice, would you follow the rabbit into the hole? Why?",
+       "sample": "我不會，因為跑進不知道的地方很危險，要先告訴爸爸媽媽。",
+       "praise": "你想得很清楚，很棒！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "_6im0Q5GpPM",
+     "title": "中華五千年歷史故事動畫｜開天闢地",
+     "channel": "林揚泰",
+     "topic": "神話・盤古開天",
+     "why": "中國神話「盤古開天闢地」，讓中高年級認識古人如何想像天地與萬物的由來，並討論英雄的犧牲精神。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "天地還沒分開的時候，世界像一顆什麼？",
+       "q_py": "tiān dì hái méi fēn kāi de shí hòu shì jiè xiàng yì kē shén me",
+       "q_en": "Before heaven and earth were separated, what was the world like?",
+       "keywords": [
+        "雞蛋",
+        "鸡蛋",
+        "蛋"
+       ],
+       "answer": "世界像一顆大雞蛋，裡面一片混沌。",
+       "hint": "圓圓的，可以吃的東西！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "盤古用什麼工具把天和地分開？",
+       "q_py": "pán gǔ yòng shén me gōng jù bǎ tiān hé dì fēn kāi",
+       "q_en": "What tool did Pangu use to split heaven and earth?",
+       "keywords": [
+        "斧頭",
+        "斧头",
+        "大斧",
+        "斧"
+       ],
+       "answer": "盤古用一把大斧頭把天和地劈開。",
+       "hint": "可以用來砍木頭的工具。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "盤古為什麼要用手撐著天、用腳踩著地？",
+       "q_py": "pán gǔ wèi shén me yào yòng shǒu chēng zhe tiān yòng jiǎo cǎi zhe dì",
+       "q_en": "Why did Pangu hold up the sky with his hands and press the earth with his feet?",
+       "keywords": [
+        "合",
+        "合起來",
+        "合起来",
+        "合在一起",
+        "黏",
+        "又合",
+        "掉下來",
+        "掉下来"
+       ],
+       "answer": "因為他怕天和地又合在一起。",
+       "hint": "天和地剛分開，如果放手會怎樣？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "古人用盤古的故事來說明什麼事情？",
+       "q_py": "gǔ rén yòng pán gǔ de gù shì lái shuō míng shén me shì qíng",
+       "q_en": "What did ancient people use the story of Pangu to explain?",
+       "keywords": [
+        "天地",
+        "世界",
+        "萬物",
+        "万物",
+        "由來",
+        "由来",
+        "山河",
+        "怎麼來",
+        "怎么来",
+        "大自然"
+       ],
+       "answer": "用來說明天地和世界萬物是怎麼來的。",
+       "hint": "想想故事的名字「開天闢地」。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得盤古是一個怎樣的英雄？你最佩服他哪一點？",
+       "q_py": "nǐ jué de pán gǔ shì yí ge zěn yàng de yīng xióng nǐ zuì pèi fú tā nǎ yì diǎn",
+       "q_en": "What kind of hero do you think Pangu was? What do you admire most about him?",
+       "sample": "盤古很有毅力又無私，他撐著天很多年，最後把身體變成山河萬物，我最佩服他為大家付出。",
+       "praise": "你能說出自己的理由，很有想法！"
+      }
+     ]
+    },
+    "m": {
+     "id": "kK3LWoHbbFE",
+     "title": "寶吉祥成語故事 第二輯《毛遂自薦、脫穎而出》",
+     "channel": "寶吉祥文史教育協會",
+     "topic": "成語・《史記》平原君與毛遂",
+     "why": "兩個成語同出《史記・平原君虞卿列傳》，可帶中學生認識典故、「錐處囊中」的比喻，並討論主動爭取機會的價值。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "平原君要到哪一個國家去請求救兵？",
+       "q_py": "píng yuán jūn yào dào nǎ yí ge guó jiā qù qǐng qiú jiù bīng",
+       "q_en": "Which state did Lord Pingyuan go to in order to ask for help?",
+       "keywords": [
+        "楚國",
+        "楚国",
+        "楚"
+       ],
+       "answer": "他要到楚國去請楚王出兵救趙國。",
+       "hint": "是南方的一個大國。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "平原君用什麼東西比喻真正有才能的人？",
+       "q_py": "píng yuán jūn yòng shén me dōng xi bǐ yù zhēn zhèng yǒu cái néng de rén",
+       "q_en": "What did Lord Pingyuan compare a truly talented person to?",
+       "keywords": [
+        "錐子",
+        "锥子",
+        "錐",
+        "锥",
+        "囊中",
+        "袋子"
+       ],
+       "answer": "他把有才能的人比作放在袋子裡的錐子，錐尖很快就會露出來。",
+       "hint": "一種尖尖的工具，放在袋子裡會怎樣？"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "平原君一開始為什麼不想帶毛遂去？",
+       "q_py": "píng yuán jūn yì kāi shǐ wèi shén me bù xiǎng dài máo suì qù",
+       "q_en": "At first, why didn't Lord Pingyuan want to take Mao Sui along?",
+       "keywords": [
+        "沒聽說",
+        "没听说",
+        "沒表現",
+        "没表现",
+        "三年",
+        "不出名",
+        "沒有才能",
+        "没有才能",
+        "默默無聞",
+        "默默无闻"
+       ],
+       "answer": "因為毛遂在他門下三年，從來沒聽說他有什麼表現，以為他沒有才能。",
+       "hint": "毛遂在平原君家裡待了幾年？有人注意到他嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「毛遂自薦」和「脫穎而出」各是什麼意思？",
+       "q_py": "máo suì zì jiàn hé tuō yǐng ér chū gè shì shén me yì si",
+       "q_en": "What do the idioms \"Mao Sui recommends himself\" and \"the awl tip pokes out\" each mean?",
+       "keywords": [
+        "推薦自己",
+        "推荐自己",
+        "自己推薦",
+        "自己推荐",
+        "自告奮勇",
+        "自告奋勇",
+        "顯露",
+        "显露",
+        "露出",
+        "表現出來",
+        "表现出来"
+       ],
+       "answer": "「毛遂自薦」是自己推薦自己；「脫穎而出」比喻有才能的人得到機會，才能就完全顯露出來。",
+       "hint": "「穎」是錐子的尖端，「薦」是推薦。"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你認為毛遂主動推薦自己的做法值得學習嗎？在生活中什麼時候需要自薦？",
+       "q_py": "nǐ rèn wéi máo suì zhǔ dòng tuī jiàn zì jǐ de zuò fǎ zhí dé xué xí ma zài shēng huó zhōng shén me shí hòu xū yào zì jiàn",
+       "q_en": "Do you think Mao Sui's way of recommending himself is worth learning from? When might we need to recommend ourselves in daily life?",
+       "sample": "值得學習，但要像毛遂一樣有真本事。例如競選班長、參加比賽或面試時，就需要勇敢介紹自己的能力。",
+       "praise": "你能把典故和生活連結，見解很成熟！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-28",
    "picks": {
@@ -4458,333 +4805,6 @@
        "q_en": "Do you think the \"carrying firewood to put out a fire\" metaphor works well? Give an example from daily life.",
        "sample": "用得很好，形象又清楚。例如用罵人來解決吵架，只會讓衝突更大。",
        "praise": "你的例子很貼切，分析得有條理！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "picks": {
-    "k": {
-     "id": "IymFpzAEmKc",
-     "title": "佳佳老師說故事 EP34《慢烏龜與跳跳兔》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・認識自己與別人的不同",
-     "why": "佳佳老師溫柔說故事，角色是孩子熟悉的烏龜和兔子，用詞簡單，適合幼兒聆聽並比較「快」與「慢」。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡有哪兩種動物？",
-       "q_py": "gù shì lǐ yǒu nǎ liǎng zhǒng dòng wù",
-       "q_en": "Which two kinds of animals are in the story?",
-       "keywords": [
-        "烏龜",
-        "乌龟",
-        "兔子",
-        "兔",
-        "小兔"
-       ],
-       "answer": "有烏龜和兔子。",
-       "hint": "看看故事的名字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡的烏龜走得快還是慢？",
-       "q_py": "gù shì lǐ de wū guī zǒu de kuài hái shì màn",
-       "q_en": "Does the turtle in the story walk fast or slow?",
-       "keywords": [
-        "慢",
-        "很慢",
-        "慢慢"
-       ],
-       "answer": "烏龜走得很慢。",
-       "hint": "牠叫做「什麼」烏龜？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "兔子為什麼叫做「跳跳兔」？",
-       "q_py": "tù zi wèi shén me jiào zuò tiào tiào tù",
-       "q_en": "Why is the rabbit called \"Hoppy Rabbit\"?",
-       "keywords": [
-        "跳",
-        "蹦",
-        "很會跳",
-        "愛跳"
-       ],
-       "answer": "因為牠很會跳，喜歡跳來跳去。",
-       "hint": "兔子走路的時候會怎麼動？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "慢烏龜和跳跳兔有什麼不一樣？",
-       "q_py": "màn wū guī hé tiào tiào tù yǒu shén me bù yí yàng",
-       "q_en": "How are Slow Turtle and Hoppy Rabbit different?",
-       "sample": "烏龜走路慢慢的，兔子跳得很快；牠們各有各的樣子。",
-       "praise": "你觀察得很仔細！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你比較像慢烏龜還是跳跳兔？為什麼？",
-       "q_py": "nǐ bǐ jiào xiàng màn wū guī hái shì tiào tiào tù wèi shén me",
-       "q_en": "Are you more like Slow Turtle or Hoppy Rabbit? Why?",
-       "sample": "我比較像慢烏龜，因為我做事慢慢的，可是很認真。",
-       "praise": "你很了解自己，好棒！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "enPcHDVR9wU",
-     "title": "佳佳老師說故事 EP209《獅子與三隻牛》",
-     "channel": "佳佳老師說故事",
-     "topic": "伊索寓言・團結",
-     "why": "經典伊索寓言，情節簡單清楚，適合低年級孩子理解「團結力量大、不要被挑撥」的道理。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡的獅子想要吃掉什麼動物？",
-       "q_py": "gù shì lǐ de shī zi xiǎng yào chī diào shén me dòng wù",
-       "q_en": "What animals did the lion in the story want to eat?",
-       "keywords": [
-        "牛",
-        "三隻牛"
-       ],
-       "answer": "獅子想吃掉三隻牛。",
-       "hint": "看看故事的名字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "三隻牛一開始是分開還是待在一起？",
-       "q_py": "sān zhī niú yì kāi shǐ shì fēn kāi hái shì dāi zài yì qǐ",
-       "q_en": "At the beginning, were the three bulls apart or together?",
-       "keywords": [
-        "一起",
-        "在一起",
-        "待在一起",
-        "不分開"
-       ],
-       "answer": "三隻牛一開始總是待在一起。",
-       "hint": "牠們是好朋友喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "獅子為什麼要讓三隻牛吵架、分開？",
-       "q_py": "shī zi wèi shén me yào ràng sān zhī niú chǎo jià fēn kāi",
-       "q_en": "Why did the lion want the three bulls to quarrel and split up?",
-       "keywords": [
-        "一隻一隻",
-        "單獨",
-        "打不過",
-        "分開",
-        "吃掉",
-        "一个一个",
-        "一個一個",
-        "落單"
-       ],
-       "answer": "因為三隻牛在一起時獅子打不過牠們，分開後才能一隻一隻吃掉。",
-       "hint": "牛在一起的時候，獅子能打贏嗎？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "這個故事想告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì xiǎng gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story want to teach us?",
-       "keywords": [
-        "團結",
-        "团结",
-        "合作",
-        "在一起",
-        "不要吵架",
-        "互相相信",
-        "信任"
-       ],
-       "answer": "團結力量大，朋友之間要互相信任，不要被別人挑撥。",
-       "hint": "想想三隻牛在一起時和分開後有什麼不同。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你是其中一隻牛，聽到別人說朋友的壞話，你會怎麼做？",
-       "q_py": "rú guǒ nǐ shì qí zhōng yì zhī niú tīng dào bié rén shuō péng yǒu de huài huà nǐ huì zěn me zuò",
-       "q_en": "If you were one of the bulls and heard someone say bad things about your friends, what would you do?",
-       "sample": "我會先去問朋友，不會馬上相信，因為我們要互相信任。",
-       "praise": "你很懂得珍惜朋友！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "8VAlEraBalY",
-     "title": "寶吉祥成語故事 第四輯《牛刀小試》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語典故・孔子與子游",
-     "why": "成語出自《論語》孔子到武城看學生子游的故事，適合高年級認識成語由來與孔子師生的互動。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孔子到武城去看哪一位學生？",
-       "q_py": "kǒng zǐ dào wǔ chéng qù kàn nǎ yí wèi xué shēng",
-       "q_en": "Which student did Confucius go to Wucheng to see?",
-       "keywords": [
-        "子游",
-        "言偃"
-       ],
-       "answer": "孔子去看學生子游，他在武城當官。",
-       "hint": "他的名字裡有一個「游」字。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孔子在武城聽到了什麼聲音？",
-       "q_py": "kǒng zǐ zài wǔ chéng tīng dào le shén me shēng yīn",
-       "q_en": "What sounds did Confucius hear in Wucheng?",
-       "keywords": [
-        "彈琴",
-        "唱歌",
-        "弦歌",
-        "琴",
-        "歌",
-        "音樂"
-       ],
-       "answer": "他聽到彈琴唱歌的聲音。",
-       "hint": "是一種很好聽的聲音。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "孔子聽到琴聲歌聲後為什麼笑了？",
-       "q_py": "kǒng zǐ tīng dào qín shēng gē shēng hòu wèi shén me xiào le",
-       "q_en": "Why did Confucius smile after hearing the music and singing?",
-       "keywords": [
-        "小地方",
-        "小城",
-        "大材小用",
-        "牛刀",
-        "殺雞",
-        "高興",
-        "開心",
-        "开心"
-       ],
-       "answer": "因為武城只是個小地方，子游卻用禮樂來治理，孔子覺得好像「殺雞用牛刀」，也很高興。",
-       "hint": "武城是大城市還是小地方？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「牛刀小試」現在是什麼意思？",
-       "q_py": "niú dāo xiǎo shì xiàn zài shì shén me yì si",
-       "q_en": "What does the idiom \"a small trial of the ox-cleaver\" mean today?",
-       "keywords": [
-        "本領",
-        "本事",
-        "能力",
-        "才能",
-        "小事",
-        "稍微",
-        "大材小用"
-       ],
-       "answer": "比喻有大本領的人，先在小事情上稍微展現一下能力。",
-       "hint": "「牛刀」代表很大的本領喔。"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你有沒有「牛刀小試」的經驗？說說看。",
-       "q_py": "nǐ yǒu méi yǒu niú dāo xiǎo shì de jīng yàn shuō shuō kàn",
-       "q_en": "Have you ever had a \"small trial of the ox-cleaver\" experience? Tell us about it.",
-       "sample": "我很會畫畫，有一次只是幫班上畫海報，大家都說畫得很好。",
-       "praise": "你很會把成語用在生活裡！"
-      }
-     ]
-    },
-    "m": {
-     "id": "mksQeN8qI9A",
-     "title": "成語任務 03｜世外桃源",
-     "channel": "FCCSD 中華文化永續發展基金會",
-     "topic": "成語出處・陶淵明〈桃花源記〉",
-     "why": "取材自陶淵明〈桃花源記〉，適合中學生認識古文名篇、作者的理想世界與成語的引申用法。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "發現桃花源的人是做什麼工作的？",
-       "q_py": "fā xiàn táo huā yuán de rén shì zuò shén me gōng zuò de",
-       "q_en": "What was the job of the person who discovered the Peach Blossom Land?",
-       "keywords": [
-        "漁夫",
-        "渔夫",
-        "漁人",
-        "渔人",
-        "打魚",
-        "捕魚",
-        "捕鱼",
-        "打鱼"
-       ],
-       "answer": "他是武陵的一位漁夫。",
-       "hint": "他每天划船到溪裡工作。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "桃花源裡的人說，他們的祖先是為了躲避哪個朝代的戰亂才搬來的？",
-       "q_py": "táo huā yuán lǐ de rén shuō tā men de zǔ xiān shì wèi le duǒ bì nǎ ge cháo dài de zhàn luàn cái bān lái de",
-       "q_en": "The people of Peach Blossom Land said their ancestors moved there to escape the wars of which dynasty?",
-       "keywords": [
-        "秦",
-        "秦朝",
-        "秦代"
-       ],
-       "answer": "他們的祖先是為了躲避秦朝的戰亂。",
-       "hint": "是統一六國的那個朝代。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "漁夫離開後再帶人去找，為什麼再也找不到桃花源？",
-       "q_py": "yú fū lí kāi hòu zài dài rén qù zhǎo wèi shén me zài yě zhǎo bú dào táo huā yuán",
-       "q_en": "After the fisherman left and came back with others, why could they never find the Peach Blossom Land again?",
-       "keywords": [
-        "打擾",
-        "打扰",
-        "不想被",
-        "說出去",
-        "告訴",
-        "不存在",
-        "理想",
-        "想像",
-        "隱藏",
-        "秘密",
-        "不願"
-       ],
-       "answer": "桃花源的人請他不要說出去，他們不想被外界打擾；這也暗示桃花源是作者心中難以找到的理想世界。",
-       "hint": "桃花源的人臨別時拜託了漁夫什麼事？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「世外桃源」現在用來比喻什麼？請造一個句子。",
-       "q_py": "shì wài táo yuán xiàn zài yòng lái bǐ yù shén me qǐng zào yí ge jù zi",
-       "q_en": "What is \"a land of peach blossoms beyond the world\" used to describe today? Please make a sentence with it.",
-       "sample": "比喻環境優美、安寧，不受外界打擾的地方。例：這座山中小村安靜美麗，簡直是世外桃源。",
-       "praise": "你的句子用得很恰當！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得陶淵明寫〈桃花源記〉想表達什麼？你心中的世外桃源是什麼樣子？",
-       "q_py": "nǐ jué de táo yuān míng xiě táo huā yuán jì xiǎng biǎo dá shén me nǐ xīn zhōng de shì wài táo yuán shì shén me yàng zi",
-       "q_en": "What do you think Tao Yuanming wanted to express in \"The Peach Blossom Spring\"? What does your own ideal paradise look like?",
-       "sample": "他生活在亂世，想表達對和平、純樸生活的嚮往。我心中的世外桃源是沒有競爭壓力、大家互相幫助的地方。",
-       "praise": "你的想法很有深度！"
       }
      ]
     }
