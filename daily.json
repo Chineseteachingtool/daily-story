@@ -1,6 +1,351 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "picks": {
+    "k": {
+     "id": "1SlQ91I_oaI",
+     "title": "兒童有聲繪本故事《亂七八糟的變色龍》",
+     "channel": "格子酱讲绘本",
+     "topic": "繪本・接納自己",
+     "why": "艾瑞・卡爾的經典繪本，變色龍羨慕別的動物、把自己變得亂七八糟，最後發現做自己最好，適合幼兒認識自我。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "變色龍去了哪裡，看到很多動物？",
+       "q_py": "biàn sè lóng qù le nǎ lǐ kàn dào hěn duō dòng wù",
+       "q_en": "Where did the chameleon go and see lots of animals?",
+       "keywords": [
+        "動物園",
+        "动物园"
+       ],
+       "answer": "變色龍去了動物園。",
+       "hint": "那裡住著好多好多動物喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "變色龍想變得像哪些動物？說出一種。",
+       "q_py": "biàn sè lóng xiǎng biàn de xiàng nǎ xiē dòng wù shuō chū yì zhǒng",
+       "q_en": "Which animals did the chameleon want to be like? Name one.",
+       "keywords": [
+        "北極熊",
+        "北极熊",
+        "紅鶴",
+        "红鹤",
+        "火烈鳥",
+        "火烈鸟",
+        "狐狸",
+        "魚",
+        "鱼",
+        "鹿",
+        "長頸鹿",
+        "长颈鹿",
+        "烏龜",
+        "乌龟",
+        "大象",
+        "海豹"
+       ],
+       "answer": "牠想像北極熊、紅鶴、狐狸、魚、鹿、長頸鹿、烏龜、大象等動物一樣。",
+       "hint": "想想動物園裡的動物，像是白白的熊或長脖子的動物！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "變色龍變得亂七八糟以後，為什麼抓不到蒼蠅？",
+       "q_py": "biàn sè lóng biàn de luàn qī bā zāo yǐ hòu wèi shén me zhuā bú dào cāng yíng",
+       "q_en": "After the chameleon got all mixed up, why couldn't it catch the fly?",
+       "keywords": [
+        "亂七八糟",
+        "乱七八糟",
+        "太多",
+        "不像自己",
+        "動不了",
+        "动不了",
+        "不方便",
+        "變了",
+        "变了"
+       ],
+       "answer": "因為牠身上加了太多別的動物的東西，變得亂七八糟，不能像原來一樣抓蒼蠅。",
+       "hint": "牠的身體還是原來的樣子嗎？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "故事最後，變色龍希望變回什麼樣子？",
+       "q_py": "gù shì zuì hòu biàn sè lóng xī wàng biàn huí shén me yàng zi",
+       "q_en": "At the end of the story, what did the chameleon wish to change back into?",
+       "keywords": [
+        "自己",
+        "原來",
+        "原来",
+        "原本",
+        "變色龍",
+        "变色龙"
+       ],
+       "answer": "牠希望變回原來的自己，一隻變色龍。",
+       "hint": "牠最後最想當誰呢？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你喜歡自己的哪個地方？為什麼？",
+       "q_py": "nǐ xǐ huān zì jǐ de nǎ ge dì fāng wèi shén me",
+       "q_en": "What do you like about yourself? Why?",
+       "sample": "我喜歡我的笑容，因為我笑的時候大家都很開心。",
+       "praise": "你很懂得欣賞自己，真棒！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "wBCCaqcVSt0",
+     "title": "莎拉公主｜FOOD超人故事世界",
+     "channel": "FOOD超人",
+     "topic": "世界名著・善良與堅強",
+     "why": "改編自名著《小公主》，莎拉從富家女變成女僕卻依然善良有禮，讓低年級孩子體會逆境中的堅強與品格。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "莎拉的爸爸把她送到哪裡去讀書？",
+       "q_py": "shā lā de bà ba bǎ tā sòng dào nǎ lǐ qù dú shū",
+       "q_en": "Where did Sara's father send her to study?",
+       "keywords": [
+        "學校",
+        "学校",
+        "寄宿",
+        "女子學校",
+        "女校"
+       ],
+       "answer": "爸爸把她送到一所寄宿學校讀書。",
+       "hint": "是一個很多女孩一起讀書、住宿的地方。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "爸爸過世以後，莎拉在學校變成了什麼人？",
+       "q_py": "bà ba guò shì yǐ hòu shā lā zài xué xiào biàn chéng le shén me rén",
+       "q_en": "After her father died, what did Sara become at the school?",
+       "keywords": [
+        "女僕",
+        "女仆",
+        "傭人",
+        "佣人",
+        "僕人",
+        "仆人",
+        "打雜",
+        "做工",
+        "工人",
+        "下人"
+       ],
+       "answer": "她變成了在學校做粗活的女僕。",
+       "hint": "她從學生變成要幫大家做事的人。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "學校的院長為什麼一開始對莎拉特別好？",
+       "q_py": "xué xiào de yuàn zhǎng wèi shén me yì kāi shǐ duì shā lā tè bié hǎo",
+       "q_en": "Why was the headmistress especially nice to Sara at first?",
+       "keywords": [
+        "有錢",
+        "有钱",
+        "富有",
+        "錢",
+        "钱",
+        "富翁"
+       ],
+       "answer": "因為莎拉的爸爸很有錢，院長想從她身上得到好處。",
+       "hint": "想想看，後來院長的態度為什麼變了？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "莎拉不管有錢還是變窮，一直沒有改變的是什麼？",
+       "q_py": "shā lā bù guǎn yǒu qián hái shì biàn qióng yì zhí méi yǒu gǎi biàn de shì shén me",
+       "q_en": "Whether Sara was rich or poor, what about her never changed?",
+       "sample": "她一直很善良、有禮貌，也愛想像，把自己當成心地美好的公主。",
+       "praise": "你把整個故事想得很清楚！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你從很有錢變得很窮，你會像莎拉一樣嗎？為什麼？",
+       "q_py": "rú guǒ nǐ cóng hěn yǒu qián biàn de hěn qióng nǐ huì xiàng shā lā yí yàng ma wèi shén me",
+       "q_en": "If you went from very rich to very poor, would you act like Sara? Why?",
+       "sample": "我會努力像她一樣，因為就算沒有錢，也可以做一個善良、有禮貌的人。",
+       "praise": "你說出了自己真實的想法，很好！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "sYy-e7amIRw",
+     "title": "《成語故事》精衛填海 山海經神話",
+     "channel": "《成語故事》卡通動畫系列",
+     "topic": "神話・成語・堅持不懈",
+     "why": "《山海經》神話成語，炎帝的女兒化成精衛鳥銜石填海，讓中年級孩子認識成語由來與不屈不撓的精神。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "精衛原本是誰的女兒？",
+       "q_py": "jīng wèi yuán běn shì shéi de nǚ ér",
+       "q_en": "Whose daughter was Jingwei originally?",
+       "keywords": [
+        "炎帝"
+       ],
+       "answer": "精衛原本是炎帝的小女兒女娃。",
+       "hint": "是一位古代傳說中的帝王。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "女娃到東海玩的時候，發生了什麼事？",
+       "q_py": "nǚ wá dào dōng hǎi wán de shí hòu fā shēng le shén me shì",
+       "q_en": "What happened when Nüwa went to play at the Eastern Sea?",
+       "keywords": [
+        "淹死",
+        "淹",
+        "溺",
+        "掉進海",
+        "掉进海",
+        "沉",
+        "死",
+        "大浪",
+        "海浪"
+       ],
+       "answer": "她遇到大浪，被淹死在海裡。",
+       "hint": "海上起了大大的浪……"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "精衛為什麼每天銜石頭和樹枝丟進大海？",
+       "q_py": "jīng wèi wèi shén me měi tiān xián shí tou hé shù zhī diū jìn dà hǎi",
+       "q_en": "Why did Jingwei carry stones and twigs into the sea every day?",
+       "keywords": [
+        "填平",
+        "填海",
+        "報仇",
+        "报仇",
+        "恨",
+        "不讓",
+        "不让",
+        "別人",
+        "别人"
+       ],
+       "answer": "因為她恨大海奪走了她的生命，想把大海填平，不讓別人再被淹死。",
+       "hint": "想想她被大海害了以後，心裡想做什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「精衛填海」這個成語，現在用來形容什麼樣的人？",
+       "q_py": "jīng wèi tián hǎi zhè ge chéng yǔ xiàn zài yòng lái xíng róng shén me yàng de rén",
+       "q_en": "What kind of person does the idiom \"Jingwei fills the sea\" describe today?",
+       "keywords": [
+        "不放棄",
+        "不放弃",
+        "不怕困難",
+        "不怕困难",
+        "堅持",
+        "坚持",
+        "毅力",
+        "決心",
+        "决心",
+        "意志"
+       ],
+       "answer": "形容意志堅定、不怕困難、堅持到底的人。",
+       "hint": "精衛一直做同一件事，從來不停……"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "小小的鳥想填平大海，你覺得牠的做法值得學習嗎？為什麼？",
+       "q_py": "xiǎo xiǎo de niǎo xiǎng tián píng dà hǎi nǐ jué de tā de zuò fǎ zhí dé xué xí ma wèi shén me",
+       "q_en": "A tiny bird wants to fill up the sea. Do you think we should learn from it? Why?",
+       "sample": "值得學習，因為牠不怕困難、一直堅持；不過做事也要想想方法，才能更有效。",
+       "praise": "你能說出理由，想得很周到！"
+      }
+     ]
+    },
+    "m": {
+     "id": "tWXQJ5XpzIs",
+     "title": "《成語故事》九牛一毛 司馬遷史記",
+     "channel": "《成語故事》卡通動畫系列",
+     "topic": "成語出處・司馬遷與《史記》",
+     "why": "成語出自司馬遷〈報任安書〉，從他忍辱完成《史記》的故事，帶中學生理解成語本義與生命價值的思考。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "司馬遷寫的是哪一部歷史名著？",
+       "q_py": "sī mǎ qiān xiě de shì nǎ yí bù lì shǐ míng zhù",
+       "q_en": "Which famous history book did Sima Qian write?",
+       "keywords": [
+        "史記",
+        "史记"
+       ],
+       "answer": "司馬遷寫的是《史記》。",
+       "hint": "被稱為「史家之絕唱」的那部書。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "司馬遷是因為替哪一位將軍說話，而被漢武帝處罰？",
+       "q_py": "sī mǎ qiān shì yīn wèi tì nǎ yí wèi jiāng jūn shuō huà ér bèi hàn wǔ dì chǔ fá",
+       "q_en": "Sima Qian was punished by Emperor Wu of Han for speaking up for which general?",
+       "keywords": [
+        "李陵"
+       ],
+       "answer": "他因為替投降匈奴的將軍李陵說話而被處罰。",
+       "hint": "這位將軍打了敗仗，投降了匈奴。"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "司馬遷為什麼說自己如果就這樣死去，就像「九牛亡一毛」？",
+       "q_py": "sī mǎ qiān wèi shén me shuō zì jǐ rú guǒ jiù zhè yàng sǐ qù jiù xiàng jiǔ niú wáng yì máo",
+       "q_en": "Why did Sima Qian say that dying like that would be like \"nine oxen losing one hair\"?",
+       "keywords": [
+        "不重要",
+        "沒有價值",
+        "没有价值",
+        "微不足道",
+        "沒人在乎",
+        "没人在乎",
+        "沒意義",
+        "没意义",
+        "無足輕重",
+        "无足轻重"
+       ],
+       "answer": "因為那時死去，在別人眼中毫無價值、微不足道，就像九頭牛身上少了一根毛。",
+       "hint": "九頭牛少了一根毛，有人會發現嗎？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "司馬遷選擇忍辱活下來完成《史記》，這說明他是一個怎樣的人？",
+       "q_py": "sī mǎ qiān xuǎn zé rěn rǔ huó xià lái wán chéng shǐ jì zhè shuō míng tā shì yí ge zěn yàng de rén",
+       "q_en": "Sima Qian chose to endure humiliation and live on to finish the Records. What does this show about him?",
+       "sample": "說明他意志堅強、有遠大的志向，認為完成有意義的事比一時的面子更重要。",
+       "praise": "你能把人物的選擇和品格連結起來，很好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得用「九牛一毛」比喻自己的死，這個說法好在哪裡？",
+       "q_py": "nǐ jué de yòng jiǔ niú yì máo bǐ yù zì jǐ de sǐ zhè ge shuō fǎ hǎo zài nǎ lǐ",
+       "q_en": "What do you think makes \"one hair from nine oxen\" a good way to describe his own death?",
+       "sample": "用很多牛和一根毛的強烈對比，讓人一下子就感受到那種死毫無分量，比直接說「不重要」更生動、更有力。",
+       "praise": "你很會分析作者的用詞，真不錯！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2026-12-29",
    "picks": {
@@ -4473,338 +4818,6 @@
        "q_en": "Do you think it was wise of Lord Mengchang to take in retainers with all kinds of skills? Why?",
        "sample": "是聰明的，因為每個人都有長處，不能因為本領小就看不起人；不過也要注意用人的品德。",
        "praise": "你的評論有理有據，很好！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "picks": {
-    "k": {
-     "id": "Xs-wkm2nmv8",
-     "title": "佳佳老師說故事 EP120《北風與太陽》",
-     "channel": "佳佳老師說故事",
-     "topic": "伊索寓言・溫柔的力量",
-     "why": "經典的北風與太陽比賽故事，情節簡單、對比清楚，佳佳老師語速柔和，適合幼兒理解「溫柔比用力更有用」。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "北風和太陽想讓路上的人脫下什麼？",
-       "q_py": "běi fēng hé tài yáng xiǎng ràng lù shàng de rén tuō xià shén me",
-       "q_en": "What did the North Wind and the Sun want the man on the road to take off?",
-       "keywords": [
-        "外套",
-        "大衣",
-        "衣服",
-        "斗篷",
-        "袍子"
-       ],
-       "answer": "想讓他脫下外套。",
-       "hint": "是穿在身上、保暖的東西喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "北風用力吹的時候，那個人怎麼了？",
-       "q_py": "běi fēng yòng lì chuī de shí hòu nà ge rén zěn me le",
-       "q_en": "What did the man do when the North Wind blew hard?",
-       "keywords": [
-        "緊",
-        "抓緊",
-        "拉緊",
-        "包緊",
-        "裹緊",
-        "更緊",
-        "冷"
-       ],
-       "answer": "他覺得好冷，把外套抓得更緊了。",
-       "hint": "風很大、很冷的時候，你會怎麼拉衣服？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "太陽出來以後，那個人為什麼脫下外套？",
-       "q_py": "tài yáng chū lái yǐ hòu nà ge rén wèi shén me tuō xià wài tào",
-       "q_en": "After the Sun came out, why did the man take off his coat?",
-       "keywords": [
-        "熱",
-        "暖",
-        "溫暖",
-        "好熱",
-        "太熱",
-        "暖和"
-       ],
-       "answer": "因為太陽照得暖暖的，他覺得很熱。",
-       "hint": "太陽照在身上是什麼感覺？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "這個故事告訴我們什麼道理？",
-       "q_py": "zhè ge gù shì gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does this story teach us?",
-       "sample": "溫柔、友善的方法，比用力氣更有用。",
-       "praise": "你想得很好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你想請朋友幫忙時，會像北風還是像太陽？為什麼？",
-       "q_py": "nǐ xiǎng qǐng péng yǒu bāng máng shí huì xiàng běi fēng hái shì xiàng tài yáng wèi shén me",
-       "q_en": "When you want a friend to help you, are you like the Wind or the Sun? Why?",
-       "sample": "我會像太陽，好好地說「請」，朋友就會開心地幫我。",
-       "praise": "你是一個溫暖的好朋友！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "gWTyE0CCkes",
-     "title": "寶吉祥成語故事 第一輯《杯弓蛇影》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語・不要疑神疑鬼",
-     "why": "成語故事有趣好懂：客人把酒杯裡弓的影子看成蛇而生病，適合低年級認識成語並學會不要自己嚇自己。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "客人在酒杯裡好像看到了什麼？",
-       "q_py": "kè rén zài jiǔ bēi lǐ hǎo xiàng kàn dào le shén me",
-       "q_en": "What did the guest seem to see in his wine cup?",
-       "keywords": [
-        "蛇",
-        "小蛇",
-        "一條蛇"
-       ],
-       "answer": "他好像看到杯子裡有一條蛇。",
-       "hint": "成語的第三個字就是答案！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "杯子裡的「蛇」其實是什麼？",
-       "q_py": "bēi zi lǐ de shé qí shí shì shén me",
-       "q_en": "What was the \"snake\" in the cup really?",
-       "keywords": [
-        "弓",
-        "影子",
-        "倒影",
-        "弓的影子"
-       ],
-       "answer": "其實是牆上掛的弓映在酒裡的影子。",
-       "hint": "牆上掛著一樣東西，成語的第二個字！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼客人知道真相後，病就好了？",
-       "q_py": "wèi shén me kè rén zhī dào zhēn xiàng hòu bìng jiù hǎo le",
-       "q_en": "Why did the guest get better after he learned the truth?",
-       "keywords": [
-        "不怕",
-        "不害怕",
-        "放心",
-        "安心",
-        "不擔心",
-        "沒有蛇"
-       ],
-       "answer": "因為他知道沒有蛇，就不再害怕、擔心了。",
-       "hint": "他的病是因為心裡很怎麼樣？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "「杯弓蛇影」這個成語是用來形容什麼樣的人？",
-       "q_py": "bēi gōng shé yǐng zhè ge chéng yǔ shì yòng lái xíng róng shén me yàng de rén",
-       "q_en": "What kind of person does the idiom \"bei gong she ying\" describe?",
-       "keywords": [
-        "疑神疑鬼",
-        "多疑",
-        "自己嚇自己",
-        "亂想",
-        "懷疑",
-        "胡思亂想",
-        "害怕"
-       ],
-       "answer": "形容疑神疑鬼、自己嚇自己的人。",
-       "hint": "想一想客人是被真的蛇嚇到的嗎？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你有沒有自己嚇自己的經驗？後來怎麼發現沒事的？",
-       "q_py": "nǐ yǒu méi yǒu zì jǐ xià zì jǐ de jīng yàn hòu lái zěn me fā xiàn méi shì de",
-       "q_en": "Have you ever scared yourself for no reason? How did you find out everything was fine?",
-       "sample": "有一次晚上我以為窗外有怪物，打開燈才發現是樹的影子。",
-       "praise": "謝謝你分享自己的經驗！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "teAkbyMm2SE",
-     "title": "「看動畫．學歷史」第一集：孔子（普通話）",
-     "channel": "香港教育大學中文動畫系列",
-     "topic": "歷史人物・孔子與教育",
-     "why": "香港教育大學製作的普通話歷史動畫，介紹「至聖先師」孔子，適合高年級認識重要歷史人物與「有教無類」的精神。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孔子是哪一個國家的人？",
-       "q_py": "kǒng zǐ shì nǎ yí ge guó jiā de rén",
-       "q_en": "Which state was Confucius from?",
-       "keywords": [
-        "魯",
-        "魯國",
-        "鲁国"
-       ],
-       "answer": "孔子是春秋時代魯國人。",
-       "hint": "春秋時代的一個國家，只有一個字！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "孔子最有名的身分是什麼？",
-       "q_py": "kǒng zǐ zuì yǒu míng de shēn fèn shì shén me",
-       "q_en": "What is Confucius most famous for being?",
-       "keywords": [
-        "老師",
-        "老师",
-        "教育家",
-        "教書",
-        "先師",
-        "思想家"
-       ],
-       "answer": "孔子是偉大的老師和教育家。",
-       "hint": "他收了很多學生喔！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼孔子被稱為「至聖先師」？",
-       "q_py": "wèi shén me kǒng zǐ bèi chēng wéi zhì shèng xiān shī",
-       "q_en": "Why is Confucius called the \"Greatest Sage and First Teacher\"?",
-       "keywords": [
-        "學生",
-        "教育",
-        "教書",
-        "弟子",
-        "老師",
-        "教了很多"
-       ],
-       "answer": "因為他教了很多學生，對後來的教育影響非常大。",
-       "hint": "「師」這個字和什麼工作有關？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "孔子說「有教無類」，意思是什麼？",
-       "q_py": "kǒng zǐ shuō yǒu jiào wú lèi yì si shì shén me",
-       "q_en": "Confucius said \"you jiao wu lei.\" What does it mean?",
-       "keywords": [
-        "不管",
-        "每個人",
-        "所有人",
-        "不分",
-        "任何人",
-        "都可以",
-        "都能"
-       ],
-       "answer": "不管是什麼身分的人，都可以來讀書、受教育。",
-       "hint": "想一想：誰可以當孔子的學生？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得孔子的哪一個想法到現在還很有用？為什麼？",
-       "q_py": "nǐ jué de kǒng zǐ de nǎ yí ge xiǎng fǎ dào xiàn zài hái hěn yǒu yòng wèi shén me",
-       "q_en": "Which of Confucius's ideas do you think is still useful today? Why?",
-       "sample": "「有教無類」到現在還很重要，因為每個孩子都應該有上學的機會。",
-       "praise": "你把古人的想法連結到今天，很棒！"
-      }
-     ]
-    },
-    "m": {
-     "id": "w2RxH0TVqQo",
-     "title": "寶吉祥成語故事 第三輯《抱薪救火》",
-     "channel": "寶吉祥文史教育協會",
-     "topic": "成語出處・戰國歷史與比喻",
-     "why": "成語出自戰國時魏國割地事秦的史事，能引導中學生理解比喻手法，並思考解決問題時「治標」與「治本」的差別。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡，是哪一個國家不斷攻打魏國？",
-       "q_py": "gù shì lǐ shì nǎ yí ge guó jiā bú duàn gōng dǎ wèi guó",
-       "q_en": "In the story, which state kept attacking the State of Wei?",
-       "keywords": [
-        "秦",
-        "秦國",
-        "秦国"
-       ],
-       "answer": "是秦國。",
-       "hint": "戰國七雄裡最強、後來統一天下的國家。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "魏國用什麼東西去向秦國求和？",
-       "q_py": "wèi guó yòng shén me dōng xi qù xiàng qín guó qiú hé",
-       "q_en": "What did Wei give to Qin to ask for peace?",
-       "keywords": [
-        "土地",
-        "地",
-        "割地",
-        "城",
-        "城池"
-       ],
-       "answer": "魏國割讓土地給秦國求和。",
-       "hint": "國家最重要的東西之一，可以「割」出去。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "為什麼割地不能讓秦國停止進攻？",
-       "q_py": "wèi shén me gē dì bù néng ràng qín guó tíng zhǐ jìn gōng",
-       "q_en": "Why couldn't giving away land stop Qin from attacking?",
-       "keywords": [
-        "貪",
-        "貪心",
-        "更多",
-        "不滿足",
-        "野心",
-        "越來越強",
-        "還要"
-       ],
-       "answer": "因為秦國很貪心，得到土地後會更強大，還想要更多。",
-       "hint": "秦國拿到土地以後，會滿足嗎？"
-      },
-      {
-       "type": "fact",
-       "level": "interpret",
-       "q": "成語裡的「薪」和「火」各比喻什麼？",
-       "q_py": "chéng yǔ lǐ de xīn hé huǒ gè bǐ yù shén me",
-       "q_en": "In the idiom, what do the \"firewood\" and the \"fire\" each stand for?",
-       "keywords": [
-        "土地",
-        "秦",
-        "侵略",
-        "野心",
-        "貪心",
-        "進攻"
-       ],
-       "answer": "「薪」比喻魏國的土地，「火」比喻秦國的侵略野心。",
-       "hint": "柴丟進火裡，火會變大還是變小？"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你認為「抱薪救火」這個比喻用得好嗎？請舉一個生活中的例子。",
-       "q_py": "nǐ rèn wéi bào xīn jiù huǒ zhè ge bǐ yù yòng de hǎo ma qǐng jǔ yí ge shēng huó zhōng de lì zi",
-       "q_en": "Do you think the \"carrying firewood to put out a fire\" metaphor works well? Give an example from daily life.",
-       "sample": "用得很好，形象又清楚。例如用罵人來解決吵架，只會讓衝突更大。",
-       "praise": "你的例子很貼切，分析得有條理！"
       }
      ]
     }
