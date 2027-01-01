@@ -1,6 +1,342 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "picks": {
+    "k": {
+     "id": "X2gyZ8KDMJA",
+     "title": "兒童有聲繪本故事《14只老鼠去春遊》",
+     "channel": "格子酱讲绘本",
+     "topic": "繪本・家人與春天",
+     "why": "經典繪本「14隻老鼠」系列，老鼠一大家子一起到野外春遊，畫面溫暖、節奏輕柔，適合幼兒感受大自然和家人相處的快樂。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "故事裡有幾隻老鼠？",
+       "q_py": "gù shì lǐ yǒu jǐ zhī lǎo shǔ",
+       "q_en": "How many mice are in the story?",
+       "keywords": [
+        "14",
+        "十四"
+       ],
+       "answer": "有十四隻老鼠。",
+       "hint": "看看書名裡的數字喔！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "老鼠一家人在什麼季節出去玩？",
+       "q_py": "lǎo shǔ yì jiā rén zài shén me jì jié chū qù wán",
+       "q_en": "In which season does the mouse family go out to play?",
+       "keywords": [
+        "春天",
+        "春"
+       ],
+       "answer": "他們在春天出去玩。",
+       "hint": "花開了、草變綠的季節！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼老鼠們要在春天出去玩？",
+       "q_py": "wèi shén me lǎo shǔ men yào zài chūn tiān chū qù wán",
+       "q_en": "Why do the mice go out to play in spring?",
+       "keywords": [
+        "暖和",
+        "溫暖",
+        "温暖",
+        "花開",
+        "花开",
+        "天氣好",
+        "天气好",
+        "漂亮",
+        "舒服",
+        "不冷"
+       ],
+       "answer": "因為春天天氣暖和，花都開了，外面很漂亮。",
+       "hint": "春天的天氣是冷還是暖呢？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "一家人一起出去玩，為什麼會很開心？",
+       "q_py": "yì jiā rén yì qǐ chū qù wán wèi shén me huì hěn kāi xīn",
+       "q_en": "Why is it so much fun when the whole family goes out together?",
+       "sample": "因為大家可以一起看花、一起吃東西、一起玩，互相幫忙，就很快樂。",
+       "praise": "你說得真好！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果你去春遊，你想和誰一起去？為什麼？",
+       "q_py": "rú guǒ nǐ qù chūn yóu nǐ xiǎng hé shéi yì qǐ qù wèi shén me",
+       "q_en": "If you went on a spring outing, who would you want to go with? Why?",
+       "sample": "我想和爸爸媽媽一起去，因為我們可以一起野餐、看花。",
+       "praise": "好棒的想法！"
+      }
+     ]
+    },
+    "p1": {
+     "id": "5Ar8h_ioggE",
+     "title": "《成語故事》望梅止渴 曹操的智慧",
+     "channel": "《成語故事》卡通動畫系列",
+     "topic": "成語・機智",
+     "why": "簡單好懂的成語故事：曹操用「前面有梅林」讓口渴的士兵打起精神，適合低年級認識成語並討論機智與說法。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "士兵們走了很久，遇到了什麼困難？",
+       "q_py": "shì bīng men zǒu le hěn jiǔ yù dào le shén me kùn nán",
+       "q_en": "After marching for a long time, what problem did the soldiers have?",
+       "keywords": [
+        "口渴",
+        "渴",
+        "沒有水",
+        "没有水",
+        "找不到水",
+        "沒水",
+        "没水"
+       ],
+       "answer": "士兵們很口渴，卻找不到水喝。",
+       "hint": "他們很想喝什麼？"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "曹操告訴士兵，前面有什麼？",
+       "q_py": "cáo cāo gào sù shì bīng qián miàn yǒu shén me",
+       "q_en": "What did Cao Cao tell the soldiers was up ahead?",
+       "keywords": [
+        "梅",
+        "梅子",
+        "梅林",
+        "梅樹",
+        "梅树"
+       ],
+       "answer": "曹操說前面有一大片梅林。",
+       "hint": "是一種酸酸的水果！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "士兵聽到有梅子，為什麼就不那麼渴了？",
+       "q_py": "shì bīng tīng dào yǒu méi zi wèi shén me jiù bú nà me kě le",
+       "q_en": "Why did the soldiers feel less thirsty when they heard about the plums?",
+       "keywords": [
+        "酸",
+        "口水",
+        "流口水"
+       ],
+       "answer": "因為想到酸酸的梅子，嘴裡就流出口水，覺得沒那麼渴了。",
+       "hint": "想到酸酸的東西，你的嘴巴會怎樣？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「望梅止渴」現在用來比喻什麼？",
+       "q_py": "wàng méi zhǐ kě xiàn zài yòng lái bǐ yù shén me",
+       "q_en": "What does the idiom 望梅止渴 mean today?",
+       "keywords": [
+        "空想",
+        "想像",
+        "想象",
+        "安慰",
+        "假的",
+        "幻想"
+       ],
+       "answer": "比喻用空想或幻想來安慰自己。",
+       "hint": "梅子是真的吃到了嗎？"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "你覺得曹操說前面有梅林，這樣做好不好？為什麼？",
+       "q_py": "nǐ jué de cáo cāo shuō qián miàn yǒu méi lín zhè yàng zuò hǎo bù hǎo wèi shén me",
+       "q_en": "Do you think it was a good idea for Cao Cao to say there was a plum grove ahead? Why?",
+       "sample": "我覺得很聰明，因為他讓大家有力氣繼續走，最後找到水；但如果一直騙人，大家就不相信他了。",
+       "praise": "你想得很仔細！"
+      }
+     ]
+    },
+    "p2": {
+     "id": "YCQCbj8vJQU",
+     "title": "《山海經故事》後羿射日",
+     "channel": "《山海經故事》動畫系列",
+     "topic": "神話・英雄與勇氣",
+     "why": "中國經典神話：十個太陽烤焦大地，后羿射下九個拯救百姓，適合中高年級認識神話人物並討論英雄精神。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "很久以前，天上有幾個太陽？",
+       "q_py": "hěn jiǔ yǐ qián tiān shàng yǒu jǐ ge tài yáng",
+       "q_en": "Long ago, how many suns were in the sky?",
+       "keywords": [
+        "十個",
+        "十个",
+        "10",
+        "十"
+       ],
+       "answer": "天上有十個太陽。",
+       "hint": "比九個多一個！"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "后羿射下了幾個太陽？",
+       "q_py": "hòu yì shè xià le jǐ ge tài yáng",
+       "q_en": "How many suns did Hou Yi shoot down?",
+       "keywords": [
+        "九個",
+        "九个",
+        "9",
+        "九"
+       ],
+       "answer": "后羿射下了九個太陽。",
+       "hint": "最後天上只剩一個喔！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "為什麼后羿要射下太陽？",
+       "q_py": "wèi shén me hòu yì yào shè xià tài yáng",
+       "q_en": "Why did Hou Yi shoot down the suns?",
+       "keywords": [
+        "太熱",
+        "太热",
+        "乾旱",
+        "干旱",
+        "曬",
+        "晒",
+        "枯",
+        "活不下去",
+        "受苦",
+        "烤"
+       ],
+       "answer": "因為十個太陽一起出來，大地太熱，莊稼枯死，人們活不下去。",
+       "hint": "十個太陽一起照，天氣會怎樣？"
+      },
+      {
+       "type": "open",
+       "level": "interpret",
+       "q": "從這個故事可以看出后羿是一個怎樣的人？",
+       "q_py": "cóng zhè ge gù shì kě yǐ kàn chū hòu yì shì yí ge zěn yàng de rén",
+       "q_en": "From this story, what kind of person do you think Hou Yi was?",
+       "sample": "后羿勇敢又有本領，願意為百姓解決困難，而且他留下一個太陽，懂得大家還需要陽光。",
+       "praise": "你的分析很有道理！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "如果天上真的有十個太陽，你的生活會變成怎樣？",
+       "q_py": "rú guǒ tiān shàng zhēn de yǒu shí ge tài yáng nǐ de shēng huó huì biàn chéng zěn yàng",
+       "q_en": "If there really were ten suns in the sky, how would your life change?",
+       "sample": "會熱得沒辦法出門，河水乾掉，植物長不出來，我們就沒有東西吃了。",
+       "praise": "你的想像力真豐富！"
+      }
+     ]
+    },
+    "m": {
+     "id": "O512Ujb_WkE",
+     "title": "《成語故事》草木皆兵 別疑神疑鬼",
+     "channel": "《成語故事》卡通動畫系列",
+     "topic": "成語出處・淝水之戰",
+     "why": "出自《晉書》淝水之戰，前秦苻堅大軍受挫後把山上草木看成敵兵，適合中學生探討成語出處、心理描寫與歷史成敗。",
+     "quiz": [
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "這個成語故事發生在哪一場戰爭？",
+       "q_py": "zhè ge chéng yǔ gù shì fā shēng zài nǎ yì chǎng zhàn zhēng",
+       "q_en": "Which battle does this idiom story come from?",
+       "keywords": [
+        "淝水",
+        "肥水"
+       ],
+       "answer": "發生在東晉和前秦的淝水之戰。",
+       "hint": "和一條河的名字有關。"
+      },
+      {
+       "type": "fact",
+       "level": "retrieve",
+       "q": "苻堅看到八公山上的草木，以為那是什麼？",
+       "q_py": "fú jiān kàn dào bā gōng shān shàng de cǎo mù yǐ wéi nà shì shén me",
+       "q_en": "When Fu Jian saw the plants on Mount Bagong, what did he think they were?",
+       "keywords": [
+        "晉兵",
+        "晋兵",
+        "晉軍",
+        "晋军",
+        "士兵",
+        "軍隊",
+        "军队",
+        "敵軍",
+        "敌军",
+        "敵兵",
+        "敌兵"
+       ],
+       "answer": "他以為山上的草木都是晉軍的士兵。",
+       "hint": "看看成語最後一個字！"
+      },
+      {
+       "type": "fact",
+       "level": "infer",
+       "q": "苻堅為什麼會把草木看成敵兵？",
+       "q_py": "fú jiān wèi shén me huì bǎ cǎo mù kàn chéng dí bīng",
+       "q_en": "Why did Fu Jian mistake the plants for enemy soldiers?",
+       "keywords": [
+        "害怕",
+        "緊張",
+        "紧张",
+        "心虛",
+        "心虚",
+        "恐懼",
+        "恐惧",
+        "慌",
+        "打敗",
+        "打败",
+        "敗仗",
+        "败仗"
+       ],
+       "answer": "因為他先吃了敗仗，又看到晉軍陣容整齊，心裡害怕緊張，才會疑神疑鬼。",
+       "hint": "他那時候的心情怎麼樣？"
+      },
+      {
+       "type": "fact",
+       "level": "interpret",
+       "q": "「草木皆兵」現在用來形容什麼樣的心理狀態？",
+       "q_py": "cǎo mù jiē bīng xiàn zài yòng lái xíng róng shén me yàng de xīn lǐ zhuàng tài",
+       "q_en": "What state of mind does the idiom 草木皆兵 describe today?",
+       "keywords": [
+        "害怕",
+        "緊張",
+        "紧张",
+        "疑神疑鬼",
+        "驚慌",
+        "惊慌",
+        "多疑",
+        "驚恐",
+        "惊恐"
+       ],
+       "answer": "形容人極度驚慌、疑神疑鬼，把一點小動靜都當成危險。",
+       "hint": "副標題「別疑神疑鬼」就是提示！"
+      },
+      {
+       "type": "open",
+       "level": "evaluate",
+       "q": "苻堅帶著大軍卻打了敗仗，你認為最主要的原因是什麼？",
+       "q_py": "fú jiān dài zhe dà jūn què dǎ le bài zhàng nǐ rèn wéi zuì zhǔ yào de yuán yīn shì shén me",
+       "q_en": "Fu Jian led a huge army but still lost. What do you think was the main reason?",
+       "sample": "我認為是他太驕傲輕敵，一受挫又慌了陣腳；人多不代表一定贏，冷靜和團結更重要。",
+       "praise": "你的評論很有見地！"
+      }
+     ]
+    }
+   }
+  },
   {
    "date": "2027-01-01",
    "picks": {
@@ -4565,309 +4901,6 @@
        "q_en": "Give an example of 'a cup of water on a cartload of burning firewood' from daily life, and say how it could be improved.",
        "sample": "考試前一天才讀一小時書，對整本課本來說只是杯水車薪；應該每天固定複習，慢慢累積。",
        "praise": "你能把成語連結到生活，很棒！"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "picks": {
-    "k": {
-     "id": "nfadm78_Akk",
-     "title": "佳佳老師說故事 EP79《年獸來了》",
-     "channel": "佳佳老師說故事",
-     "topic": "繪本・過年習俗",
-     "why": "用溫柔的語氣講年獸的民間故事，順便認識貼紅色春聯、放鞭炮等過年習俗，適合幼兒聽故事、說感受。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "故事裡那隻很可怕的怪獸叫什麼名字？",
-       "q_py": "gù shì lǐ nà zhī hěn kě pà de guài shòu jiào shén me míng zi",
-       "q_en": "What is the name of the scary monster in the story?",
-       "keywords": [
-        "年獸",
-        "年兽",
-        "年"
-       ],
-       "answer": "牠叫做年獸。",
-       "hint": "牠的名字和「過年」有關喔！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "年獸最怕什麼顏色？",
-       "q_py": "nián shòu zuì pà shén me yán sè",
-       "q_en": "What color is the Nian monster most afraid of?",
-       "keywords": [
-        "紅",
-        "红"
-       ],
-       "answer": "年獸最怕紅色。",
-       "hint": "就是春聯和紅包的顏色！"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "大家為什麼要放鞭炮？",
-       "q_py": "dà jiā wèi shén me yào fàng biān pào",
-       "q_en": "Why did everyone set off firecrackers?",
-       "keywords": [
-        "趕走",
-        "赶走",
-        "嚇",
-        "吓",
-        "怕",
-        "跑"
-       ],
-       "answer": "因為年獸怕很大的聲音，放鞭炮可以把年獸嚇跑。",
-       "hint": "鞭炮的聲音很大，年獸聽到會怎麼樣？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "故事最後，大家過年的時候心情怎麼樣？",
-       "q_py": "gù shì zuì hòu dà jiā guò nián de shí hòu xīn qíng zěn me yàng",
-       "q_en": "At the end of the story, how did everyone feel during the New Year?",
-       "sample": "大家很開心，因為不用再怕年獸，可以一起熱熱鬧鬧過年。",
-       "praise": "你說得真好！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你家過年的時候會做什麼？你最喜歡哪一件事？",
-       "q_py": "nǐ jiā guò nián de shí hòu huì zuò shén me nǐ zuì xǐ huān nǎ yí jiàn shì",
-       "q_en": "What does your family do at New Year? Which thing do you like best?",
-       "sample": "我們會貼春聯、吃年夜飯，我最喜歡拿紅包。",
-       "praise": "謝謝你分享你家的過年！"
-      }
-     ]
-    },
-    "p1": {
-     "id": "Y4Xd8lrmRRU",
-     "title": "聽聽成語故事 44【守株待兔】",
-     "channel": "momokids 親子台",
-     "topic": "寓言成語・不勞而獲",
-     "why": "經典寓言《守株待兔》情節簡單、道理清楚，由親子台姐姐講解成語，適合低年級認識成語並思考努力的重要。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "有一天，農夫在田邊看到一隻兔子撞到了什麼？",
-       "q_py": "yǒu yì tiān nóng fū zài tián biān kàn dào yì zhī tù zi zhuàng dào le shén me",
-       "q_en": "One day, what did the farmer see a rabbit crash into next to his field?",
-       "keywords": [
-        "樹",
-        "树",
-        "樹樁",
-        "树桩",
-        "木頭",
-        "株"
-       ],
-       "answer": "兔子撞到了一根樹樁。",
-       "hint": "成語裡的「株」就是它！"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "撿到兔子以後，農夫每天都做什麼？",
-       "q_py": "jiǎn dào tù zi yǐ hòu nóng fū měi tiān dōu zuò shén me",
-       "q_en": "After he picked up the rabbit, what did the farmer do every day?",
-       "keywords": [
-        "等",
-        "守",
-        "坐"
-       ],
-       "answer": "他每天坐在樹樁旁邊，等兔子再撞上來。",
-       "hint": "成語裡的「待」是什麼意思？"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "最後農夫的田為什麼長滿了雜草？",
-       "q_py": "zuì hòu nóng fū de tián wèi shén me zhǎng mǎn le zá cǎo",
-       "q_en": "Why was the farmer's field full of weeds in the end?",
-       "keywords": [
-        "不種",
-        "不种",
-        "沒有種",
-        "没有种",
-        "不工作",
-        "偷懶",
-        "偷懒",
-        "只等",
-        "不做"
-       ],
-       "answer": "因為他只等兔子，不再下田工作，田就荒掉了。",
-       "hint": "他每天都在等，有沒有照顧他的田？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「守株待兔」告訴我們什麼道理？",
-       "q_py": "shǒu zhū dài tù gào sù wǒ men shén me dào lǐ",
-       "q_en": "What lesson does the idiom 'waiting by a tree stump for a rabbit' teach us?",
-       "sample": "不能只等好運氣，要靠自己努力才會有收穫。",
-       "praise": "你懂這個成語了！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "如果你是農夫的好朋友，你會跟他說什麼？",
-       "q_py": "rú guǒ nǐ shì nóng fū de hǎo péng yǒu nǐ huì gēn tā shuō shén me",
-       "q_en": "If you were the farmer's good friend, what would you tell him?",
-       "sample": "我會跟他說：兔子不會天天來，快回去種田吧！",
-       "praise": "你是一個會幫助朋友的人！"
-      }
-     ]
-    },
-    "p2": {
-     "id": "sNDLqr0lr20",
-     "title": "紙上談兵【成語故事系列】",
-     "channel": "學習吧LearnMode",
-     "topic": "成語典故・趙括與長平之戰",
-     "why": "學習吧「成語練功坊」為國小國語課製作的成語動畫，透過戰國時代趙括的故事，讓中高年級理解成語由來與「實際經驗」的重要。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「紙上談兵」說的是戰國時代哪一個人的故事？",
-       "q_py": "zhǐ shàng tán bīng shuō de shì zhàn guó shí dài nǎ yí ge rén de gù shì",
-       "q_en": "The idiom 'discussing war on paper' tells the story of which person from the Warring States period?",
-       "keywords": [
-        "趙括",
-        "赵括",
-        "括"
-       ],
-       "answer": "是趙國將軍的兒子趙括。",
-       "hint": "他是趙國人，名字只有兩個字。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "趙王後來讓趙括代替了哪一位老將軍？",
-       "q_py": "zhào wáng hòu lái ràng zhào kuò dài tì le nǎ yí wèi lǎo jiāng jūn",
-       "q_en": "Which old general did the King of Zhao later replace with Zhao Kuo?",
-       "keywords": [
-        "廉頗",
-        "廉颇"
-       ],
-       "answer": "趙括代替了老將軍廉頗。",
-       "hint": "這位老將軍一直守著不出戰。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "趙括讀了很多兵書，為什麼還是打了敗仗？",
-       "q_py": "zhào kuò dú le hěn duō bīng shū wèi shén me hái shì dǎ le bài zhàng",
-       "q_en": "Zhao Kuo read many books on war. Why did he still lose the battle?",
-       "keywords": [
-        "經驗",
-        "经验",
-        "驕傲",
-        "骄傲",
-        "輕敵",
-        "轻敌",
-        "不會變通",
-        "只會說",
-        "只会说",
-        "衝動",
-        "冲动"
-       ],
-       "answer": "因為他只會讀書、說道理，沒有真正打仗的經驗，又太驕傲輕敵。",
-       "hint": "會說和會做，一樣嗎？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "「紙上談兵」是什麼意思？請用它說一個句子。",
-       "q_py": "zhǐ shàng tán bīng shì shén me yì sì qǐng yòng tā shuō yí ge jù zi",
-       "q_en": "What does 'discussing war on paper' mean? Please use it in a sentence.",
-       "sample": "意思是只會空談理論，不能解決實際問題。例如：他把游泳的方法背得很熟，卻從來不下水，只是紙上談兵。",
-       "praise": "你會用成語造句了，真厲害！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你覺得讀書學到的知識和實際練習，哪一個比較重要？為什麼？",
-       "q_py": "nǐ jué de dú shū xué dào de zhī shì hé shí jì liàn xí nǎ yí ge bǐ jiào zhòng yào wèi shén me",
-       "q_en": "Which do you think is more important: knowledge from books or real practice? Why?",
-       "sample": "兩個都重要。讀書讓我們知道方法，但要多練習才會真的會，像趙括就是只讀書不練習才失敗。",
-       "praise": "你的想法很有條理！"
-      }
-     ]
-    },
-    "m": {
-     "id": "P4iFK5tZCRg",
-     "title": "負荊請罪【成語故事系列】",
-     "channel": "學習吧LearnMode",
-     "topic": "成語出處・《史記》廉頗與藺相如",
-     "why": "故事出自《史記・廉頗藺相如列傳》，可以帶中學生討論「以國家為重」與勇於認錯，並延伸認識原典與人物性格。",
-     "quiz": [
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "「負荊請罪」的故事裡，是誰背著荊條去道歉？",
-       "q_py": "fù jīng qǐng zuì de gù shì lǐ shì shéi bēi zhe jīng tiáo qù dào qiàn",
-       "q_en": "In the story behind 'carrying thorns to ask for punishment', who carried thorny sticks to apologize?",
-       "keywords": [
-        "廉頗",
-        "廉颇"
-       ],
-       "answer": "是趙國大將軍廉頗。",
-       "hint": "他是一位很會打仗的老將軍。"
-      },
-      {
-       "type": "fact",
-       "level": "retrieve",
-       "q": "廉頗去向誰請罪？",
-       "q_py": "lián pō qù xiàng shéi qǐng zuì",
-       "q_en": "To whom did Lian Po go to ask for forgiveness?",
-       "keywords": [
-        "藺相如",
-        "蔺相如",
-        "相如"
-       ],
-       "answer": "他去向藺相如請罪。",
-       "hint": "這個人曾經「完璧歸趙」。"
-      },
-      {
-       "type": "fact",
-       "level": "infer",
-       "q": "藺相如為什麼一直避開廉頗，不和他爭吵？",
-       "q_py": "lìn xiàng rú wèi shén me yì zhí bì kāi lián pō bù hé tā zhēng chǎo",
-       "q_en": "Why did Lin Xiangru keep avoiding Lian Po instead of arguing with him?",
-       "keywords": [
-        "國家",
-        "国家",
-        "趙國",
-        "赵国",
-        "秦",
-        "團結",
-        "团结",
-        "不和"
-       ],
-       "answer": "因為他以國家為重，怕兩人不和會讓秦國有機會攻打趙國。",
-       "hint": "如果趙國的兩個重要大臣吵架，誰最高興？"
-      },
-      {
-       "type": "open",
-       "level": "interpret",
-       "q": "廉頗從看不起藺相如到負荊請罪，他的想法有什麼轉變？",
-       "q_py": "lián pō cóng kàn bù qǐ lìn xiàng rú dào fù jīng qǐng zuì tā de xiǎng fǎ yǒu shén me zhuǎn biàn",
-       "q_en": "Lian Po went from looking down on Lin Xiangru to carrying thorns to apologize. How did his thinking change?",
-       "sample": "一開始他覺得自己戰功大，藺相如只靠一張嘴；後來明白藺相如是為了國家才忍讓，於是知道自己錯了，願意放下面子認錯。",
-       "praise": "你把人物的轉變說得很清楚！"
-      },
-      {
-       "type": "open",
-       "level": "evaluate",
-       "q": "你比較欣賞廉頗還是藺相如？請說出你的理由。",
-       "q_py": "nǐ bǐ jiào xīn shǎng lián pō hái shì lìn xiàng rú qǐng shuō chū nǐ de lǐ yóu",
-       "q_en": "Do you admire Lian Po or Lin Xiangru more? Please give your reasons.",
-       "sample": "我比較欣賞廉頗，因為身為大將軍還能公開認錯，很不容易；藺相如的忍讓也很了不起，兩人一起才有「將相和」。",
-       "praise": "你能提出理由支持自己的看法，很棒！"
       }
      ]
     }
